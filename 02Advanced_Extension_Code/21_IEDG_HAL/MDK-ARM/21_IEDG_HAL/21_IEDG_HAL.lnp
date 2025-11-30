@@ -1,0 +1,28 @@
+--cpu Cortex-M3
+"21_iedg_hal\startup_stm32f103xe.o"
+"21_iedg_hal\main.o"
+"21_iedg_hal\gpio.o"
+"21_iedg_hal\iwdg.o"
+"21_iedg_hal\usart.o"
+"21_iedg_hal\stm32f1xx_it.o"
+"21_iedg_hal\stm32f1xx_hal_msp.o"
+"21_iedg_hal\stm32f1xx_hal_gpio_ex.o"
+"21_iedg_hal\stm32f1xx_hal_iwdg.o"
+"21_iedg_hal\stm32f1xx_hal.o"
+"21_iedg_hal\stm32f1xx_hal_rcc.o"
+"21_iedg_hal\stm32f1xx_hal_rcc_ex.o"
+"21_iedg_hal\stm32f1xx_hal_gpio.o"
+"21_iedg_hal\stm32f1xx_hal_dma.o"
+"21_iedg_hal\stm32f1xx_hal_cortex.o"
+"21_iedg_hal\stm32f1xx_hal_pwr.o"
+"21_iedg_hal\stm32f1xx_hal_flash.o"
+"21_iedg_hal\stm32f1xx_hal_flash_ex.o"
+"21_iedg_hal\stm32f1xx_hal_exti.o"
+"21_iedg_hal\stm32f1xx_hal_tim.o"
+"21_iedg_hal\stm32f1xx_hal_tim_ex.o"
+"21_iedg_hal\stm32f1xx_hal_uart.o"
+"21_iedg_hal\system_stm32f1xx.o"
+--library_type=microlib --strict --scatter "21_IEDG_HAL\21_IEDG_HAL.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "21_IEDG_HAL.map" -o 21_IEDG_HAL\21_IEDG_HAL.axf

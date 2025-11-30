@@ -1,0 +1,10 @@
+.\objects\lcd.o: Interface\LCD\lcd.c
+.\objects\lcd.o: Interface\LCD\lcd.h
+.\objects\lcd.o: .\Hardware\FSMC\fsmc.h
+.\objects\lcd.o: .\Start\stm32f10x.h
+.\objects\lcd.o: .\Start\core_cm3.h
+.\objects\lcd.o: F:\toosApp\Keil-MDK\core\ARM\arm5_compiler\Bin\..\include\stdint.h
+.\objects\lcd.o: .\Start\system_stm32f10x.h
+.\objects\lcd.o: .\User\delay.h
+.\objects\lcd.o: F:\toosApp\Keil-MDK\core\ARM\arm5_compiler\Bin\..\include\math.h
+.\objects\lcd.o: Interface\LCD\lcd_font.h

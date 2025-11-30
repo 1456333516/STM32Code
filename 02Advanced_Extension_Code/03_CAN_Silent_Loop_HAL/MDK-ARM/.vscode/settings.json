@@ -1,0 +1,7 @@
+{
+    "files.associations": {
+        "driver_can.h": "c",
+        "common_debug.h": "c",
+        "usart.h": "c"
+    }
+}

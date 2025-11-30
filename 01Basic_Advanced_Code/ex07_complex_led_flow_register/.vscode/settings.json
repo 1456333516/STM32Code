@@ -1,0 +1,9 @@
+{
+    "files.associations": {
+        "usart.h": "c",
+        "m24c02.h": "c",
+        "stm32f10x.h": "c",
+        "stdio.h": "c",
+        "led.h": "c"
+    }
+}

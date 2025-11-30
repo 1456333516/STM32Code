@@ -1,0 +1,7 @@
+{
+    "files.associations": {
+        "systick.h": "c",
+        "led.h": "c",
+        "stm32f10x.h": "c"
+    }
+}

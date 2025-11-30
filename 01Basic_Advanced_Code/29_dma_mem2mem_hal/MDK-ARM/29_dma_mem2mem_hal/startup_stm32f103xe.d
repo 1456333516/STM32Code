@@ -1,0 +1,1 @@
+29_dma_mem2mem_hal\startup_stm32f103xe.o: startup_stm32f103xe.s

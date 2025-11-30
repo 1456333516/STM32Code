@@ -1,0 +1,69 @@
+Dependencies for Project 'pwm_duty_detect_register', Target 'Target 1': (DO NOT MODIFY !)
+CompilerVersion: 5060960::V5.06 update 7 (build 960)::.\arm5_compiler
+F (.\Start\core_cm3.c)(0x615FF1D6)(--c99 --gnu -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I .\Start -I .\User -I .\Hardware\LED -I .\Hardware\KEY -I .\Hardware\USART -I .\Hardware\TIM-ID:\Tools\KeilMDK\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -DSTM32F10X_HD-o .\objects\core_cm3.o --omf_browse .\objects\core_cm3.crf --depend .\objects\core_cm3.d)
+I (D:\Tools\KeilMDK\ARM\arm5_compiler\include\stdint.h)(0x65B12E24)
+F (.\Start\core_cm3.h)(0x615FF1D6)()
+F (.\Start\startup_stm32f10x_hd.s)(0x615FF1D6)(--cpu Cortex-M3 -g --apcs=interwork --pd "__MICROLIB SETA 1"-ID:\Tools\KeilMDK\Keil\STM32F1xx_DFP\2.4.1\Device\Include--pd "__UVISION_VERSION SETA 538" --pd "STM32F10X_HD SETA 1"--list .\listings\startup_stm32f10x_hd.lst --xref -o .\objects\startup_stm32f10x_hd.o --depend .\objects\startup_stm32f10x_hd.d)
+F (.\Start\stm32f10x.h)(0x662A0512)()
+F (.\Start\system_stm32f10x.c)(0x615FF1D6)(--c99 --gnu -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I .\Start -I .\User -I .\Hardware\LED -I .\Hardware\KEY -I .\Hardware\USART -I .\Hardware\TIM-ID:\Tools\KeilMDK\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -DSTM32F10X_HD-o .\objects\system_stm32f10x.o --omf_browse .\objects\system_stm32f10x.crf --depend .\objects\system_stm32f10x.d)
+I (Start\stm32f10x.h)(0x662A0512)
+I (Start\core_cm3.h)(0x615FF1D6)
+I (D:\Tools\KeilMDK\ARM\arm5_compiler\include\stdint.h)(0x65B12E24)
+I (Start\system_stm32f10x.h)(0x615FF1D6)
+F (.\Start\system_stm32f10x.h)(0x615FF1D6)()
+F (.\User\main.c)(0x663C3E94)(--c99 --gnu -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I .\Start -I .\User -I .\Hardware\LED -I .\Hardware\KEY -I .\Hardware\USART -I .\Hardware\TIM-ID:\Tools\KeilMDK\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -DSTM32F10X_HD-o .\objects\main.o --omf_browse .\objects\main.crf --depend .\objects\main.d)
+I (.\Hardware\USART\usart.h)(0x662F017D)
+I (.\Start\stm32f10x.h)(0x662A0512)
+I (.\Start\core_cm3.h)(0x615FF1D6)
+I (D:\Tools\KeilMDK\ARM\arm5_compiler\include\stdint.h)(0x65B12E24)
+I (.\Start\system_stm32f10x.h)(0x615FF1D6)
+I (D:\Tools\KeilMDK\ARM\arm5_compiler\include\stdio.h)(0x65B12E23)
+I (.\Hardware\TIM\tim5.h)(0x6639C846)
+I (.\Hardware\TIM\tim4.h)(0x663C3605)
+I (User\delay.h)(0x66286A66)
+F (.\User\delay.c)(0x66286A7D)(--c99 --gnu -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I .\Start -I .\User -I .\Hardware\LED -I .\Hardware\KEY -I .\Hardware\USART -I .\Hardware\TIM-ID:\Tools\KeilMDK\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -DSTM32F10X_HD-o .\objects\delay.o --omf_browse .\objects\delay.crf --depend .\objects\delay.d)
+I (User\delay.h)(0x66286A66)
+I (.\Start\stm32f10x.h)(0x662A0512)
+I (.\Start\core_cm3.h)(0x615FF1D6)
+I (D:\Tools\KeilMDK\ARM\arm5_compiler\include\stdint.h)(0x65B12E24)
+I (.\Start\system_stm32f10x.h)(0x615FF1D6)
+F (.\Hardware\LED\led.c)(0x66286A19)(--c99 --gnu -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I .\Start -I .\User -I .\Hardware\LED -I .\Hardware\KEY -I .\Hardware\USART -I .\Hardware\TIM-ID:\Tools\KeilMDK\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -DSTM32F10X_HD-o .\objects\led.o --omf_browse .\objects\led.crf --depend .\objects\led.d)
+I (Hardware\LED\led.h)(0x66286784)
+I (.\Start\stm32f10x.h)(0x662A0512)
+I (.\Start\core_cm3.h)(0x615FF1D6)
+I (D:\Tools\KeilMDK\ARM\arm5_compiler\include\stdint.h)(0x65B12E24)
+I (.\Start\system_stm32f10x.h)(0x615FF1D6)
+F (.\Hardware\KEY\key.c)(0x662AA624)(--c99 --gnu -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I .\Start -I .\User -I .\Hardware\LED -I .\Hardware\KEY -I .\Hardware\USART -I .\Hardware\TIM-ID:\Tools\KeilMDK\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -DSTM32F10X_HD-o .\objects\key.o --omf_browse .\objects\key.crf --depend .\objects\key.d)
+I (Hardware\KEY\key.h)(0x662A0442)
+I (.\Start\stm32f10x.h)(0x662A0512)
+I (.\Start\core_cm3.h)(0x615FF1D6)
+I (D:\Tools\KeilMDK\ARM\arm5_compiler\include\stdint.h)(0x65B12E24)
+I (.\Start\system_stm32f10x.h)(0x615FF1D6)
+I (.\Hardware\LED\led.h)(0x66286784)
+I (.\User\delay.h)(0x66286A66)
+F (.\Hardware\USART\usart.c)(0x662F02C7)(--c99 --gnu -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I .\Start -I .\User -I .\Hardware\LED -I .\Hardware\KEY -I .\Hardware\USART -I .\Hardware\TIM-ID:\Tools\KeilMDK\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -DSTM32F10X_HD-o .\objects\usart.o --omf_browse .\objects\usart.crf --depend .\objects\usart.d)
+I (Hardware\USART\usart.h)(0x662F017D)
+I (.\Start\stm32f10x.h)(0x662A0512)
+I (.\Start\core_cm3.h)(0x615FF1D6)
+I (D:\Tools\KeilMDK\ARM\arm5_compiler\include\stdint.h)(0x65B12E24)
+I (.\Start\system_stm32f10x.h)(0x615FF1D6)
+I (D:\Tools\KeilMDK\ARM\arm5_compiler\include\stdio.h)(0x65B12E23)
+F (.\Hardware\TIM\tim6.c)(0x663897CA)(--c99 --gnu -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I .\Start -I .\User -I .\Hardware\LED -I .\Hardware\KEY -I .\Hardware\USART -I .\Hardware\TIM-ID:\Tools\KeilMDK\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -DSTM32F10X_HD-o .\objects\tim6.o --omf_browse .\objects\tim6.crf --depend .\objects\tim6.d)
+I (Hardware\TIM\tim6.h)(0x66389819)
+I (.\Start\stm32f10x.h)(0x662A0512)
+I (.\Start\core_cm3.h)(0x615FF1D6)
+I (D:\Tools\KeilMDK\ARM\arm5_compiler\include\stdint.h)(0x65B12E24)
+I (.\Start\system_stm32f10x.h)(0x615FF1D6)
+I (.\Hardware\LED\led.h)(0x66286784)
+F (.\Hardware\TIM\tim5.c)(0x663C3E56)(--c99 --gnu -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I .\Start -I .\User -I .\Hardware\LED -I .\Hardware\KEY -I .\Hardware\USART -I .\Hardware\TIM-ID:\Tools\KeilMDK\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -DSTM32F10X_HD-o .\objects\tim5.o --omf_browse .\objects\tim5.crf --depend .\objects\tim5.d)
+I (Hardware\TIM\tim5.h)(0x6639C846)
+I (.\Start\stm32f10x.h)(0x662A0512)
+I (.\Start\core_cm3.h)(0x615FF1D6)
+I (D:\Tools\KeilMDK\ARM\arm5_compiler\include\stdint.h)(0x65B12E24)
+I (.\Start\system_stm32f10x.h)(0x615FF1D6)
+F (.\Hardware\TIM\tim4.c)(0x663C3DEF)(--c99 --gnu -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I .\Start -I .\User -I .\Hardware\LED -I .\Hardware\KEY -I .\Hardware\USART -I .\Hardware\TIM-ID:\Tools\KeilMDK\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -DSTM32F10X_HD-o .\objects\tim4.o --omf_browse .\objects\tim4.crf --depend .\objects\tim4.d)
+I (Hardware\TIM\tim4.h)(0x663C3605)
+I (.\Start\stm32f10x.h)(0x662A0512)
+I (.\Start\core_cm3.h)(0x615FF1D6)
+I (D:\Tools\KeilMDK\ARM\arm5_compiler\include\stdint.h)(0x65B12E24)
+I (.\Start\system_stm32f10x.h)(0x615FF1D6)

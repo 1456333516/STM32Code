@@ -1,0 +1,7 @@
+{
+    "files.associations": {
+        "usart.h": "c",
+        "inf_lora.h": "c",
+        "ebyte_core.h": "c"
+    }
+}

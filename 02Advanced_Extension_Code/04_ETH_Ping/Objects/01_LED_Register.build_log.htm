@@ -1,0 +1,92 @@
+<html>
+<body>
+<pre>
+<h1>礦ision Build Log</h1>
+<h2>Tool Versions:</h2>
+IDE-Version: μVision V5.38.0.0
+Copyright (C) 2022 ARM Ltd and ARM Germany GmbH. All rights reserved.
+License Information: gxs GXS, gxs, LIC=14HV2-90KK7-IIK5V-P0X50-PV1YH-7M18Q
+ 
+Tool Versions:
+Toolchain:       MDK-ARM Plus  Version: 5.38.0.0
+Toolchain Path:  D:\Program Files\32\code\ARM\arm5_compiler\Bin
+C Compiler:      Armcc.exe V5.06 update 7 (build 960)
+Assembler:       Armasm.exe V5.06 update 7 (build 960)
+Linker/Locator:  ArmLink.exe V5.06 update 7 (build 960)
+Library Manager: ArmAr.exe V5.06 update 7 (build 960)
+Hex Converter:   FromElf.exe V5.06 update 7 (build 960)
+CPU DLL:         SARMCM3.DLL V5.38.0.0
+Dialog DLL:      DCM.DLL V1.17.5.0
+Target DLL:      STLink\ST-LINKIII-KEIL_SWO.dll V3.1.0.0
+Dialog DLL:      TCM.DLL V1.56.4.0
+ 
+<h2>Project:</h2>
+e:\atguigu\01flushbonad\08_STM32单片机教程\03_代码\02Advanced_Extension_Code\04_ETH_Ping\04_ETH_Ping.uvprojx
+Project File Date:  05/27/2024
+
+<h2>Output:</h2>
+*** Using Compiler 'V5.06 update 7 (build 960)', folder: 'D:\Program Files\32\code\ARM\arm5_compiler\Bin'
+Build target 'Target 1'
+assembling startup_stm32f10x_hd.s...
+compiling Delay.c...
+compiling App_ETH.c...
+App\App_ETH.c(48): warning:  #1-D: last line of file ends without a newline
+  }
+App\App_ETH.c: 1 warning, 0 errors
+compiling core_cm3.c...
+compiling Driver_SPI.c...
+compiling w5500.c...
+compiling App_Tcp.c...
+App\App_Tcp.c(137): warning:  #1-D: last line of file ends without a newline
+  }
+App\App_Tcp.c: 1 warning, 0 errors
+compiling main.c...
+compiling socket.c...
+compiling system_stm32f10x.c...
+compiling httpServer.c...
+compiling Driver_USART.c...
+compiling Driver_LED.c...
+compiling httpUtil.c...
+Inf\w5500\httpUtil.c(70): warning:  #940-D: missing return statement at end of non-void function "predefined_get_cgi_processor" 
+  }
+Inf\w5500\httpUtil.c(75): warning:  #940-D: missing return statement at end of non-void function "predefined_set_cgi_processor" 
+  }
+Inf\w5500\httpUtil.c: 2 warnings, 0 errors
+compiling App_HttpServer.c...
+App\App_HttpServer.c(47): warning:  #167-D: argument of type "const uint8_t *" is incompatible with parameter of type "uint8_t *"
+      reg_httpServer_webContent("index.html", content);
+App\App_HttpServer.c(87): warning:  #1-D: last line of file ends without a newline
+  }
+App\App_HttpServer.c: 2 warnings, 0 errors
+compiling httpParser.c...
+Inf\w5500\httpParser.c(223): warning:  #1293-D: assignment in condition
+  	if((name = (uint8_t *)strstr(uri, param_name)))
+Inf\w5500\httpParser.c: 1 warning, 0 errors
+compiling App_UDP.c...
+App\App_UDP.c(10): warning:  #167-D: argument of type "uint8_t *" is incompatible with parameter of type "const char *"
+      memset(data, 0, strlen(data));
+App\App_UDP.c: 1 warning, 0 errors
+compiling wizchip_conf.c...
+Inf\w5500\wizchip_conf.c(943): warning:  #1-D: last line of file ends without a newline
+  }
+Inf\w5500\wizchip_conf.c: 1 warning, 0 errors
+linking...
+Program Size: Code=12142 RO-data=2334 RW-data=156 ZI-data=7172  
+FromELF: creating hex file...
+".\Objects\01_LED_Register.axf" - 0 Error(s), 9 Warning(s).
+
+<h2>Software Packages used:</h2>
+
+Package Vendor: Keil
+                https://www.keil.com/pack/Keil.STM32F1xx_DFP.2.4.1.pack
+                Keil.STM32F1xx_DFP.2.4.1
+                STMicroelectronics STM32F1 Series Device Support, Drivers and Examples
+
+<h2>Collection of Component include folders:</h2>
+  D:/Program Files/32/pack/Keil/STM32F1xx_DFP/2.4.1/Device/Include
+
+<h2>Collection of Component Files used:</h2>
+Build Time Elapsed:  00:00:02
+</pre>
+</body>
+</html>

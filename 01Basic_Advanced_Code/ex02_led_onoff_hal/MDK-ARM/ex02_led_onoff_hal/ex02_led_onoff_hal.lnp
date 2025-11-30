@@ -1,0 +1,25 @@
+--cpu Cortex-M3
+"ex02_led_onoff_hal\startup_stm32f103xe.o"
+"ex02_led_onoff_hal\main.o"
+"ex02_led_onoff_hal\gpio.o"
+"ex02_led_onoff_hal\stm32f1xx_it.o"
+"ex02_led_onoff_hal\stm32f1xx_hal_msp.o"
+"ex02_led_onoff_hal\stm32f1xx_hal_gpio_ex.o"
+"ex02_led_onoff_hal\stm32f1xx_hal_tim.o"
+"ex02_led_onoff_hal\stm32f1xx_hal_tim_ex.o"
+"ex02_led_onoff_hal\stm32f1xx_hal.o"
+"ex02_led_onoff_hal\stm32f1xx_hal_rcc.o"
+"ex02_led_onoff_hal\stm32f1xx_hal_rcc_ex.o"
+"ex02_led_onoff_hal\stm32f1xx_hal_gpio.o"
+"ex02_led_onoff_hal\stm32f1xx_hal_dma.o"
+"ex02_led_onoff_hal\stm32f1xx_hal_cortex.o"
+"ex02_led_onoff_hal\stm32f1xx_hal_pwr.o"
+"ex02_led_onoff_hal\stm32f1xx_hal_flash.o"
+"ex02_led_onoff_hal\stm32f1xx_hal_flash_ex.o"
+"ex02_led_onoff_hal\stm32f1xx_hal_exti.o"
+"ex02_led_onoff_hal\system_stm32f1xx.o"
+"ex02_led_onoff_hal\led.o"
+--strict --scatter "ex02_led_onoff_hal\ex02_led_onoff_hal.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "ex02_led_onoff_hal.map" -o ex02_led_onoff_hal\ex02_led_onoff_hal.axf

@@ -1,0 +1,7 @@
+{
+    "files.associations": {
+        "fsmc.h": "c",
+        "lcd.h": "c",
+        "lcd_font.h": "c"
+    }
+}

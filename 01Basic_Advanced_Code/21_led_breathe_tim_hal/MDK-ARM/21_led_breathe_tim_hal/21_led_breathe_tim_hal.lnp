@@ -1,0 +1,25 @@
+--cpu Cortex-M3
+"21_led_breathe_tim_hal\startup_stm32f103xe.o"
+"21_led_breathe_tim_hal\main.o"
+"21_led_breathe_tim_hal\gpio.o"
+"21_led_breathe_tim_hal\tim.o"
+"21_led_breathe_tim_hal\stm32f1xx_it.o"
+"21_led_breathe_tim_hal\stm32f1xx_hal_msp.o"
+"21_led_breathe_tim_hal\stm32f1xx_hal_gpio_ex.o"
+"21_led_breathe_tim_hal\stm32f1xx_hal_tim.o"
+"21_led_breathe_tim_hal\stm32f1xx_hal_tim_ex.o"
+"21_led_breathe_tim_hal\stm32f1xx_hal.o"
+"21_led_breathe_tim_hal\stm32f1xx_hal_rcc.o"
+"21_led_breathe_tim_hal\stm32f1xx_hal_rcc_ex.o"
+"21_led_breathe_tim_hal\stm32f1xx_hal_gpio.o"
+"21_led_breathe_tim_hal\stm32f1xx_hal_dma.o"
+"21_led_breathe_tim_hal\stm32f1xx_hal_cortex.o"
+"21_led_breathe_tim_hal\stm32f1xx_hal_pwr.o"
+"21_led_breathe_tim_hal\stm32f1xx_hal_flash.o"
+"21_led_breathe_tim_hal\stm32f1xx_hal_flash_ex.o"
+"21_led_breathe_tim_hal\stm32f1xx_hal_exti.o"
+"21_led_breathe_tim_hal\system_stm32f1xx.o"
+--strict --scatter "21_led_breathe_tim_hal\21_led_breathe_tim_hal.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "21_led_breathe_tim_hal.map" -o 21_led_breathe_tim_hal\21_led_breathe_tim_hal.axf

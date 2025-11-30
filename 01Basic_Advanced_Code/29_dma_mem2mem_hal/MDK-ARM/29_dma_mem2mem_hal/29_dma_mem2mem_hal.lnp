@@ -1,0 +1,27 @@
+--cpu Cortex-M3
+"29_dma_mem2mem_hal\startup_stm32f103xe.o"
+"29_dma_mem2mem_hal\main.o"
+"29_dma_mem2mem_hal\gpio.o"
+"29_dma_mem2mem_hal\dma.o"
+"29_dma_mem2mem_hal\usart.o"
+"29_dma_mem2mem_hal\stm32f1xx_it.o"
+"29_dma_mem2mem_hal\stm32f1xx_hal_msp.o"
+"29_dma_mem2mem_hal\stm32f1xx_hal_gpio_ex.o"
+"29_dma_mem2mem_hal\stm32f1xx_hal_tim.o"
+"29_dma_mem2mem_hal\stm32f1xx_hal_tim_ex.o"
+"29_dma_mem2mem_hal\stm32f1xx_hal_uart.o"
+"29_dma_mem2mem_hal\stm32f1xx_hal.o"
+"29_dma_mem2mem_hal\stm32f1xx_hal_rcc.o"
+"29_dma_mem2mem_hal\stm32f1xx_hal_rcc_ex.o"
+"29_dma_mem2mem_hal\stm32f1xx_hal_gpio.o"
+"29_dma_mem2mem_hal\stm32f1xx_hal_dma.o"
+"29_dma_mem2mem_hal\stm32f1xx_hal_cortex.o"
+"29_dma_mem2mem_hal\stm32f1xx_hal_pwr.o"
+"29_dma_mem2mem_hal\stm32f1xx_hal_flash.o"
+"29_dma_mem2mem_hal\stm32f1xx_hal_flash_ex.o"
+"29_dma_mem2mem_hal\stm32f1xx_hal_exti.o"
+"29_dma_mem2mem_hal\system_stm32f1xx.o"
+--library_type=microlib --strict --scatter "29_dma_mem2mem_hal\29_dma_mem2mem_hal.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "29_dma_mem2mem_hal.map" -o 29_dma_mem2mem_hal\29_dma_mem2mem_hal.axf

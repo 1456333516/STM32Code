@@ -1,0 +1,6 @@
+{
+    "files.associations": {
+        "lcd_font.h": "c",
+        "lcd.h": "c"
+    }
+}

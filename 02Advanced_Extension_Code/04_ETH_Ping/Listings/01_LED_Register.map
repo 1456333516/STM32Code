@@ -1,0 +1,1492 @@
+Component: ARM Compiler 5.06 update 7 (build 960) Tool: armlink [4d3601]
+
+==============================================================================
+
+Section Cross References
+
+    system_stm32f10x.o(i.SetSysClock) refers to system_stm32f10x.o(i.SetSysClockTo72) for SetSysClockTo72
+    system_stm32f10x.o(i.SystemCoreClockUpdate) refers to system_stm32f10x.o(.data) for SystemCoreClock
+    system_stm32f10x.o(i.SystemInit) refers to system_stm32f10x.o(i.SetSysClock) for SetSysClock
+    startup_stm32f10x_hd.o(RESET) refers to startup_stm32f10x_hd.o(STACK) for __initial_sp
+    startup_stm32f10x_hd.o(RESET) refers to startup_stm32f10x_hd.o(.text) for Reset_Handler
+    startup_stm32f10x_hd.o(RESET) refers to driver_usart.o(i.USART1_IRQHandler) for USART1_IRQHandler
+    startup_stm32f10x_hd.o(.text) refers to system_stm32f10x.o(i.SystemInit) for SystemInit
+    startup_stm32f10x_hd.o(.text) refers to entry.o(.ARM.Collect$$$$00000000) for __main
+    main.o(i.main) refers to driver_usart.o(i.Driver_USART1_Init) for Driver_USART1_Init
+    main.o(i.main) refers to printf6.o(i.__0printf$6) for __2printf
+    main.o(i.main) refers to app_eth.o(i.App_Eth_Init) for App_Eth_Init
+    main.o(i.main) refers to app_httpserver.o(i.App_HttpSever_Init) for App_HttpSever_Init
+    main.o(i.main) refers to app_httpserver.o(i.App_HttpServer_Start) for App_HttpServer_Start
+    delay.o(i.Delay_ms) refers to delay.o(i.Delay_us) for Delay_us
+    delay.o(i.Delay_s) refers to delay.o(i.Delay_ms) for Delay_ms
+    driver_usart.o(i.Driver_USART1_SendString) refers to driver_usart.o(i.Driver_USART1_SendChar) for Driver_USART1_SendChar
+    driver_usart.o(i.USART1_IRQHandler) refers to driver_usart.o(.bss) for buff
+    driver_usart.o(i.USART1_IRQHandler) refers to driver_usart.o(.data) for len
+    driver_usart.o(i.fputc) refers to driver_usart.o(i.Driver_USART1_SendChar) for Driver_USART1_SendChar
+    driver_spi.o(i.Driver_SPI_Init) refers to delay.o(i.Delay_us) for Delay_us
+    driver_spi.o(i.Driver_SPI_ReciveByte) refers to driver_spi.o(i.Driver_SPI_SwapByte) for Driver_SPI_SwapByte
+    driver_spi.o(i.Driver_SPI_SendByte) refers to driver_spi.o(i.Driver_SPI_SwapByte) for Driver_SPI_SwapByte
+    driver_spi.o(i.Driver_SPI_Start) refers to delay.o(i.Delay_us) for Delay_us
+    driver_spi.o(i.Driver_SPI_Stop) refers to delay.o(i.Delay_us) for Delay_us
+    driver_led.o(i.Driver_LED_Init) refers to driver_led.o(i.Drviver_LED_Off) for Drviver_LED_Off
+    driver_led.o(i.Drviver_LED_OffAll) refers to driver_led.o(i.Drviver_LED_Off) for Drviver_LED_Off
+    driver_led.o(i.Drviver_LED_OnAll) refers to driver_led.o(i.Drviver_LED_On) for Drviver_LED_On
+    httpparser.o(i.ATOI) refers to httpparser.o(i.C2D) for C2D
+    httpparser.o(i.find_http_uri_type) refers to strstr.o(.text) for strstr
+    httpparser.o(i.get_http_param_value) refers to httpparser.o(i.mid) for mid
+    httpparser.o(i.get_http_param_value) refers to httpparser.o(i.ATOI) for ATOI
+    httpparser.o(i.get_http_param_value) refers to strstr.o(.text) for strstr
+    httpparser.o(i.get_http_param_value) refers to strlen.o(.text) for strlen
+    httpparser.o(i.get_http_param_value) refers to strncpy.o(.text) for strncpy
+    httpparser.o(i.get_http_param_value) refers to httpparser.o(i.unescape_http_url) for unescape_http_url
+    httpparser.o(i.get_http_param_value) refers to httpparser.o(i.replacetochar) for replacetochar
+    httpparser.o(i.get_http_param_value) refers to httpparser.o(.bss) for BUFPUB
+    httpparser.o(i.get_http_uri_name) refers to strcpy.o(.text) for strcpy
+    httpparser.o(i.get_http_uri_name) refers to strtok.o(.text) for strtok
+    httpparser.o(i.get_http_uri_name) refers to strcmp.o(.text) for strcmp
+    httpparser.o(i.inet_addr_) refers to strcpy.o(.text) for strcpy
+    httpparser.o(i.inet_addr_) refers to strtok.o(.text) for strtok
+    httpparser.o(i.inet_addr_) refers to httpparser.o(i.ATOI) for ATOI
+    httpparser.o(i.make_http_response_head) refers to printf6.o(i.__0sprintf$6) for __2sprintf
+    httpparser.o(i.make_http_response_head) refers to strcpy.o(.text) for strcpy
+    httpparser.o(i.make_http_response_head) refers to strcat.o(.text) for strcat
+    httpparser.o(i.make_http_response_head) refers to httpparser.o(.conststring) for .conststring
+    httpparser.o(i.mid) refers to strstr.o(.text) for strstr
+    httpparser.o(i.mid) refers to strlen.o(.text) for strlen
+    httpparser.o(i.mid) refers to strncpy.o(.text) for strncpy
+    httpparser.o(i.parse_http_request) refers to strtok.o(.text) for strtok
+    httpparser.o(i.parse_http_request) refers to strcmp.o(.text) for strcmp
+    httpparser.o(i.parse_http_request) refers to strcpy.o(.text) for strcpy
+    httpparser.o(i.unescape_http_url) refers to httpparser.o(i.C2D) for C2D
+    httpserver.o(i.display_reg_webContent_list) refers to printf6.o(i.__0printf$6) for __2printf
+    httpserver.o(i.display_reg_webContent_list) refers to httpserver.o(.data) for total_content_cnt
+    httpserver.o(i.display_reg_webContent_list) refers to httpserver.o(.bss) for web_content
+    httpserver.o(i.find_userReg_webContent) refers to strcmp.o(.text) for strcmp
+    httpserver.o(i.find_userReg_webContent) refers to httpserver.o(.bss) for web_content
+    httpserver.o(i.find_userReg_webContent) refers to httpserver.o(.data) for total_content_cnt
+    httpserver.o(i.getHTTPSequenceNum) refers to httpserver.o(.data) for HTTPSock_Num
+    httpserver.o(i.getHTTPSocketNum) refers to httpserver.o(.data) for HTTPSock_Num
+    httpserver.o(i.get_httpServer_timecount) refers to httpserver.o(.data) for httpServer_tick_1s
+    httpserver.o(i.httpServer_Sockinit) refers to httpserver.o(.data) for HTTPSock_Num
+    httpserver.o(i.httpServer_init) refers to httpserver.o(i.httpServer_Sockinit) for httpServer_Sockinit
+    httpserver.o(i.httpServer_init) refers to httpserver.o(.data) for pHTTP_TX
+    httpserver.o(i.httpServer_run) refers to httpserver.o(i.getHTTPSocketNum) for getHTTPSocketNum
+    httpserver.o(i.httpServer_run) refers to w5500.o(i.WIZCHIP_READ) for WIZCHIP_READ
+    httpserver.o(i.httpServer_run) refers to w5500.o(i.WIZCHIP_WRITE) for WIZCHIP_WRITE
+    httpserver.o(i.httpServer_run) refers to w5500.o(i.getSn_RX_RSR) for getSn_RX_RSR
+    httpserver.o(i.httpServer_run) refers to socket.o(i.recv) for recv
+    httpserver.o(i.httpServer_run) refers to httpparser.o(i.parse_http_request) for parse_http_request
+    httpserver.o(i.httpServer_run) refers to w5500.o(i.WIZCHIP_READ_BUF) for WIZCHIP_READ_BUF
+    httpserver.o(i.httpServer_run) refers to printf6.o(i.__0printf$6) for __2printf
+    httpserver.o(i.httpServer_run) refers to httpserver.o(i.http_process_handler) for http_process_handler
+    httpserver.o(i.httpServer_run) refers to app_httpserver.o(i.App_HttpServer_ParseUrl) for App_HttpServer_ParseUrl
+    httpserver.o(i.httpServer_run) refers to httpserver.o(i.get_httpServer_timecount) for get_httpServer_timecount
+    httpserver.o(i.httpServer_run) refers to w5500.o(i.getSn_TX_FSR) for getSn_TX_FSR
+    httpserver.o(i.httpServer_run) refers to httpserver.o(i.send_http_response_body) for send_http_response_body
+    httpserver.o(i.httpServer_run) refers to httpserver.o(i.http_disconnect) for http_disconnect
+    httpserver.o(i.httpServer_run) refers to socket.o(i.disconnect) for disconnect
+    httpserver.o(i.httpServer_run) refers to socket.o(i.socket) for socket
+    httpserver.o(i.httpServer_run) refers to socket.o(i.listen) for listen
+    httpserver.o(i.httpServer_run) refers to httpserver.o(.data) for pHTTP_RX
+    httpserver.o(i.httpServer_run) refers to httpserver.o(.bss) for HTTPSock_Status
+    httpserver.o(i.httpServer_run) refers to httpserver.o(.conststring) for .conststring
+    httpserver.o(i.httpServer_time_handler) refers to httpserver.o(.data) for httpServer_tick_1s
+    httpserver.o(i.http_disconnect) refers to w5500.o(i.WIZCHIP_WRITE) for WIZCHIP_WRITE
+    httpserver.o(i.http_disconnect) refers to w5500.o(i.WIZCHIP_READ) for WIZCHIP_READ
+    httpserver.o(i.http_process_handler) refers to memseta.o(.text) for __aeabi_memclr4
+    httpserver.o(i.http_process_handler) refers to httpserver.o(i.getHTTPSequenceNum) for getHTTPSequenceNum
+    httpserver.o(i.http_process_handler) refers to httpserver.o(i.send_http_response_header) for send_http_response_header
+    httpserver.o(i.http_process_handler) refers to httpparser.o(i.get_http_uri_name) for get_http_uri_name
+    httpserver.o(i.http_process_handler) refers to strcmp.o(.text) for strcmp
+    httpserver.o(i.http_process_handler) refers to strcpy.o(.text) for strcpy
+    httpserver.o(i.http_process_handler) refers to httpparser.o(i.find_http_uri_type) for find_http_uri_type
+    httpserver.o(i.http_process_handler) refers to printf6.o(i.__0printf$6) for __2printf
+    httpserver.o(i.http_process_handler) refers to httputil.o(i.http_get_cgi_handler) for http_get_cgi_handler
+    httpserver.o(i.http_process_handler) refers to httpserver.o(i.send_http_response_cgi) for send_http_response_cgi
+    httpserver.o(i.http_process_handler) refers to httpserver.o(i.find_userReg_webContent) for find_userReg_webContent
+    httpserver.o(i.http_process_handler) refers to httpserver.o(i.send_http_response_body) for send_http_response_body
+    httpserver.o(i.http_process_handler) refers to httpparser.o(i.mid) for mid
+    httpserver.o(i.http_process_handler) refers to httputil.o(i.http_post_cgi_handler) for http_post_cgi_handler
+    httpserver.o(i.http_process_handler) refers to httpserver.o(.data) for pHTTP_RX
+    httpserver.o(i.http_process_handler) refers to httpserver.o(.bss) for HTTPSock_Status
+    httpserver.o(i.http_process_handler) refers to httpserver.o(.conststring) for .conststring
+    httpserver.o(i.read_userReg_webContent) refers to strncpy.o(.text) for strncpy
+    httpserver.o(i.read_userReg_webContent) refers to strlen.o(.text) for strlen
+    httpserver.o(i.read_userReg_webContent) refers to httpserver.o(.data) for total_content_cnt
+    httpserver.o(i.read_userReg_webContent) refers to httpserver.o(.bss) for web_content
+    httpserver.o(i.reg_httpServer_cbfunc) refers to httpserver.o(.data) for HTTPServer_ReStart
+    httpserver.o(i.reg_httpServer_webContent) refers to strlen.o(.text) for strlen
+    httpserver.o(i.reg_httpServer_webContent) refers to malloc.o(i.malloc) for malloc
+    httpserver.o(i.reg_httpServer_webContent) refers to strcpy.o(.text) for strcpy
+    httpserver.o(i.reg_httpServer_webContent) refers to httpserver.o(.data) for total_content_cnt
+    httpserver.o(i.reg_httpServer_webContent) refers to httpserver.o(.bss) for web_content
+    httpserver.o(i.send_http_response_body) refers to httpserver.o(i.getHTTPSequenceNum) for getHTTPSequenceNum
+    httpserver.o(i.send_http_response_body) refers to memseta.o(.text) for __aeabi_memclr
+    httpserver.o(i.send_http_response_body) refers to strcpy.o(.text) for strcpy
+    httpserver.o(i.send_http_response_body) refers to printf6.o(i.__0printf$6) for __2printf
+    httpserver.o(i.send_http_response_body) refers to httpserver.o(i.read_userReg_webContent) for read_userReg_webContent
+    httpserver.o(i.send_http_response_body) refers to socket.o(i.send) for send
+    httpserver.o(i.send_http_response_body) refers to httpserver.o(.bss) for HTTPSock_Status
+    httpserver.o(i.send_http_response_cgi) refers to printf6.o(i.__0printf$6) for __2printf
+    httpserver.o(i.send_http_response_cgi) refers to printf6.o(i.__0sprintf$6) for __2sprintf
+    httpserver.o(i.send_http_response_cgi) refers to socket.o(i.send) for send
+    httpserver.o(i.send_http_response_cgi) refers to httpserver.o(.conststring) for .conststring
+    httpserver.o(i.send_http_response_header) refers to printf6.o(i.__0printf$6) for __2printf
+    httpserver.o(i.send_http_response_header) refers to httpparser.o(i.make_http_response_head) for make_http_response_head
+    httpserver.o(i.send_http_response_header) refers to memcpya.o(.text) for __aeabi_memcpy
+    httpserver.o(i.send_http_response_header) refers to strlen.o(.text) for strlen
+    httpserver.o(i.send_http_response_header) refers to socket.o(i.send) for send
+    httpserver.o(i.send_http_response_header) refers to httpserver.o(.data) for http_response
+    httpserver.o(i.send_http_response_header) refers to httpserver.o(.constdata) for ERROR_REQUEST_PAGE
+    httpserver.o(.data) refers to httpserver.o(i.default_mcu_reset) for default_mcu_reset
+    httpserver.o(.data) refers to httpserver.o(i.default_wdt_reset) for default_wdt_reset
+    httputil.o(i.http_get_cgi_handler) refers to httputil.o(i.predefined_get_cgi_processor) for predefined_get_cgi_processor
+    httputil.o(i.http_get_cgi_handler) refers to strcmp.o(.text) for strcmp
+    httputil.o(i.http_post_cgi_handler) refers to httputil.o(i.predefined_set_cgi_processor) for predefined_set_cgi_processor
+    httputil.o(i.http_post_cgi_handler) refers to strcmp.o(.text) for strcmp
+    httputil.o(i.http_post_cgi_handler) refers to printf6.o(i.__0sprintf$6) for __2sprintf
+    socket.o(i.close) refers to w5500.o(i.WIZCHIP_WRITE) for WIZCHIP_WRITE
+    socket.o(i.close) refers to w5500.o(i.WIZCHIP_READ) for WIZCHIP_READ
+    socket.o(i.close) refers to socket.o(.data) for sock_io_mode
+    socket.o(i.close) refers to socket.o(.bss) for sock_remained_size
+    socket.o(i.connect) refers to w5500.o(i.WIZCHIP_READ) for WIZCHIP_READ
+    socket.o(i.connect) refers to w5500.o(i.WIZCHIP_WRITE_BUF) for WIZCHIP_WRITE_BUF
+    socket.o(i.connect) refers to w5500.o(i.WIZCHIP_WRITE) for WIZCHIP_WRITE
+    socket.o(i.connect) refers to socket.o(.data) for sock_io_mode
+    socket.o(i.ctlsocket) refers to w5500.o(i.WIZCHIP_READ) for WIZCHIP_READ
+    socket.o(i.ctlsocket) refers to w5500.o(i.WIZCHIP_WRITE) for WIZCHIP_WRITE
+    socket.o(i.ctlsocket) refers to socket.o(.data) for sock_io_mode
+    socket.o(i.disconnect) refers to w5500.o(i.WIZCHIP_READ) for WIZCHIP_READ
+    socket.o(i.disconnect) refers to w5500.o(i.WIZCHIP_WRITE) for WIZCHIP_WRITE
+    socket.o(i.disconnect) refers to socket.o(i.close) for close
+    socket.o(i.disconnect) refers to socket.o(.data) for sock_is_sending
+    socket.o(i.getsockopt) refers to w5500.o(i.WIZCHIP_READ) for WIZCHIP_READ
+    socket.o(i.getsockopt) refers to w5500.o(i.WIZCHIP_READ_BUF) for WIZCHIP_READ_BUF
+    socket.o(i.getsockopt) refers to w5500.o(i.getSn_TX_FSR) for getSn_TX_FSR
+    socket.o(i.getsockopt) refers to w5500.o(i.getSn_RX_RSR) for getSn_RX_RSR
+    socket.o(i.getsockopt) refers to socket.o(.bss) for sock_remained_size
+    socket.o(i.getsockopt) refers to socket.o(.data) for sock_pack_info
+    socket.o(i.listen) refers to w5500.o(i.WIZCHIP_READ) for WIZCHIP_READ
+    socket.o(i.listen) refers to w5500.o(i.WIZCHIP_WRITE) for WIZCHIP_WRITE
+    socket.o(i.listen) refers to socket.o(i.close) for close
+    socket.o(i.recv) refers to w5500.o(i.WIZCHIP_READ) for WIZCHIP_READ
+    socket.o(i.recv) refers to w5500.o(i.getSn_RX_RSR) for getSn_RX_RSR
+    socket.o(i.recv) refers to w5500.o(i.getSn_TX_FSR) for getSn_TX_FSR
+    socket.o(i.recv) refers to socket.o(i.close) for close
+    socket.o(i.recv) refers to w5500.o(i.wiz_recv_data) for wiz_recv_data
+    socket.o(i.recv) refers to w5500.o(i.WIZCHIP_WRITE) for WIZCHIP_WRITE
+    socket.o(i.recv) refers to socket.o(.data) for sock_io_mode
+    socket.o(i.recvfrom) refers to w5500.o(i.WIZCHIP_READ) for WIZCHIP_READ
+    socket.o(i.recvfrom) refers to w5500.o(i.getSn_RX_RSR) for getSn_RX_RSR
+    socket.o(i.recvfrom) refers to w5500.o(i.wiz_recv_data) for wiz_recv_data
+    socket.o(i.recvfrom) refers to w5500.o(i.WIZCHIP_WRITE) for WIZCHIP_WRITE
+    socket.o(i.recvfrom) refers to socket.o(i.close) for close
+    socket.o(i.recvfrom) refers to w5500.o(i.wiz_recv_ignore) for wiz_recv_ignore
+    socket.o(i.recvfrom) refers to socket.o(.bss) for sock_remained_size
+    socket.o(i.recvfrom) refers to socket.o(.data) for sock_io_mode
+    socket.o(i.send) refers to w5500.o(i.WIZCHIP_READ) for WIZCHIP_READ
+    socket.o(i.send) refers to w5500.o(i.WIZCHIP_WRITE) for WIZCHIP_WRITE
+    socket.o(i.send) refers to socket.o(i.close) for close
+    socket.o(i.send) refers to w5500.o(i.getSn_TX_FSR) for getSn_TX_FSR
+    socket.o(i.send) refers to w5500.o(i.wiz_send_data) for wiz_send_data
+    socket.o(i.send) refers to socket.o(.data) for sock_is_sending
+    socket.o(i.sendto) refers to w5500.o(i.WIZCHIP_READ) for WIZCHIP_READ
+    socket.o(i.sendto) refers to w5500.o(i.WIZCHIP_WRITE_BUF) for WIZCHIP_WRITE_BUF
+    socket.o(i.sendto) refers to w5500.o(i.WIZCHIP_WRITE) for WIZCHIP_WRITE
+    socket.o(i.sendto) refers to w5500.o(i.getSn_TX_FSR) for getSn_TX_FSR
+    socket.o(i.sendto) refers to w5500.o(i.wiz_send_data) for wiz_send_data
+    socket.o(i.sendto) refers to socket.o(.data) for sock_io_mode
+    socket.o(i.setsockopt) refers to w5500.o(i.WIZCHIP_WRITE) for WIZCHIP_WRITE
+    socket.o(i.setsockopt) refers to w5500.o(i.WIZCHIP_WRITE_BUF) for WIZCHIP_WRITE_BUF
+    socket.o(i.setsockopt) refers to w5500.o(i.WIZCHIP_READ) for WIZCHIP_READ
+    socket.o(i.socket) refers to w5500.o(i.WIZCHIP_READ_BUF) for WIZCHIP_READ_BUF
+    socket.o(i.socket) refers to socket.o(i.close) for close
+    socket.o(i.socket) refers to w5500.o(i.WIZCHIP_WRITE) for WIZCHIP_WRITE
+    socket.o(i.socket) refers to w5500.o(i.WIZCHIP_READ) for WIZCHIP_READ
+    socket.o(i.socket) refers to socket.o(.data) for sock_any_port
+    socket.o(i.socket) refers to socket.o(.bss) for sock_remained_size
+    w5500.o(i.WIZCHIP_READ) refers to wizchip_conf.o(.data) for WIZCHIP
+    w5500.o(i.WIZCHIP_READ_BUF) refers to wizchip_conf.o(.data) for WIZCHIP
+    w5500.o(i.WIZCHIP_WRITE) refers to wizchip_conf.o(.data) for WIZCHIP
+    w5500.o(i.WIZCHIP_WRITE_BUF) refers to wizchip_conf.o(.data) for WIZCHIP
+    w5500.o(i.getSn_RX_RSR) refers to w5500.o(i.WIZCHIP_READ) for WIZCHIP_READ
+    w5500.o(i.getSn_TX_FSR) refers to w5500.o(i.WIZCHIP_READ) for WIZCHIP_READ
+    w5500.o(i.wiz_recv_data) refers to w5500.o(i.WIZCHIP_READ) for WIZCHIP_READ
+    w5500.o(i.wiz_recv_data) refers to w5500.o(i.WIZCHIP_READ_BUF) for WIZCHIP_READ_BUF
+    w5500.o(i.wiz_recv_data) refers to w5500.o(i.WIZCHIP_WRITE) for WIZCHIP_WRITE
+    w5500.o(i.wiz_recv_ignore) refers to w5500.o(i.WIZCHIP_READ) for WIZCHIP_READ
+    w5500.o(i.wiz_recv_ignore) refers to w5500.o(i.WIZCHIP_WRITE) for WIZCHIP_WRITE
+    w5500.o(i.wiz_send_data) refers to w5500.o(i.WIZCHIP_READ) for WIZCHIP_READ
+    w5500.o(i.wiz_send_data) refers to w5500.o(i.WIZCHIP_WRITE_BUF) for WIZCHIP_WRITE_BUF
+    w5500.o(i.wiz_send_data) refers to w5500.o(i.WIZCHIP_WRITE) for WIZCHIP_WRITE
+    wizchip_conf.o(i.ctlnetwork) refers to wizchip_conf.o(i.wizchip_setnetinfo) for wizchip_setnetinfo
+    wizchip_conf.o(i.ctlnetwork) refers to wizchip_conf.o(i.wizchip_getnetinfo) for wizchip_getnetinfo
+    wizchip_conf.o(i.ctlnetwork) refers to wizchip_conf.o(i.wizchip_setnetmode) for wizchip_setnetmode
+    wizchip_conf.o(i.ctlnetwork) refers to wizchip_conf.o(i.wizchip_getnetmode) for wizchip_getnetmode
+    wizchip_conf.o(i.ctlnetwork) refers to wizchip_conf.o(i.wizchip_settimeout) for wizchip_settimeout
+    wizchip_conf.o(i.ctlnetwork) refers to wizchip_conf.o(i.wizchip_gettimeout) for wizchip_gettimeout
+    wizchip_conf.o(i.ctlwizchip) refers to wizchip_conf.o(i.wizchip_sw_reset) for wizchip_sw_reset
+    wizchip_conf.o(i.ctlwizchip) refers to wizchip_conf.o(i.wizchip_init) for wizchip_init
+    wizchip_conf.o(i.ctlwizchip) refers to wizchip_conf.o(i.wizchip_clrinterrupt) for wizchip_clrinterrupt
+    wizchip_conf.o(i.ctlwizchip) refers to wizchip_conf.o(i.wizchip_getinterrupt) for wizchip_getinterrupt
+    wizchip_conf.o(i.ctlwizchip) refers to wizchip_conf.o(i.wizchip_setinterruptmask) for wizchip_setinterruptmask
+    wizchip_conf.o(i.ctlwizchip) refers to wizchip_conf.o(i.wizchip_getinterruptmask) for wizchip_getinterruptmask
+    wizchip_conf.o(i.ctlwizchip) refers to w5500.o(i.WIZCHIP_WRITE) for WIZCHIP_WRITE
+    wizchip_conf.o(i.ctlwizchip) refers to w5500.o(i.WIZCHIP_READ) for WIZCHIP_READ
+    wizchip_conf.o(i.ctlwizchip) refers to wizchip_conf.o(i.wizphy_reset) for wizphy_reset
+    wizchip_conf.o(i.ctlwizchip) refers to wizchip_conf.o(i.wizphy_setphyconf) for wizphy_setphyconf
+    wizchip_conf.o(i.ctlwizchip) refers to wizchip_conf.o(i.wizphy_getphyconf) for wizphy_getphyconf
+    wizchip_conf.o(i.ctlwizchip) refers to wizchip_conf.o(i.wizphy_setphypmode) for wizphy_setphypmode
+    wizchip_conf.o(i.ctlwizchip) refers to wizchip_conf.o(i.wizphy_getphypmode) for wizphy_getphypmode
+    wizchip_conf.o(i.ctlwizchip) refers to wizchip_conf.o(i.wizphy_getphylink) for wizphy_getphylink
+    wizchip_conf.o(i.ctlwizchip) refers to wizchip_conf.o(.data) for WIZCHIP
+    wizchip_conf.o(i.reg_wizchip_bus_cbfunc) refers to wizchip_conf.o(.data) for WIZCHIP
+    wizchip_conf.o(i.reg_wizchip_bus_cbfunc) refers to wizchip_conf.o(i.wizchip_bus_readdata) for wizchip_bus_readdata
+    wizchip_conf.o(i.reg_wizchip_bus_cbfunc) refers to wizchip_conf.o(i.wizchip_bus_writedata) for wizchip_bus_writedata
+    wizchip_conf.o(i.reg_wizchip_cris_cbfunc) refers to wizchip_conf.o(i.wizchip_cris_enter) for wizchip_cris_enter
+    wizchip_conf.o(i.reg_wizchip_cris_cbfunc) refers to wizchip_conf.o(.data) for WIZCHIP
+    wizchip_conf.o(i.reg_wizchip_cris_cbfunc) refers to wizchip_conf.o(i.wizchip_cris_exit) for wizchip_cris_exit
+    wizchip_conf.o(i.reg_wizchip_cs_cbfunc) refers to wizchip_conf.o(i.wizchip_cs_select) for wizchip_cs_select
+    wizchip_conf.o(i.reg_wizchip_cs_cbfunc) refers to wizchip_conf.o(.data) for WIZCHIP
+    wizchip_conf.o(i.reg_wizchip_cs_cbfunc) refers to wizchip_conf.o(i.wizchip_cs_deselect) for wizchip_cs_deselect
+    wizchip_conf.o(i.reg_wizchip_spi_cbfunc) refers to wizchip_conf.o(.data) for WIZCHIP
+    wizchip_conf.o(i.reg_wizchip_spi_cbfunc) refers to wizchip_conf.o(i.wizchip_spi_readbyte) for wizchip_spi_readbyte
+    wizchip_conf.o(i.reg_wizchip_spi_cbfunc) refers to wizchip_conf.o(i.wizchip_spi_writebyte) for wizchip_spi_writebyte
+    wizchip_conf.o(i.reg_wizchip_spiburst_cbfunc) refers to wizchip_conf.o(.data) for WIZCHIP
+    wizchip_conf.o(i.reg_wizchip_spiburst_cbfunc) refers to wizchip_conf.o(i.wizchip_spi_readburst) for wizchip_spi_readburst
+    wizchip_conf.o(i.reg_wizchip_spiburst_cbfunc) refers to wizchip_conf.o(i.wizchip_spi_writeburst) for wizchip_spi_writeburst
+    wizchip_conf.o(i.user_register_function) refers to wizchip_conf.o(i.reg_wizchip_cs_cbfunc) for reg_wizchip_cs_cbfunc
+    wizchip_conf.o(i.user_register_function) refers to wizchip_conf.o(i.reg_wizchip_spi_cbfunc) for reg_wizchip_spi_cbfunc
+    wizchip_conf.o(i.user_register_function) refers to wizchip_conf.o(i.reg_wizchip_cris_cbfunc) for reg_wizchip_cris_cbfunc
+    wizchip_conf.o(i.user_register_function) refers to wizchip_conf.o(i.wizchip_cs_deselect) for wizchip_cs_deselect
+    wizchip_conf.o(i.user_register_function) refers to wizchip_conf.o(i.wizchip_cs_select) for wizchip_cs_select
+    wizchip_conf.o(i.user_register_function) refers to wizchip_conf.o(i.wizchip_spi_writebyte) for wizchip_spi_writebyte
+    wizchip_conf.o(i.user_register_function) refers to wizchip_conf.o(i.wizchip_spi_readbyte) for wizchip_spi_readbyte
+    wizchip_conf.o(i.user_register_function) refers to wizchip_conf.o(i.wizchip_cris_exit) for wizchip_cris_exit
+    wizchip_conf.o(i.user_register_function) refers to wizchip_conf.o(i.wizchip_cris_enter) for wizchip_cris_enter
+    wizchip_conf.o(i.wizchip_clrinterrupt) refers to w5500.o(i.WIZCHIP_WRITE) for WIZCHIP_WRITE
+    wizchip_conf.o(i.wizchip_cs_deselect) refers to driver_spi.o(i.Driver_SPI_Stop) for Driver_SPI_Stop
+    wizchip_conf.o(i.wizchip_cs_select) refers to driver_spi.o(i.Driver_SPI_Start) for Driver_SPI_Start
+    wizchip_conf.o(i.wizchip_getinterrupt) refers to w5500.o(i.WIZCHIP_READ) for WIZCHIP_READ
+    wizchip_conf.o(i.wizchip_getinterruptmask) refers to w5500.o(i.WIZCHIP_READ) for WIZCHIP_READ
+    wizchip_conf.o(i.wizchip_getnetinfo) refers to w5500.o(i.WIZCHIP_READ_BUF) for WIZCHIP_READ_BUF
+    wizchip_conf.o(i.wizchip_getnetinfo) refers to wizchip_conf.o(.data) for _DNS_
+    wizchip_conf.o(i.wizchip_getnetmode) refers to w5500.o(i.WIZCHIP_READ) for WIZCHIP_READ
+    wizchip_conf.o(i.wizchip_gettimeout) refers to w5500.o(i.WIZCHIP_READ) for WIZCHIP_READ
+    wizchip_conf.o(i.wizchip_init) refers to wizchip_conf.o(i.wizchip_sw_reset) for wizchip_sw_reset
+    wizchip_conf.o(i.wizchip_init) refers to w5500.o(i.WIZCHIP_WRITE) for WIZCHIP_WRITE
+    wizchip_conf.o(i.wizchip_setinterruptmask) refers to w5500.o(i.WIZCHIP_WRITE) for WIZCHIP_WRITE
+    wizchip_conf.o(i.wizchip_setnetinfo) refers to w5500.o(i.WIZCHIP_WRITE_BUF) for WIZCHIP_WRITE_BUF
+    wizchip_conf.o(i.wizchip_setnetinfo) refers to wizchip_conf.o(.data) for _DNS_
+    wizchip_conf.o(i.wizchip_setnetmode) refers to w5500.o(i.WIZCHIP_READ) for WIZCHIP_READ
+    wizchip_conf.o(i.wizchip_setnetmode) refers to w5500.o(i.WIZCHIP_WRITE) for WIZCHIP_WRITE
+    wizchip_conf.o(i.wizchip_settimeout) refers to w5500.o(i.WIZCHIP_WRITE) for WIZCHIP_WRITE
+    wizchip_conf.o(i.wizchip_spi_readbyte) refers to driver_spi.o(i.Driver_SPI_ReciveByte) for Driver_SPI_ReciveByte
+    wizchip_conf.o(i.wizchip_spi_writebyte) refers to driver_spi.o(i.Driver_SPI_SendByte) for Driver_SPI_SendByte
+    wizchip_conf.o(i.wizchip_sw_reset) refers to w5500.o(i.WIZCHIP_READ_BUF) for WIZCHIP_READ_BUF
+    wizchip_conf.o(i.wizchip_sw_reset) refers to w5500.o(i.WIZCHIP_WRITE) for WIZCHIP_WRITE
+    wizchip_conf.o(i.wizchip_sw_reset) refers to w5500.o(i.WIZCHIP_READ) for WIZCHIP_READ
+    wizchip_conf.o(i.wizchip_sw_reset) refers to w5500.o(i.WIZCHIP_WRITE_BUF) for WIZCHIP_WRITE_BUF
+    wizchip_conf.o(i.wizphy_getphyconf) refers to w5500.o(i.WIZCHIP_READ) for WIZCHIP_READ
+    wizchip_conf.o(i.wizphy_getphylink) refers to w5500.o(i.WIZCHIP_READ) for WIZCHIP_READ
+    wizchip_conf.o(i.wizphy_getphypmode) refers to w5500.o(i.WIZCHIP_READ) for WIZCHIP_READ
+    wizchip_conf.o(i.wizphy_getphystat) refers to w5500.o(i.WIZCHIP_READ) for WIZCHIP_READ
+    wizchip_conf.o(i.wizphy_reset) refers to w5500.o(i.WIZCHIP_READ) for WIZCHIP_READ
+    wizchip_conf.o(i.wizphy_reset) refers to w5500.o(i.WIZCHIP_WRITE) for WIZCHIP_WRITE
+    wizchip_conf.o(i.wizphy_setphyconf) refers to w5500.o(i.WIZCHIP_WRITE) for WIZCHIP_WRITE
+    wizchip_conf.o(i.wizphy_setphyconf) refers to wizchip_conf.o(i.wizphy_reset) for wizphy_reset
+    wizchip_conf.o(i.wizphy_setphypmode) refers to w5500.o(i.WIZCHIP_READ) for WIZCHIP_READ
+    wizchip_conf.o(i.wizphy_setphypmode) refers to w5500.o(i.WIZCHIP_WRITE) for WIZCHIP_WRITE
+    wizchip_conf.o(i.wizphy_setphypmode) refers to wizchip_conf.o(i.wizphy_reset) for wizphy_reset
+    wizchip_conf.o(.data) refers to wizchip_conf.o(i.wizchip_cris_enter) for wizchip_cris_enter
+    wizchip_conf.o(.data) refers to wizchip_conf.o(i.wizchip_cris_exit) for wizchip_cris_exit
+    wizchip_conf.o(.data) refers to wizchip_conf.o(i.wizchip_cs_select) for wizchip_cs_select
+    wizchip_conf.o(.data) refers to wizchip_conf.o(i.wizchip_cs_deselect) for wizchip_cs_deselect
+    wizchip_conf.o(.data) refers to wizchip_conf.o(i.wizchip_bus_readdata) for wizchip_bus_readdata
+    wizchip_conf.o(.data) refers to wizchip_conf.o(i.wizchip_bus_writedata) for wizchip_bus_writedata
+    app_eth.o(i.App_Eth_Init) refers to driver_spi.o(i.Driver_SPI_Init) for Driver_SPI_Init
+    app_eth.o(i.App_Eth_Init) refers to app_eth.o(i.App_Eth_RST) for App_Eth_RST
+    app_eth.o(i.App_Eth_Init) refers to wizchip_conf.o(i.user_register_function) for user_register_function
+    app_eth.o(i.App_Eth_Init) refers to w5500.o(i.WIZCHIP_WRITE_BUF) for WIZCHIP_WRITE_BUF
+    app_eth.o(i.App_Eth_Init) refers to printf6.o(i.__0printf$6) for __2printf
+    app_eth.o(i.App_Eth_Init) refers to app_eth.o(.data) for ip
+    app_eth.o(i.App_Eth_RST) refers to delay.o(i.Delay_ms) for Delay_ms
+    app_tcp.o(i.App_Tcp_ClientStart) refers to w5500.o(i.WIZCHIP_READ) for WIZCHIP_READ
+    app_tcp.o(i.App_Tcp_ClientStart) refers to socket.o(i.socket) for socket
+    app_tcp.o(i.App_Tcp_ClientStart) refers to printf6.o(i.__0printf$6) for __2printf
+    app_tcp.o(i.App_Tcp_ClientStart) refers to socket.o(i.connect) for connect
+    app_tcp.o(i.App_Tcp_ClientStart) refers to app_tcp.o(i.App_Tcp_SendData) for App_Tcp_SendData
+    app_tcp.o(i.App_Tcp_ClientStart) refers to socket.o(i.close) for close
+    app_tcp.o(i.App_Tcp_ClientStart) refers to app_tcp.o(.data) for self
+    app_tcp.o(i.App_Tcp_ReceiveData) refers to w5500.o(i.WIZCHIP_READ) for WIZCHIP_READ
+    app_tcp.o(i.App_Tcp_ReceiveData) refers to w5500.o(i.WIZCHIP_READ_BUF) for WIZCHIP_READ_BUF
+    app_tcp.o(i.App_Tcp_ReceiveData) refers to printf6.o(i.__0printf$6) for __2printf
+    app_tcp.o(i.App_Tcp_ReceiveData) refers to w5500.o(i.WIZCHIP_WRITE) for WIZCHIP_WRITE
+    app_tcp.o(i.App_Tcp_ReceiveData) refers to w5500.o(i.getSn_RX_RSR) for getSn_RX_RSR
+    app_tcp.o(i.App_Tcp_ReceiveData) refers to socket.o(i.recv) for recv
+    app_tcp.o(i.App_Tcp_ReceiveData) refers to app_tcp.o(.data) for connected
+    app_tcp.o(i.App_Tcp_SendData) refers to w5500.o(i.WIZCHIP_READ) for WIZCHIP_READ
+    app_tcp.o(i.App_Tcp_SendData) refers to socket.o(i.send) for send
+    app_tcp.o(i.App_Tcp_ServerStart) refers to w5500.o(i.WIZCHIP_READ) for WIZCHIP_READ
+    app_tcp.o(i.App_Tcp_ServerStart) refers to socket.o(i.socket) for socket
+    app_tcp.o(i.App_Tcp_ServerStart) refers to printf6.o(i.__0printf$6) for __2printf
+    app_tcp.o(i.App_Tcp_ServerStart) refers to socket.o(i.listen) for listen
+    app_tcp.o(i.App_Tcp_ServerStart) refers to socket.o(i.close) for close
+    app_tcp.o(i.App_Tcp_ServerStart) refers to app_tcp.o(.data) for self
+    app_udp.o(i.App_UDP_ReceiveData) refers to strlen.o(.text) for strlen
+    app_udp.o(i.App_UDP_ReceiveData) refers to memseta.o(.text) for __aeabi_memclr
+    app_udp.o(i.App_UDP_ReceiveData) refers to w5500.o(i.WIZCHIP_READ) for WIZCHIP_READ
+    app_udp.o(i.App_UDP_ReceiveData) refers to socket.o(i.socket) for socket
+    app_udp.o(i.App_UDP_ReceiveData) refers to printf6.o(i.__0printf$6) for __2printf
+    app_udp.o(i.App_UDP_ReceiveData) refers to w5500.o(i.WIZCHIP_WRITE) for WIZCHIP_WRITE
+    app_udp.o(i.App_UDP_ReceiveData) refers to w5500.o(i.getSn_RX_RSR) for getSn_RX_RSR
+    app_udp.o(i.App_UDP_ReceiveData) refers to socket.o(i.recvfrom) for recvfrom
+    app_udp.o(i.App_UDP_SendData) refers to w5500.o(i.WIZCHIP_READ) for WIZCHIP_READ
+    app_udp.o(i.App_UDP_SendData) refers to socket.o(i.socket) for socket
+    app_udp.o(i.App_UDP_SendData) refers to printf6.o(i.__0printf$6) for __2printf
+    app_udp.o(i.App_UDP_SendData) refers to socket.o(i.sendto) for sendto
+    app_httpserver.o(i.App_HttpServer_DoAction) refers to driver_led.o(i.Drviver_LED_On) for Drviver_LED_On
+    app_httpserver.o(i.App_HttpServer_DoAction) refers to driver_led.o(i.Drviver_LED_Off) for Drviver_LED_Off
+    app_httpserver.o(i.App_HttpServer_DoAction) refers to driver_led.o(i.Drviver_LED_Toggle) for Drviver_LED_Toggle
+    app_httpserver.o(i.App_HttpServer_ParseUrl) refers to strstr.o(.text) for strstr
+    app_httpserver.o(i.App_HttpServer_ParseUrl) refers to app_httpserver.o(i.App_HttpServer_DoAction) for App_HttpServer_DoAction
+    app_httpserver.o(i.App_HttpServer_Start) refers to httpserver.o(i.httpServer_run) for httpServer_run
+    app_httpserver.o(i.App_HttpSever_Init) refers to driver_led.o(i.Driver_LED_Init) for Driver_LED_Init
+    app_httpserver.o(i.App_HttpSever_Init) refers to httpserver.o(i.httpServer_init) for httpServer_init
+    app_httpserver.o(i.App_HttpSever_Init) refers to httpserver.o(i.reg_httpServer_webContent) for reg_httpServer_webContent
+    app_httpserver.o(i.App_HttpSever_Init) refers to app_httpserver.o(.data) for sockeList
+    app_httpserver.o(i.App_HttpSever_Init) refers to app_httpserver.o(.bss) for rxBuff
+    app_httpserver.o(i.App_HttpSever_Init) refers to app_httpserver.o(.constdata) for content
+    entry.o(.ARM.Collect$$$$00000000) refers (Special) to entry10a.o(.ARM.Collect$$$$0000000F) for __rt_final_cpp
+    entry.o(.ARM.Collect$$$$00000000) refers (Special) to entry11a.o(.ARM.Collect$$$$00000011) for __rt_final_exit
+    entry.o(.ARM.Collect$$$$00000000) refers (Special) to entry12b.o(.ARM.Collect$$$$0000000E) for __rt_lib_shutdown_fini
+    entry.o(.ARM.Collect$$$$00000000) refers (Special) to entry7b.o(.ARM.Collect$$$$00000008) for _main_clock
+    entry.o(.ARM.Collect$$$$00000000) refers (Special) to entry8b.o(.ARM.Collect$$$$0000000A) for _main_cpp_init
+    entry.o(.ARM.Collect$$$$00000000) refers (Special) to entry9a.o(.ARM.Collect$$$$0000000B) for _main_init
+    entry.o(.ARM.Collect$$$$00000000) refers (Special) to entry5.o(.ARM.Collect$$$$00000004) for _main_scatterload
+    entry.o(.ARM.Collect$$$$00000000) refers (Special) to entry2.o(.ARM.Collect$$$$00000001) for _main_stk
+    strtok.o(.text) refers to strtok.o(.data) for .data
+    strtok_r.o(.text) refers to strtok_r.o(.data) for .data
+    printfb.o(i.__0fprintf$bare) refers to printfb.o(i._printf_core) for _printf_core
+    printfb.o(i.__0fprintf$bare) refers to driver_usart.o(i.fputc) for fputc
+    printfb.o(i.__0printf$bare) refers to printfb.o(i._printf_core) for _printf_core
+    printfb.o(i.__0printf$bare) refers to driver_usart.o(i.fputc) for fputc
+    printfb.o(i.__0printf$bare) refers to stdout.o(.data) for __stdout
+    printfb.o(i.__0snprintf$bare) refers to printfb.o(i._printf_core) for _printf_core
+    printfb.o(i.__0snprintf$bare) refers to printfb.o(i._snputc) for _snputc
+    printfb.o(i.__0sprintf$bare) refers to printfb.o(i._printf_core) for _printf_core
+    printfb.o(i.__0sprintf$bare) refers to printfb.o(i._sputc) for _sputc
+    printfb.o(i.__0vfprintf$bare) refers to printfb.o(i._printf_core) for _printf_core
+    printfb.o(i.__0vfprintf$bare) refers to driver_usart.o(i.fputc) for fputc
+    printfb.o(i.__0vprintf$bare) refers to printfb.o(i._printf_core) for _printf_core
+    printfb.o(i.__0vprintf$bare) refers to driver_usart.o(i.fputc) for fputc
+    printfb.o(i.__0vprintf$bare) refers to stdout.o(.data) for __stdout
+    printfb.o(i.__0vsnprintf$bare) refers to printfb.o(i._printf_core) for _printf_core
+    printfb.o(i.__0vsnprintf$bare) refers to printfb.o(i._snputc) for _snputc
+    printfb.o(i.__0vsprintf$bare) refers to printfb.o(i._printf_core) for _printf_core
+    printfb.o(i.__0vsprintf$bare) refers to printfb.o(i._sputc) for _sputc
+    printf0.o(i.__0fprintf$0) refers to printf0.o(i._printf_core) for _printf_core
+    printf0.o(i.__0fprintf$0) refers to driver_usart.o(i.fputc) for fputc
+    printf0.o(i.__0printf$0) refers to printf0.o(i._printf_core) for _printf_core
+    printf0.o(i.__0printf$0) refers to driver_usart.o(i.fputc) for fputc
+    printf0.o(i.__0printf$0) refers to stdout.o(.data) for __stdout
+    printf0.o(i.__0snprintf$0) refers to printf0.o(i._printf_core) for _printf_core
+    printf0.o(i.__0snprintf$0) refers to printf0.o(i._snputc) for _snputc
+    printf0.o(i.__0sprintf$0) refers to printf0.o(i._printf_core) for _printf_core
+    printf0.o(i.__0sprintf$0) refers to printf0.o(i._sputc) for _sputc
+    printf0.o(i.__0vfprintf$0) refers to printf0.o(i._printf_core) for _printf_core
+    printf0.o(i.__0vfprintf$0) refers to driver_usart.o(i.fputc) for fputc
+    printf0.o(i.__0vprintf$0) refers to printf0.o(i._printf_core) for _printf_core
+    printf0.o(i.__0vprintf$0) refers to driver_usart.o(i.fputc) for fputc
+    printf0.o(i.__0vprintf$0) refers to stdout.o(.data) for __stdout
+    printf0.o(i.__0vsnprintf$0) refers to printf0.o(i._printf_core) for _printf_core
+    printf0.o(i.__0vsnprintf$0) refers to printf0.o(i._snputc) for _snputc
+    printf0.o(i.__0vsprintf$0) refers to printf0.o(i._printf_core) for _printf_core
+    printf0.o(i.__0vsprintf$0) refers to printf0.o(i._sputc) for _sputc
+    printf1.o(i.__0fprintf$1) refers to printf1.o(i._printf_core) for _printf_core
+    printf1.o(i.__0fprintf$1) refers to driver_usart.o(i.fputc) for fputc
+    printf1.o(i.__0printf$1) refers to printf1.o(i._printf_core) for _printf_core
+    printf1.o(i.__0printf$1) refers to driver_usart.o(i.fputc) for fputc
+    printf1.o(i.__0printf$1) refers to stdout.o(.data) for __stdout
+    printf1.o(i.__0snprintf$1) refers to printf1.o(i._printf_core) for _printf_core
+    printf1.o(i.__0snprintf$1) refers to printf1.o(i._snputc) for _snputc
+    printf1.o(i.__0sprintf$1) refers to printf1.o(i._printf_core) for _printf_core
+    printf1.o(i.__0sprintf$1) refers to printf1.o(i._sputc) for _sputc
+    printf1.o(i.__0vfprintf$1) refers to printf1.o(i._printf_core) for _printf_core
+    printf1.o(i.__0vfprintf$1) refers to driver_usart.o(i.fputc) for fputc
+    printf1.o(i.__0vprintf$1) refers to printf1.o(i._printf_core) for _printf_core
+    printf1.o(i.__0vprintf$1) refers to driver_usart.o(i.fputc) for fputc
+    printf1.o(i.__0vprintf$1) refers to stdout.o(.data) for __stdout
+    printf1.o(i.__0vsnprintf$1) refers to printf1.o(i._printf_core) for _printf_core
+    printf1.o(i.__0vsnprintf$1) refers to printf1.o(i._snputc) for _snputc
+    printf1.o(i.__0vsprintf$1) refers to printf1.o(i._printf_core) for _printf_core
+    printf1.o(i.__0vsprintf$1) refers to printf1.o(i._sputc) for _sputc
+    printf1.o(i._printf_core) refers to uidiv.o(.text) for __aeabi_uidivmod
+    printf2.o(i.__0fprintf$2) refers to printf2.o(i._printf_core) for _printf_core
+    printf2.o(i.__0fprintf$2) refers to driver_usart.o(i.fputc) for fputc
+    printf2.o(i.__0printf$2) refers to printf2.o(i._printf_core) for _printf_core
+    printf2.o(i.__0printf$2) refers to driver_usart.o(i.fputc) for fputc
+    printf2.o(i.__0printf$2) refers to stdout.o(.data) for __stdout
+    printf2.o(i.__0snprintf$2) refers to printf2.o(i._printf_core) for _printf_core
+    printf2.o(i.__0snprintf$2) refers to printf2.o(i._snputc) for _snputc
+    printf2.o(i.__0sprintf$2) refers to printf2.o(i._printf_core) for _printf_core
+    printf2.o(i.__0sprintf$2) refers to printf2.o(i._sputc) for _sputc
+    printf2.o(i.__0vfprintf$2) refers to printf2.o(i._printf_core) for _printf_core
+    printf2.o(i.__0vfprintf$2) refers to driver_usart.o(i.fputc) for fputc
+    printf2.o(i.__0vprintf$2) refers to printf2.o(i._printf_core) for _printf_core
+    printf2.o(i.__0vprintf$2) refers to driver_usart.o(i.fputc) for fputc
+    printf2.o(i.__0vprintf$2) refers to stdout.o(.data) for __stdout
+    printf2.o(i.__0vsnprintf$2) refers to printf2.o(i._printf_core) for _printf_core
+    printf2.o(i.__0vsnprintf$2) refers to printf2.o(i._snputc) for _snputc
+    printf2.o(i.__0vsprintf$2) refers to printf2.o(i._printf_core) for _printf_core
+    printf2.o(i.__0vsprintf$2) refers to printf2.o(i._sputc) for _sputc
+    printf3.o(i.__0fprintf$3) refers to printf3.o(i._printf_core) for _printf_core
+    printf3.o(i.__0fprintf$3) refers to driver_usart.o(i.fputc) for fputc
+    printf3.o(i.__0printf$3) refers to printf3.o(i._printf_core) for _printf_core
+    printf3.o(i.__0printf$3) refers to driver_usart.o(i.fputc) for fputc
+    printf3.o(i.__0printf$3) refers to stdout.o(.data) for __stdout
+    printf3.o(i.__0snprintf$3) refers to printf3.o(i._printf_core) for _printf_core
+    printf3.o(i.__0snprintf$3) refers to printf3.o(i._snputc) for _snputc
+    printf3.o(i.__0sprintf$3) refers to printf3.o(i._printf_core) for _printf_core
+    printf3.o(i.__0sprintf$3) refers to printf3.o(i._sputc) for _sputc
+    printf3.o(i.__0vfprintf$3) refers to printf3.o(i._printf_core) for _printf_core
+    printf3.o(i.__0vfprintf$3) refers to driver_usart.o(i.fputc) for fputc
+    printf3.o(i.__0vprintf$3) refers to printf3.o(i._printf_core) for _printf_core
+    printf3.o(i.__0vprintf$3) refers to driver_usart.o(i.fputc) for fputc
+    printf3.o(i.__0vprintf$3) refers to stdout.o(.data) for __stdout
+    printf3.o(i.__0vsnprintf$3) refers to printf3.o(i._printf_core) for _printf_core
+    printf3.o(i.__0vsnprintf$3) refers to printf3.o(i._snputc) for _snputc
+    printf3.o(i.__0vsprintf$3) refers to printf3.o(i._printf_core) for _printf_core
+    printf3.o(i.__0vsprintf$3) refers to printf3.o(i._sputc) for _sputc
+    printf3.o(i._printf_core) refers to uidiv.o(.text) for __aeabi_uidivmod
+    printf4.o(i.__0fprintf$4) refers to printf4.o(i._printf_core) for _printf_core
+    printf4.o(i.__0fprintf$4) refers to driver_usart.o(i.fputc) for fputc
+    printf4.o(i.__0printf$4) refers to printf4.o(i._printf_core) for _printf_core
+    printf4.o(i.__0printf$4) refers to driver_usart.o(i.fputc) for fputc
+    printf4.o(i.__0printf$4) refers to stdout.o(.data) for __stdout
+    printf4.o(i.__0snprintf$4) refers to printf4.o(i._printf_core) for _printf_core
+    printf4.o(i.__0snprintf$4) refers to printf4.o(i._snputc) for _snputc
+    printf4.o(i.__0sprintf$4) refers to printf4.o(i._printf_core) for _printf_core
+    printf4.o(i.__0sprintf$4) refers to printf4.o(i._sputc) for _sputc
+    printf4.o(i.__0vfprintf$4) refers to printf4.o(i._printf_core) for _printf_core
+    printf4.o(i.__0vfprintf$4) refers to driver_usart.o(i.fputc) for fputc
+    printf4.o(i.__0vprintf$4) refers to printf4.o(i._printf_core) for _printf_core
+    printf4.o(i.__0vprintf$4) refers to driver_usart.o(i.fputc) for fputc
+    printf4.o(i.__0vprintf$4) refers to stdout.o(.data) for __stdout
+    printf4.o(i.__0vsnprintf$4) refers to printf4.o(i._printf_core) for _printf_core
+    printf4.o(i.__0vsnprintf$4) refers to printf4.o(i._snputc) for _snputc
+    printf4.o(i.__0vsprintf$4) refers to printf4.o(i._printf_core) for _printf_core
+    printf4.o(i.__0vsprintf$4) refers to printf4.o(i._sputc) for _sputc
+    printf4.o(i._printf_core) refers to uldiv.o(.text) for __aeabi_uldivmod
+    printf5.o(i.__0fprintf$5) refers to printf5.o(i._printf_core) for _printf_core
+    printf5.o(i.__0fprintf$5) refers to driver_usart.o(i.fputc) for fputc
+    printf5.o(i.__0printf$5) refers to printf5.o(i._printf_core) for _printf_core
+    printf5.o(i.__0printf$5) refers to driver_usart.o(i.fputc) for fputc
+    printf5.o(i.__0printf$5) refers to stdout.o(.data) for __stdout
+    printf5.o(i.__0snprintf$5) refers to printf5.o(i._printf_core) for _printf_core
+    printf5.o(i.__0snprintf$5) refers to printf5.o(i._snputc) for _snputc
+    printf5.o(i.__0sprintf$5) refers to printf5.o(i._printf_core) for _printf_core
+    printf5.o(i.__0sprintf$5) refers to printf5.o(i._sputc) for _sputc
+    printf5.o(i.__0vfprintf$5) refers to printf5.o(i._printf_core) for _printf_core
+    printf5.o(i.__0vfprintf$5) refers to driver_usart.o(i.fputc) for fputc
+    printf5.o(i.__0vprintf$5) refers to printf5.o(i._printf_core) for _printf_core
+    printf5.o(i.__0vprintf$5) refers to driver_usart.o(i.fputc) for fputc
+    printf5.o(i.__0vprintf$5) refers to stdout.o(.data) for __stdout
+    printf5.o(i.__0vsnprintf$5) refers to printf5.o(i._printf_core) for _printf_core
+    printf5.o(i.__0vsnprintf$5) refers to printf5.o(i._snputc) for _snputc
+    printf5.o(i.__0vsprintf$5) refers to printf5.o(i._printf_core) for _printf_core
+    printf5.o(i.__0vsprintf$5) refers to printf5.o(i._sputc) for _sputc
+    printf5.o(i._printf_core) refers to uldiv.o(.text) for __aeabi_uldivmod
+    printf6.o(i.__0fprintf$6) refers to printf6.o(i._printf_core) for _printf_core
+    printf6.o(i.__0fprintf$6) refers to driver_usart.o(i.fputc) for fputc
+    printf6.o(i.__0printf$6) refers to printf6.o(i._printf_core) for _printf_core
+    printf6.o(i.__0printf$6) refers to driver_usart.o(i.fputc) for fputc
+    printf6.o(i.__0printf$6) refers to stdout.o(.data) for __stdout
+    printf6.o(i.__0snprintf$6) refers to printf6.o(i._printf_core) for _printf_core
+    printf6.o(i.__0snprintf$6) refers to printf6.o(i._snputc) for _snputc
+    printf6.o(i.__0sprintf$6) refers to printf6.o(i._printf_core) for _printf_core
+    printf6.o(i.__0sprintf$6) refers to printf6.o(i._sputc) for _sputc
+    printf6.o(i.__0vfprintf$6) refers to printf6.o(i._printf_core) for _printf_core
+    printf6.o(i.__0vfprintf$6) refers to driver_usart.o(i.fputc) for fputc
+    printf6.o(i.__0vprintf$6) refers to printf6.o(i._printf_core) for _printf_core
+    printf6.o(i.__0vprintf$6) refers to driver_usart.o(i.fputc) for fputc
+    printf6.o(i.__0vprintf$6) refers to stdout.o(.data) for __stdout
+    printf6.o(i.__0vsnprintf$6) refers to printf6.o(i._printf_core) for _printf_core
+    printf6.o(i.__0vsnprintf$6) refers to printf6.o(i._snputc) for _snputc
+    printf6.o(i.__0vsprintf$6) refers to printf6.o(i._printf_core) for _printf_core
+    printf6.o(i.__0vsprintf$6) refers to printf6.o(i._sputc) for _sputc
+    printf6.o(i._printf_core) refers to printf6.o(i._printf_pre_padding) for _printf_pre_padding
+    printf6.o(i._printf_core) refers to uidiv.o(.text) for __aeabi_uidivmod
+    printf6.o(i._printf_core) refers to printf6.o(i._printf_post_padding) for _printf_post_padding
+    printf7.o(i.__0fprintf$7) refers to printf7.o(i._printf_core) for _printf_core
+    printf7.o(i.__0fprintf$7) refers to driver_usart.o(i.fputc) for fputc
+    printf7.o(i.__0printf$7) refers to printf7.o(i._printf_core) for _printf_core
+    printf7.o(i.__0printf$7) refers to driver_usart.o(i.fputc) for fputc
+    printf7.o(i.__0printf$7) refers to stdout.o(.data) for __stdout
+    printf7.o(i.__0snprintf$7) refers to printf7.o(i._printf_core) for _printf_core
+    printf7.o(i.__0snprintf$7) refers to printf7.o(i._snputc) for _snputc
+    printf7.o(i.__0sprintf$7) refers to printf7.o(i._printf_core) for _printf_core
+    printf7.o(i.__0sprintf$7) refers to printf7.o(i._sputc) for _sputc
+    printf7.o(i.__0vfprintf$7) refers to printf7.o(i._printf_core) for _printf_core
+    printf7.o(i.__0vfprintf$7) refers to driver_usart.o(i.fputc) for fputc
+    printf7.o(i.__0vprintf$7) refers to printf7.o(i._printf_core) for _printf_core
+    printf7.o(i.__0vprintf$7) refers to driver_usart.o(i.fputc) for fputc
+    printf7.o(i.__0vprintf$7) refers to stdout.o(.data) for __stdout
+    printf7.o(i.__0vsnprintf$7) refers to printf7.o(i._printf_core) for _printf_core
+    printf7.o(i.__0vsnprintf$7) refers to printf7.o(i._snputc) for _snputc
+    printf7.o(i.__0vsprintf$7) refers to printf7.o(i._printf_core) for _printf_core
+    printf7.o(i.__0vsprintf$7) refers to printf7.o(i._sputc) for _sputc
+    printf7.o(i._printf_core) refers to printf7.o(i._printf_pre_padding) for _printf_pre_padding
+    printf7.o(i._printf_core) refers to uldiv.o(.text) for __aeabi_uldivmod
+    printf7.o(i._printf_core) refers to printf7.o(i._printf_post_padding) for _printf_post_padding
+    printf8.o(i.__0fprintf$8) refers to printf8.o(i._printf_core) for _printf_core
+    printf8.o(i.__0fprintf$8) refers to driver_usart.o(i.fputc) for fputc
+    printf8.o(i.__0printf$8) refers to printf8.o(i._printf_core) for _printf_core
+    printf8.o(i.__0printf$8) refers to driver_usart.o(i.fputc) for fputc
+    printf8.o(i.__0printf$8) refers to stdout.o(.data) for __stdout
+    printf8.o(i.__0snprintf$8) refers to printf8.o(i._printf_core) for _printf_core
+    printf8.o(i.__0snprintf$8) refers to printf8.o(i._snputc) for _snputc
+    printf8.o(i.__0sprintf$8) refers to printf8.o(i._printf_core) for _printf_core
+    printf8.o(i.__0sprintf$8) refers to printf8.o(i._sputc) for _sputc
+    printf8.o(i.__0vfprintf$8) refers to printf8.o(i._printf_core) for _printf_core
+    printf8.o(i.__0vfprintf$8) refers to driver_usart.o(i.fputc) for fputc
+    printf8.o(i.__0vprintf$8) refers to printf8.o(i._printf_core) for _printf_core
+    printf8.o(i.__0vprintf$8) refers to driver_usart.o(i.fputc) for fputc
+    printf8.o(i.__0vprintf$8) refers to stdout.o(.data) for __stdout
+    printf8.o(i.__0vsnprintf$8) refers to printf8.o(i._printf_core) for _printf_core
+    printf8.o(i.__0vsnprintf$8) refers to printf8.o(i._snputc) for _snputc
+    printf8.o(i.__0vsprintf$8) refers to printf8.o(i._printf_core) for _printf_core
+    printf8.o(i.__0vsprintf$8) refers to printf8.o(i._sputc) for _sputc
+    printf8.o(i._printf_core) refers to printf8.o(i._printf_pre_padding) for _printf_pre_padding
+    printf8.o(i._printf_core) refers to uldiv.o(.text) for __aeabi_uldivmod
+    printf8.o(i._printf_core) refers to printf8.o(i._printf_post_padding) for _printf_post_padding
+    printfa.o(i.__0fprintf) refers (Special) to iusefp.o(.text) for __I$use$fp
+    printfa.o(i.__0fprintf) refers to printfa.o(i._printf_core) for _printf_core
+    printfa.o(i.__0fprintf) refers to driver_usart.o(i.fputc) for fputc
+    printfa.o(i.__0printf) refers (Special) to iusefp.o(.text) for __I$use$fp
+    printfa.o(i.__0printf) refers to printfa.o(i._printf_core) for _printf_core
+    printfa.o(i.__0printf) refers to driver_usart.o(i.fputc) for fputc
+    printfa.o(i.__0printf) refers to stdout.o(.data) for __stdout
+    printfa.o(i.__0snprintf) refers (Special) to iusefp.o(.text) for __I$use$fp
+    printfa.o(i.__0snprintf) refers to printfa.o(i._printf_core) for _printf_core
+    printfa.o(i.__0snprintf) refers to printfa.o(i._snputc) for _snputc
+    printfa.o(i.__0sprintf) refers (Special) to iusefp.o(.text) for __I$use$fp
+    printfa.o(i.__0sprintf) refers to printfa.o(i._printf_core) for _printf_core
+    printfa.o(i.__0sprintf) refers to printfa.o(i._sputc) for _sputc
+    printfa.o(i.__0vfprintf) refers (Special) to iusefp.o(.text) for __I$use$fp
+    printfa.o(i.__0vfprintf) refers to printfa.o(i._printf_core) for _printf_core
+    printfa.o(i.__0vfprintf) refers to driver_usart.o(i.fputc) for fputc
+    printfa.o(i.__0vprintf) refers (Special) to iusefp.o(.text) for __I$use$fp
+    printfa.o(i.__0vprintf) refers to printfa.o(i._printf_core) for _printf_core
+    printfa.o(i.__0vprintf) refers to driver_usart.o(i.fputc) for fputc
+    printfa.o(i.__0vprintf) refers to stdout.o(.data) for __stdout
+    printfa.o(i.__0vsnprintf) refers (Special) to iusefp.o(.text) for __I$use$fp
+    printfa.o(i.__0vsnprintf) refers to printfa.o(i._printf_core) for _printf_core
+    printfa.o(i.__0vsnprintf) refers to printfa.o(i._snputc) for _snputc
+    printfa.o(i.__0vsprintf) refers (Special) to iusefp.o(.text) for __I$use$fp
+    printfa.o(i.__0vsprintf) refers to printfa.o(i._printf_core) for _printf_core
+    printfa.o(i.__0vsprintf) refers to printfa.o(i._sputc) for _sputc
+    printfa.o(i._fp_digits) refers (Special) to iusefp.o(.text) for __I$use$fp
+    printfa.o(i._fp_digits) refers to dmul.o(.text) for __aeabi_dmul
+    printfa.o(i._fp_digits) refers to ddiv.o(.text) for __aeabi_ddiv
+    printfa.o(i._fp_digits) refers to cdrcmple.o(.text) for __aeabi_cdrcmple
+    printfa.o(i._fp_digits) refers to dadd.o(.text) for __aeabi_dadd
+    printfa.o(i._fp_digits) refers to dfixul.o(.text) for __aeabi_d2ulz
+    printfa.o(i._fp_digits) refers to uldiv.o(.text) for __aeabi_uldivmod
+    printfa.o(i._printf_core) refers (Special) to iusefp.o(.text) for __I$use$fp
+    printfa.o(i._printf_core) refers to printfa.o(i._printf_pre_padding) for _printf_pre_padding
+    printfa.o(i._printf_core) refers to uldiv.o(.text) for __aeabi_uldivmod
+    printfa.o(i._printf_core) refers to printfa.o(i._printf_post_padding) for _printf_post_padding
+    printfa.o(i._printf_core) refers to printfa.o(i._fp_digits) for _fp_digits
+    printfa.o(i._printf_core) refers to uidiv.o(.text) for __aeabi_uidivmod
+    printfa.o(i._printf_post_padding) refers (Special) to iusefp.o(.text) for __I$use$fp
+    printfa.o(i._printf_pre_padding) refers (Special) to iusefp.o(.text) for __I$use$fp
+    printfa.o(i._snputc) refers (Special) to iusefp.o(.text) for __I$use$fp
+    printfa.o(i._sputc) refers (Special) to iusefp.o(.text) for __I$use$fp
+    malloc.o(i.free) refers to mvars.o(.data) for __microlib_freelist
+    malloc.o(i.malloc) refers to mvars.o(.data) for __microlib_freelist_initialised
+    malloc.o(i.malloc) refers to mvars.o(.data) for __microlib_freelist
+    malloc.o(i.malloc) refers to startup_stm32f10x_hd.o(HEAP) for __heap_base
+    mallocr.o(i.__free$realloc) refers to mvars.o(.data) for __microlib_freelist
+    mallocr.o(i.__malloc$realloc) refers to mallocr.o(i.internal_alloc) for internal_alloc
+    mallocr.o(i.__malloc$realloc) refers to mvars.o(.data) for __microlib_freelist_initialised
+    mallocr.o(i.__malloc$realloc) refers to startup_stm32f10x_hd.o(HEAP) for __heap_base
+    mallocr.o(i.__malloc$realloc) refers to mvars.o(.data) for __microlib_freelist
+    mallocr.o(i.internal_alloc) refers to memcpya.o(.text) for __aeabi_memcpy
+    mallocr.o(i.internal_alloc) refers to mvars.o(.data) for __microlib_freelist
+    mallocr.o(i.realloc) refers to mallocr.o(i.__free$realloc) for __free$realloc
+    mallocr.o(i.realloc) refers to mallocr.o(i.internal_alloc) for internal_alloc
+    mallocr.o(i.realloc) refers to mallocr.o(i.__malloc$realloc) for __malloc$realloc
+    mallocr.o(i.realloc) refers to mvars.o(.data) for __microlib_freelist
+    malloca.o(i.__aligned_malloc) refers to mvars.o(.data) for __microlib_freelist_initialised
+    malloca.o(i.__aligned_malloc) refers to mvars.o(.data) for __microlib_freelist
+    malloca.o(i.__aligned_malloc) refers to startup_stm32f10x_hd.o(HEAP) for __heap_base
+    malloca.o(i.__free$memalign) refers to mvars.o(.data) for __microlib_freelist
+    malloca.o(i.__malloc$memalign) refers to malloca.o(i.__aligned_malloc) for __aligned_malloc
+    mallocra.o(i.__aligned_malloc$realloc) refers to mallocra.o(i.internal_alloc) for internal_alloc
+    mallocra.o(i.__aligned_malloc$realloc) refers to mvars.o(.data) for __microlib_freelist_initialised
+    mallocra.o(i.__aligned_malloc$realloc) refers to startup_stm32f10x_hd.o(HEAP) for __heap_base
+    mallocra.o(i.__aligned_malloc$realloc) refers to mvars.o(.data) for __microlib_freelist
+    mallocra.o(i.__free$realloc$memalign) refers to mvars.o(.data) for __microlib_freelist
+    mallocra.o(i.__malloc$realloc$memalign) refers to mallocra.o(i.__aligned_malloc$realloc) for __aligned_malloc$realloc
+    mallocra.o(i.__realloc$memalign) refers to mallocra.o(i.__free$realloc$memalign) for __free$realloc$memalign
+    mallocra.o(i.__realloc$memalign) refers to mallocra.o(i.internal_alloc) for internal_alloc
+    mallocra.o(i.__realloc$memalign) refers to mallocra.o(i.__malloc$realloc$memalign) for __malloc$realloc$memalign
+    mallocra.o(i.__realloc$memalign) refers to mvars.o(.data) for __microlib_freelist
+    mallocra.o(i.internal_alloc) refers to memcpya.o(.text) for __aeabi_memcpy
+    mallocra.o(i.internal_alloc) refers to mvars.o(.data) for __microlib_freelist
+    entry2.o(.ARM.Collect$$$$00000001) refers to entry2.o(.ARM.Collect$$$$00002712) for __lit__00000000
+    entry2.o(.ARM.Collect$$$$00002712) refers to startup_stm32f10x_hd.o(STACK) for __initial_sp
+    entry2.o(__vectab_stack_and_reset_area) refers to startup_stm32f10x_hd.o(STACK) for __initial_sp
+    entry2.o(__vectab_stack_and_reset_area) refers to entry.o(.ARM.Collect$$$$00000000) for __main
+    entry5.o(.ARM.Collect$$$$00000004) refers to init.o(.text) for __scatterload
+    entry9a.o(.ARM.Collect$$$$0000000B) refers to main.o(i.main) for main
+    entry9b.o(.ARM.Collect$$$$0000000C) refers to main.o(i.main) for main
+    uldiv.o(.text) refers to llushr.o(.text) for __aeabi_llsr
+    uldiv.o(.text) refers to llshl.o(.text) for __aeabi_llsl
+    dadd.o(.text) refers to llshl.o(.text) for __aeabi_llsl
+    dadd.o(.text) refers to llsshr.o(.text) for __aeabi_lasr
+    dadd.o(.text) refers to depilogue.o(.text) for _double_epilogue
+    dmul.o(.text) refers to depilogue.o(.text) for _double_epilogue
+    ddiv.o(.text) refers to depilogue.o(.text) for _double_round
+    dfixul.o(.text) refers to llushr.o(.text) for __aeabi_llsr
+    dfixul.o(.text) refers to llshl.o(.text) for __aeabi_llsl
+    init.o(.text) refers to entry5.o(.ARM.Collect$$$$00000004) for __main_after_scatterload
+    depilogue.o(.text) refers to llshl.o(.text) for __aeabi_llsl
+    depilogue.o(.text) refers to llushr.o(.text) for __aeabi_llsr
+
+
+==============================================================================
+
+Removing Unused input sections from the image.
+
+    Removing core_cm3.o(.emb_text), (32 bytes).
+    Removing system_stm32f10x.o(i.SystemCoreClockUpdate), (164 bytes).
+    Removing system_stm32f10x.o(.data), (20 bytes).
+    Removing delay.o(i.Delay_s), (26 bytes).
+    Removing driver_usart.o(i.Driver_USART1_ReceiveChar), (28 bytes).
+    Removing driver_usart.o(i.Driver_USART1_ReceiveString), (52 bytes).
+    Removing driver_usart.o(i.Driver_USART1_SendString), (26 bytes).
+    Removing driver_led.o(i.Drviver_LED_OffAll), (28 bytes).
+    Removing driver_led.o(i.Drviver_LED_OnAll), (28 bytes).
+    Removing httpparser.o(i.ATOI), (36 bytes).
+    Removing httpparser.o(i.C2D), (54 bytes).
+    Removing httpparser.o(i.get_http_param_value), (220 bytes).
+    Removing httpparser.o(i.inet_addr_), (96 bytes).
+    Removing httpparser.o(i.replacetochar), (26 bytes).
+    Removing httpparser.o(i.unescape_http_url), (62 bytes).
+    Removing httpparser.o(.bss), (256 bytes).
+    Removing httpparser.o(.constdata), (271 bytes).
+    Removing httpserver.o(i.display_reg_webContent_list), (320 bytes).
+    Removing httpserver.o(i.httpServer_time_handler), (16 bytes).
+    Removing httpserver.o(i.reg_httpServer_cbfunc), (24 bytes).
+    Removing httputil.o(.constdata), (271 bytes).
+    Removing socket.o(i.connect), (348 bytes).
+    Removing socket.o(i.ctlsocket), (300 bytes).
+    Removing socket.o(i.getsockopt), (408 bytes).
+    Removing socket.o(i.recvfrom), (780 bytes).
+    Removing socket.o(i.sendto), (524 bytes).
+    Removing socket.o(i.setsockopt), (398 bytes).
+    Removing w5500.o(i.wiz_recv_ignore), (102 bytes).
+    Removing wizchip_conf.o(i.ctlnetwork), (80 bytes).
+    Removing wizchip_conf.o(i.ctlwizchip), (288 bytes).
+    Removing wizchip_conf.o(i.reg_wizchip_bus_cbfunc), (52 bytes).
+    Removing wizchip_conf.o(i.reg_wizchip_spiburst_cbfunc), (52 bytes).
+    Removing wizchip_conf.o(i.wizchip_clrinterrupt), (60 bytes).
+    Removing wizchip_conf.o(i.wizchip_getinterrupt), (42 bytes).
+    Removing wizchip_conf.o(i.wizchip_getinterruptmask), (40 bytes).
+    Removing wizchip_conf.o(i.wizchip_getnetinfo), (92 bytes).
+    Removing wizchip_conf.o(i.wizchip_getnetmode), (10 bytes).
+    Removing wizchip_conf.o(i.wizchip_gettimeout), (40 bytes).
+    Removing wizchip_conf.o(i.wizchip_init), (144 bytes).
+    Removing wizchip_conf.o(i.wizchip_setinterruptmask), (30 bytes).
+    Removing wizchip_conf.o(i.wizchip_setnetinfo), (88 bytes).
+    Removing wizchip_conf.o(i.wizchip_setnetmode), (38 bytes).
+    Removing wizchip_conf.o(i.wizchip_settimeout), (38 bytes).
+    Removing wizchip_conf.o(i.wizchip_spi_readburst), (2 bytes).
+    Removing wizchip_conf.o(i.wizchip_spi_writeburst), (2 bytes).
+    Removing wizchip_conf.o(i.wizchip_sw_reset), (114 bytes).
+    Removing wizchip_conf.o(i.wizphy_getphyconf), (120 bytes).
+    Removing wizchip_conf.o(i.wizphy_getphylink), (24 bytes).
+    Removing wizchip_conf.o(i.wizphy_getphypmode), (30 bytes).
+    Removing wizchip_conf.o(i.wizphy_getphystat), (28 bytes).
+    Removing wizchip_conf.o(i.wizphy_reset), (52 bytes).
+    Removing wizchip_conf.o(i.wizphy_setphyconf), (88 bytes).
+    Removing wizchip_conf.o(i.wizphy_setphypmode), (100 bytes).
+    Removing app_tcp.o(i.App_Tcp_ClientStart), (304 bytes).
+    Removing app_tcp.o(i.App_Tcp_ReceiveData), (224 bytes).
+    Removing app_tcp.o(i.App_Tcp_SendData), (38 bytes).
+    Removing app_tcp.o(i.App_Tcp_ServerStart), (240 bytes).
+    Removing app_tcp.o(.data), (14 bytes).
+    Removing app_udp.o(i.App_UDP_ReceiveData), (204 bytes).
+    Removing app_udp.o(i.App_UDP_SendData), (172 bytes).
+    Removing dadd.o(.text), (334 bytes).
+    Removing dmul.o(.text), (228 bytes).
+    Removing ddiv.o(.text), (222 bytes).
+    Removing dfixul.o(.text), (48 bytes).
+    Removing cdrcmple.o(.text), (48 bytes).
+    Removing depilogue.o(.text), (186 bytes).
+
+66 unused section(s) (total 8832 bytes) removed from the image.
+
+==============================================================================
+
+Image Symbol Table
+
+    Local Symbols
+
+    Symbol Name                              Value     Ov Type        Size  Object(Section)
+
+    ../clib/microlib/division.c              0x00000000   Number         0  uidiv.o ABSOLUTE
+    ../clib/microlib/division.c              0x00000000   Number         0  uldiv.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry7b.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry2.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry8a.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry8b.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry5.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry12b.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry10a.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry11a.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry9a.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry7a.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry12a.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry11b.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry9b.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry10b.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry.o ABSOLUTE
+    ../clib/microlib/longlong.c              0x00000000   Number         0  llsshr.o ABSOLUTE
+    ../clib/microlib/longlong.c              0x00000000   Number         0  llshl.o ABSOLUTE
+    ../clib/microlib/longlong.c              0x00000000   Number         0  llushr.o ABSOLUTE
+    ../clib/microlib/malloc/malloc.c         0x00000000   Number         0  mallocra.o ABSOLUTE
+    ../clib/microlib/malloc/malloc.c         0x00000000   Number         0  malloc.o ABSOLUTE
+    ../clib/microlib/malloc/malloc.c         0x00000000   Number         0  mallocr.o ABSOLUTE
+    ../clib/microlib/malloc/malloc.c         0x00000000   Number         0  malloca.o ABSOLUTE
+    ../clib/microlib/malloc/mvars.c          0x00000000   Number         0  mvars.o ABSOLUTE
+    ../clib/microlib/printf/printf.c         0x00000000   Number         0  printfa.o ABSOLUTE
+    ../clib/microlib/printf/printf.c         0x00000000   Number         0  printf3.o ABSOLUTE
+    ../clib/microlib/printf/printf.c         0x00000000   Number         0  printf4.o ABSOLUTE
+    ../clib/microlib/printf/printf.c         0x00000000   Number         0  printf2.o ABSOLUTE
+    ../clib/microlib/printf/printf.c         0x00000000   Number         0  printf1.o ABSOLUTE
+    ../clib/microlib/printf/printf.c         0x00000000   Number         0  printfb.o ABSOLUTE
+    ../clib/microlib/printf/printf.c         0x00000000   Number         0  printf6.o ABSOLUTE
+    ../clib/microlib/printf/printf.c         0x00000000   Number         0  printf5.o ABSOLUTE
+    ../clib/microlib/printf/printf.c         0x00000000   Number         0  printf0.o ABSOLUTE
+    ../clib/microlib/printf/printf.c         0x00000000   Number         0  printf7.o ABSOLUTE
+    ../clib/microlib/printf/printf.c         0x00000000   Number         0  printf8.o ABSOLUTE
+    ../clib/microlib/printf/stubs.s          0x00000000   Number         0  stubs.o ABSOLUTE
+    ../clib/microlib/stdio/streams.c         0x00000000   Number         0  stdout.o ABSOLUTE
+    ../clib/microlib/string/memcpy.c         0x00000000   Number         0  memcpyb.o ABSOLUTE
+    ../clib/microlib/string/memcpy.c         0x00000000   Number         0  memcpya.o ABSOLUTE
+    ../clib/microlib/string/memset.c         0x00000000   Number         0  memseta.o ABSOLUTE
+    ../clib/microlib/string/strcat.c         0x00000000   Number         0  strcat.o ABSOLUTE
+    ../clib/microlib/string/strcmp.c         0x00000000   Number         0  strcmp.o ABSOLUTE
+    ../clib/microlib/string/strcpy.c         0x00000000   Number         0  strcpy.o ABSOLUTE
+    ../clib/microlib/string/strlen.c         0x00000000   Number         0  strlen.o ABSOLUTE
+    ../clib/microlib/string/strncpy.c        0x00000000   Number         0  strncpy.o ABSOLUTE
+    ../clib/microlib/string/strstr.c         0x00000000   Number         0  strstr.o ABSOLUTE
+    ../clib/microlib/string/strtok.c         0x00000000   Number         0  strtok_r.o ABSOLUTE
+    ../clib/microlib/string/strtok.c         0x00000000   Number         0  strtok.o ABSOLUTE
+    ../clib/microlib/stubs.s                 0x00000000   Number         0  iusefp.o ABSOLUTE
+    ../fplib/microlib/fpadd.c                0x00000000   Number         0  dadd.o ABSOLUTE
+    ../fplib/microlib/fpdiv.c                0x00000000   Number         0  ddiv.o ABSOLUTE
+    ../fplib/microlib/fpepilogue.c           0x00000000   Number         0  depilogue.o ABSOLUTE
+    ../fplib/microlib/fpfix.c                0x00000000   Number         0  dfixul.o ABSOLUTE
+    ../fplib/microlib/fpmul.c                0x00000000   Number         0  dmul.o ABSOLUTE
+    App\App_ETH.c                            0x00000000   Number         0  app_eth.o ABSOLUTE
+    App\App_HttpServer.c                     0x00000000   Number         0  app_httpserver.o ABSOLUTE
+    App\App_Tcp.c                            0x00000000   Number         0  app_tcp.o ABSOLUTE
+    App\App_UDP.c                            0x00000000   Number         0  app_udp.o ABSOLUTE
+    Driver\Led\Driver_LED.c                  0x00000000   Number         0  driver_led.o ABSOLUTE
+    Driver\spi\Driver_SPI.c                  0x00000000   Number         0  driver_spi.o ABSOLUTE
+    Driver\usart\Driver_USART.c              0x00000000   Number         0  driver_usart.o ABSOLUTE
+    Inf\w5500\httpParser.c                   0x00000000   Number         0  httpparser.o ABSOLUTE
+    Inf\w5500\httpServer.c                   0x00000000   Number         0  httpserver.o ABSOLUTE
+    Inf\w5500\httpUtil.c                     0x00000000   Number         0  httputil.o ABSOLUTE
+    Inf\w5500\socket.c                       0x00000000   Number         0  socket.o ABSOLUTE
+    Inf\w5500\w5500.c                        0x00000000   Number         0  w5500.o ABSOLUTE
+    Inf\w5500\wizchip_conf.c                 0x00000000   Number         0  wizchip_conf.o ABSOLUTE
+    Start\\core_cm3.c                        0x00000000   Number         0  core_cm3.o ABSOLUTE
+    Start\core_cm3.c                         0x00000000   Number         0  core_cm3.o ABSOLUTE
+    Start\startup_stm32f10x_hd.s             0x00000000   Number         0  startup_stm32f10x_hd.o ABSOLUTE
+    Start\system_stm32f10x.c                 0x00000000   Number         0  system_stm32f10x.o ABSOLUTE
+    User\Delay.c                             0x00000000   Number         0  delay.o ABSOLUTE
+    User\main.c                              0x00000000   Number         0  main.o ABSOLUTE
+    cdrcmple.s                               0x00000000   Number         0  cdrcmple.o ABSOLUTE
+    dc.s                                     0x00000000   Number         0  dc.o ABSOLUTE
+    handlers.s                               0x00000000   Number         0  handlers.o ABSOLUTE
+    init.s                                   0x00000000   Number         0  init.o ABSOLUTE
+    RESET                                    0x08000000   Section      304  startup_stm32f10x_hd.o(RESET)
+    .ARM.Collect$$$$00000000                 0x08000130   Section        0  entry.o(.ARM.Collect$$$$00000000)
+    .ARM.Collect$$$$00000001                 0x08000130   Section        4  entry2.o(.ARM.Collect$$$$00000001)
+    .ARM.Collect$$$$00000004                 0x08000134   Section        4  entry5.o(.ARM.Collect$$$$00000004)
+    .ARM.Collect$$$$00000008                 0x08000138   Section        0  entry7b.o(.ARM.Collect$$$$00000008)
+    .ARM.Collect$$$$0000000A                 0x08000138   Section        0  entry8b.o(.ARM.Collect$$$$0000000A)
+    .ARM.Collect$$$$0000000B                 0x08000138   Section        8  entry9a.o(.ARM.Collect$$$$0000000B)
+    .ARM.Collect$$$$0000000E                 0x08000140   Section        4  entry12b.o(.ARM.Collect$$$$0000000E)
+    .ARM.Collect$$$$0000000F                 0x08000144   Section        0  entry10a.o(.ARM.Collect$$$$0000000F)
+    .ARM.Collect$$$$00000011                 0x08000144   Section        0  entry11a.o(.ARM.Collect$$$$00000011)
+    .ARM.Collect$$$$00002712                 0x08000144   Section        4  entry2.o(.ARM.Collect$$$$00002712)
+    __lit__00000000                          0x08000144   Data           4  entry2.o(.ARM.Collect$$$$00002712)
+    .text                                    0x08000148   Section       36  startup_stm32f10x_hd.o(.text)
+    .text                                    0x0800016c   Section        0  memcpya.o(.text)
+    .text                                    0x08000190   Section        0  memseta.o(.text)
+    .text                                    0x080001b4   Section        0  strcat.o(.text)
+    .text                                    0x080001cc   Section        0  strstr.o(.text)
+    .text                                    0x080001f0   Section        0  strncpy.o(.text)
+    .text                                    0x08000208   Section        0  strlen.o(.text)
+    .text                                    0x08000216   Section        0  strcmp.o(.text)
+    .text                                    0x08000232   Section        0  strcpy.o(.text)
+    .text                                    0x08000244   Section        0  strtok.o(.text)
+    .text                                    0x08000288   Section        0  uidiv.o(.text)
+    .text                                    0x080002b4   Section       36  init.o(.text)
+    i.App_Eth_Init                           0x080002d8   Section        0  app_eth.o(i.App_Eth_Init)
+    i.App_Eth_RST                            0x08000340   Section        0  app_eth.o(i.App_Eth_RST)
+    App_Eth_RST                              0x08000341   Thumb Code    72  app_eth.o(i.App_Eth_RST)
+    i.App_HttpServer_DoAction                0x08000390   Section        0  app_httpserver.o(i.App_HttpServer_DoAction)
+    i.App_HttpServer_ParseUrl                0x080003b8   Section        0  app_httpserver.o(i.App_HttpServer_ParseUrl)
+    i.App_HttpServer_Start                   0x080003dc   Section        0  app_httpserver.o(i.App_HttpServer_Start)
+    i.App_HttpSever_Init                     0x080003f0   Section        0  app_httpserver.o(i.App_HttpSever_Init)
+    i.Delay_ms                               0x08000428   Section        0  delay.o(i.Delay_ms)
+    i.Delay_us                               0x08000442   Section        0  delay.o(i.Delay_us)
+    i.Driver_LED_Init                        0x08000474   Section        0  driver_led.o(i.Driver_LED_Init)
+    i.Driver_SPI_Init                        0x080004cc   Section        0  driver_spi.o(i.Driver_SPI_Init)
+    i.Driver_SPI_ReciveByte                  0x080005b8   Section        0  driver_spi.o(i.Driver_SPI_ReciveByte)
+    i.Driver_SPI_SendByte                    0x080005c2   Section        0  driver_spi.o(i.Driver_SPI_SendByte)
+    i.Driver_SPI_Start                       0x080005d0   Section        0  driver_spi.o(i.Driver_SPI_Start)
+    i.Driver_SPI_Stop                        0x080005ec   Section        0  driver_spi.o(i.Driver_SPI_Stop)
+    i.Driver_SPI_SwapByte                    0x08000608   Section        0  driver_spi.o(i.Driver_SPI_SwapByte)
+    i.Driver_USART1_Init                     0x0800063c   Section        0  driver_usart.o(i.Driver_USART1_Init)
+    i.Driver_USART1_SendChar                 0x08000768   Section        0  driver_usart.o(i.Driver_USART1_SendChar)
+    i.Drviver_LED_Off                        0x08000784   Section        0  driver_led.o(i.Drviver_LED_Off)
+    i.Drviver_LED_On                         0x08000794   Section        0  driver_led.o(i.Drviver_LED_On)
+    i.Drviver_LED_Toggle                     0x080007a4   Section        0  driver_led.o(i.Drviver_LED_Toggle)
+    i.SetSysClock                            0x080007b4   Section        0  system_stm32f10x.o(i.SetSysClock)
+    SetSysClock                              0x080007b5   Thumb Code     8  system_stm32f10x.o(i.SetSysClock)
+    i.SetSysClockTo72                        0x080007bc   Section        0  system_stm32f10x.o(i.SetSysClockTo72)
+    SetSysClockTo72                          0x080007bd   Thumb Code   214  system_stm32f10x.o(i.SetSysClockTo72)
+    i.SystemInit                             0x0800089c   Section        0  system_stm32f10x.o(i.SystemInit)
+    i.USART1_IRQHandler                      0x080008fc   Section        0  driver_usart.o(i.USART1_IRQHandler)
+    i.WIZCHIP_READ                           0x0800094c   Section        0  w5500.o(i.WIZCHIP_READ)
+    i.WIZCHIP_READ_BUF                       0x080009c0   Section        0  w5500.o(i.WIZCHIP_READ_BUF)
+    i.WIZCHIP_WRITE                          0x08000a4c   Section        0  w5500.o(i.WIZCHIP_WRITE)
+    i.WIZCHIP_WRITE_BUF                      0x08000ac0   Section        0  w5500.o(i.WIZCHIP_WRITE_BUF)
+    i.__0printf$6                            0x08000b48   Section        0  printf6.o(i.__0printf$6)
+    i.__0sprintf$6                           0x08000b68   Section        0  printf6.o(i.__0sprintf$6)
+    i.__scatterload_copy                     0x08000b90   Section       14  handlers.o(i.__scatterload_copy)
+    i.__scatterload_null                     0x08000b9e   Section        2  handlers.o(i.__scatterload_null)
+    i.__scatterload_zeroinit                 0x08000ba0   Section       14  handlers.o(i.__scatterload_zeroinit)
+    i._printf_core                           0x08000bb0   Section        0  printf6.o(i._printf_core)
+    _printf_core                             0x08000bb1   Thumb Code   748  printf6.o(i._printf_core)
+    i._printf_post_padding                   0x08000ea0   Section        0  printf6.o(i._printf_post_padding)
+    _printf_post_padding                     0x08000ea1   Thumb Code    36  printf6.o(i._printf_post_padding)
+    i._printf_pre_padding                    0x08000ec4   Section        0  printf6.o(i._printf_pre_padding)
+    _printf_pre_padding                      0x08000ec5   Thumb Code    46  printf6.o(i._printf_pre_padding)
+    i._sputc                                 0x08000ef2   Section        0  printf6.o(i._sputc)
+    _sputc                                   0x08000ef3   Thumb Code    10  printf6.o(i._sputc)
+    i.close                                  0x08000efc   Section        0  socket.o(i.close)
+    i.default_mcu_reset                      0x08000f9c   Section        0  httpserver.o(i.default_mcu_reset)
+    i.default_wdt_reset                      0x08000f9e   Section        0  httpserver.o(i.default_wdt_reset)
+    i.disconnect                             0x08000fa0   Section        0  socket.o(i.disconnect)
+    i.find_http_uri_type                     0x0800105c   Section        0  httpparser.o(i.find_http_uri_type)
+    i.find_userReg_webContent                0x08001324   Section        0  httpserver.o(i.find_userReg_webContent)
+    i.fputc                                  0x0800137c   Section        0  driver_usart.o(i.fputc)
+    i.getHTTPSequenceNum                     0x0800138c   Section        0  httpserver.o(i.getHTTPSequenceNum)
+    getHTTPSequenceNum                       0x0800138d   Thumb Code    32  httpserver.o(i.getHTTPSequenceNum)
+    i.getHTTPSocketNum                       0x080013b0   Section        0  httpserver.o(i.getHTTPSocketNum)
+    getHTTPSocketNum                         0x080013b1   Thumb Code     8  httpserver.o(i.getHTTPSocketNum)
+    i.getSn_RX_RSR                           0x080013bc   Section        0  w5500.o(i.getSn_RX_RSR)
+    i.getSn_TX_FSR                           0x08001428   Section        0  w5500.o(i.getSn_TX_FSR)
+    i.get_httpServer_timecount               0x08001494   Section        0  httpserver.o(i.get_httpServer_timecount)
+    i.get_http_uri_name                      0x080014a0   Section        0  httpparser.o(i.get_http_uri_name)
+    i.httpServer_Sockinit                    0x080014e0   Section        0  httpserver.o(i.httpServer_Sockinit)
+    i.httpServer_init                        0x080014fc   Section        0  httpserver.o(i.httpServer_init)
+    i.httpServer_run                         0x08001520   Section        0  httpserver.o(i.httpServer_run)
+    i.http_disconnect                        0x08001924   Section        0  httpserver.o(i.http_disconnect)
+    http_disconnect                          0x08001925   Thumb Code    48  httpserver.o(i.http_disconnect)
+    i.http_get_cgi_handler                   0x08001954   Section        0  httputil.o(i.http_get_cgi_handler)
+    i.http_post_cgi_handler                  0x08001994   Section        0  httputil.o(i.http_post_cgi_handler)
+    i.http_process_handler                   0x080019f4   Section        0  httpserver.o(i.http_process_handler)
+    http_process_handler                     0x080019f5   Thumb Code   590  httpserver.o(i.http_process_handler)
+    i.listen                                 0x08001e40   Section        0  socket.o(i.listen)
+    i.main                                   0x08001ee0   Section        0  main.o(i.main)
+    i.make_http_response_head                0x08001f10   Section        0  httpparser.o(i.make_http_response_head)
+    i.malloc                                 0x080021e0   Section        0  malloc.o(i.malloc)
+    i.mid                                    0x0800224c   Section        0  httpparser.o(i.mid)
+    i.parse_http_request                     0x08002290   Section        0  httpparser.o(i.parse_http_request)
+    i.predefined_get_cgi_processor           0x08002358   Section        0  httputil.o(i.predefined_get_cgi_processor)
+    i.predefined_set_cgi_processor           0x0800235c   Section        0  httputil.o(i.predefined_set_cgi_processor)
+    i.read_userReg_webContent                0x08002364   Section        0  httpserver.o(i.read_userReg_webContent)
+    i.recv                                   0x080023b8   Section        0  socket.o(i.recv)
+    i.reg_httpServer_webContent              0x080024d8   Section        0  httpserver.o(i.reg_httpServer_webContent)
+    i.reg_wizchip_cris_cbfunc                0x0800255c   Section        0  wizchip_conf.o(i.reg_wizchip_cris_cbfunc)
+    i.reg_wizchip_cs_cbfunc                  0x08002584   Section        0  wizchip_conf.o(i.reg_wizchip_cs_cbfunc)
+    i.reg_wizchip_spi_cbfunc                 0x080025ac   Section        0  wizchip_conf.o(i.reg_wizchip_spi_cbfunc)
+    i.send                                   0x080025e0   Section        0  socket.o(i.send)
+    i.send_http_response_body                0x08002760   Section        0  httpserver.o(i.send_http_response_body)
+    send_http_response_body                  0x08002761   Thumb Code   530  httpserver.o(i.send_http_response_body)
+    i.send_http_response_cgi                 0x08002aec   Section        0  httpserver.o(i.send_http_response_cgi)
+    send_http_response_cgi                   0x08002aed   Thumb Code    66  httpserver.o(i.send_http_response_cgi)
+    i.send_http_response_header              0x08002bb4   Section        0  httpserver.o(i.send_http_response_header)
+    send_http_response_header                0x08002bb5   Thumb Code   172  httpserver.o(i.send_http_response_header)
+    i.socket                                 0x08002d9c   Section        0  socket.o(i.socket)
+    i.user_register_function                 0x08002f30   Section        0  wizchip_conf.o(i.user_register_function)
+    i.wiz_recv_data                          0x08002f64   Section        0  w5500.o(i.wiz_recv_data)
+    i.wiz_send_data                          0x08002fe8   Section        0  w5500.o(i.wiz_send_data)
+    i.wizchip_bus_readdata                   0x0800306c   Section        0  wizchip_conf.o(i.wizchip_bus_readdata)
+    i.wizchip_bus_writedata                  0x08003072   Section        0  wizchip_conf.o(i.wizchip_bus_writedata)
+    i.wizchip_cris_enter                     0x08003076   Section        0  wizchip_conf.o(i.wizchip_cris_enter)
+    i.wizchip_cris_exit                      0x08003078   Section        0  wizchip_conf.o(i.wizchip_cris_exit)
+    i.wizchip_cs_deselect                    0x0800307a   Section        0  wizchip_conf.o(i.wizchip_cs_deselect)
+    i.wizchip_cs_select                      0x08003082   Section        0  wizchip_conf.o(i.wizchip_cs_select)
+    i.wizchip_spi_readbyte                   0x0800308a   Section        0  wizchip_conf.o(i.wizchip_spi_readbyte)
+    i.wizchip_spi_writebyte                  0x08003092   Section        0  wizchip_conf.o(i.wizchip_spi_writebyte)
+    .constdata                               0x0800309e   Section      271  httpserver.o(.constdata)
+    ERROR_HTML_PAGE                          0x0800309e   Data         153  httpserver.o(.constdata)
+    ERROR_REQUEST_PAGE                       0x08003137   Data         118  httpserver.o(.constdata)
+    .constdata                               0x080031ad   Section      806  app_httpserver.o(.constdata)
+    .conststring                             0x080034d4   Section      700  httpparser.o(.conststring)
+    .conststring                             0x08003790   Section      218  httpserver.o(.conststring)
+    .data                                    0x20000000   Section        2  driver_usart.o(.data)
+    .data                                    0x20000004   Section       44  httpserver.o(.data)
+    HTTPSock_Num                             0x20000004   Data           8  httpserver.o(.data)
+    http_request                             0x2000000c   Data           4  httpserver.o(.data)
+    parsed_http_request                      0x20000010   Data           4  httpserver.o(.data)
+    http_response                            0x20000014   Data           4  httpserver.o(.data)
+    total_content_cnt                        0x20000018   Data           2  httpserver.o(.data)
+    .data                                    0x20000030   Section       14  socket.o(.data)
+    sock_any_port                            0x20000030   Data           2  socket.o(.data)
+    sock_io_mode                             0x20000032   Data           2  socket.o(.data)
+    sock_is_sending                          0x20000034   Data           2  socket.o(.data)
+    .data                                    0x20000040   Section       49  wizchip_conf.o(.data)
+    _DNS_                                    0x2000006c   Data           4  wizchip_conf.o(.data)
+    _DHCP_                                   0x20000070   Data           1  wizchip_conf.o(.data)
+    .data                                    0x20000071   Section       18  app_eth.o(.data)
+    .data                                    0x20000083   Section        8  app_httpserver.o(.data)
+    .data                                    0x2000008c   Section        4  strtok.o(.data)
+    state                                    0x2000008c   Data           4  strtok.o(.data)
+    .data                                    0x20000090   Section        4  stdout.o(.data)
+    .data                                    0x20000094   Section        4  mvars.o(.data)
+    .data                                    0x20000098   Section        4  mvars.o(.data)
+    .bss                                     0x2000009c   Section      100  driver_usart.o(.bss)
+    .bss                                     0x20000100   Section     1424  httpserver.o(.bss)
+    .bss                                     0x20000690   Section       16  socket.o(.bss)
+    sock_remained_size                       0x20000690   Data          16  socket.o(.bss)
+    .bss                                     0x200006a0   Section     4096  app_httpserver.o(.bss)
+    HEAP                                     0x200016a0   Section      512  startup_stm32f10x_hd.o(HEAP)
+    STACK                                    0x200018a0   Section     1024  startup_stm32f10x_hd.o(STACK)
+
+    Global Symbols
+
+    Symbol Name                              Value     Ov Type        Size  Object(Section)
+
+    BuildAttributes$$THM_ISAv4$P$D$K$B$S$PE$A:L22UL41UL21$X:L11$S22US41US21$IEEE1$IW$USESV6$~STKCKD$USESV7$~SHL$OSPACE$ROPI$EBA8$MICROLIB$REQ8$PRES8$EABIv2 0x00000000   Number         0  anon$$obj.o ABSOLUTE
+    __ARM_use_no_argv                        0x00000000   Number         0  main.o ABSOLUTE
+    _printf_a                                0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_c                                0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_charcount                        0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_d                                0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_e                                0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_f                                0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_flags                            0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_fp_dec                           0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_fp_hex                           0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_g                                0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_i                                0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_int_dec                          0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_l                                0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_lc                               0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_ll                               0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_lld                              0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_lli                              0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_llo                              0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_llu                              0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_llx                              0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_longlong_dec                     0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_longlong_hex                     0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_longlong_oct                     0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_ls                               0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_mbtowc                           0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_n                                0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_o                                0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_p                                0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_percent                          0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_pre_padding                      0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_return_value                     0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_s                                0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_sizespec                         0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_str                              0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_truncate_signed                  0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_truncate_unsigned                0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_u                                0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_wc                               0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_wctomb                           0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_widthprec                        0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_x                                0x00000000   Number         0  stubs.o ABSOLUTE
+    __arm_fini_                               - Undefined Weak Reference
+    __cpp_initialize__aeabi_                  - Undefined Weak Reference
+    __cxa_finalize                            - Undefined Weak Reference
+    __decompress                              - Undefined Weak Reference
+    _clock_init                               - Undefined Weak Reference
+    _microlib_exit                            - Undefined Weak Reference
+    __Vectors_Size                           0x00000130   Number         0  startup_stm32f10x_hd.o ABSOLUTE
+    __Vectors                                0x08000000   Data           4  startup_stm32f10x_hd.o(RESET)
+    __Vectors_End                            0x08000130   Data           0  startup_stm32f10x_hd.o(RESET)
+    __main                                   0x08000131   Thumb Code     0  entry.o(.ARM.Collect$$$$00000000)
+    _main_stk                                0x08000131   Thumb Code     0  entry2.o(.ARM.Collect$$$$00000001)
+    _main_scatterload                        0x08000135   Thumb Code     0  entry5.o(.ARM.Collect$$$$00000004)
+    __main_after_scatterload                 0x08000139   Thumb Code     0  entry5.o(.ARM.Collect$$$$00000004)
+    _main_clock                              0x08000139   Thumb Code     0  entry7b.o(.ARM.Collect$$$$00000008)
+    _main_cpp_init                           0x08000139   Thumb Code     0  entry8b.o(.ARM.Collect$$$$0000000A)
+    _main_init                               0x08000139   Thumb Code     0  entry9a.o(.ARM.Collect$$$$0000000B)
+    __rt_lib_shutdown_fini                   0x08000141   Thumb Code     0  entry12b.o(.ARM.Collect$$$$0000000E)
+    __rt_final_cpp                           0x08000145   Thumb Code     0  entry10a.o(.ARM.Collect$$$$0000000F)
+    __rt_final_exit                          0x08000145   Thumb Code     0  entry11a.o(.ARM.Collect$$$$00000011)
+    Reset_Handler                            0x08000149   Thumb Code     8  startup_stm32f10x_hd.o(.text)
+    NMI_Handler                              0x08000151   Thumb Code     2  startup_stm32f10x_hd.o(.text)
+    HardFault_Handler                        0x08000153   Thumb Code     2  startup_stm32f10x_hd.o(.text)
+    MemManage_Handler                        0x08000155   Thumb Code     2  startup_stm32f10x_hd.o(.text)
+    BusFault_Handler                         0x08000157   Thumb Code     2  startup_stm32f10x_hd.o(.text)
+    UsageFault_Handler                       0x08000159   Thumb Code     2  startup_stm32f10x_hd.o(.text)
+    SVC_Handler                              0x0800015b   Thumb Code     2  startup_stm32f10x_hd.o(.text)
+    DebugMon_Handler                         0x0800015d   Thumb Code     2  startup_stm32f10x_hd.o(.text)
+    PendSV_Handler                           0x0800015f   Thumb Code     2  startup_stm32f10x_hd.o(.text)
+    SysTick_Handler                          0x08000161   Thumb Code     2  startup_stm32f10x_hd.o(.text)
+    ADC1_2_IRQHandler                        0x08000163   Thumb Code     0  startup_stm32f10x_hd.o(.text)
+    ADC3_IRQHandler                          0x08000163   Thumb Code     0  startup_stm32f10x_hd.o(.text)
+    CAN1_RX1_IRQHandler                      0x08000163   Thumb Code     0  startup_stm32f10x_hd.o(.text)
+    CAN1_SCE_IRQHandler                      0x08000163   Thumb Code     0  startup_stm32f10x_hd.o(.text)
+    DMA1_Channel1_IRQHandler                 0x08000163   Thumb Code     0  startup_stm32f10x_hd.o(.text)
+    DMA1_Channel2_IRQHandler                 0x08000163   Thumb Code     0  startup_stm32f10x_hd.o(.text)
+    DMA1_Channel3_IRQHandler                 0x08000163   Thumb Code     0  startup_stm32f10x_hd.o(.text)
+    DMA1_Channel4_IRQHandler                 0x08000163   Thumb Code     0  startup_stm32f10x_hd.o(.text)
+    DMA1_Channel5_IRQHandler                 0x08000163   Thumb Code     0  startup_stm32f10x_hd.o(.text)
+    DMA1_Channel6_IRQHandler                 0x08000163   Thumb Code     0  startup_stm32f10x_hd.o(.text)
+    DMA1_Channel7_IRQHandler                 0x08000163   Thumb Code     0  startup_stm32f10x_hd.o(.text)
+    DMA2_Channel1_IRQHandler                 0x08000163   Thumb Code     0  startup_stm32f10x_hd.o(.text)
+    DMA2_Channel2_IRQHandler                 0x08000163   Thumb Code     0  startup_stm32f10x_hd.o(.text)
+    DMA2_Channel3_IRQHandler                 0x08000163   Thumb Code     0  startup_stm32f10x_hd.o(.text)
+    DMA2_Channel4_5_IRQHandler               0x08000163   Thumb Code     0  startup_stm32f10x_hd.o(.text)
+    EXTI0_IRQHandler                         0x08000163   Thumb Code     0  startup_stm32f10x_hd.o(.text)
+    EXTI15_10_IRQHandler                     0x08000163   Thumb Code     0  startup_stm32f10x_hd.o(.text)
+    EXTI1_IRQHandler                         0x08000163   Thumb Code     0  startup_stm32f10x_hd.o(.text)
+    EXTI2_IRQHandler                         0x08000163   Thumb Code     0  startup_stm32f10x_hd.o(.text)
+    EXTI3_IRQHandler                         0x08000163   Thumb Code     0  startup_stm32f10x_hd.o(.text)
+    EXTI4_IRQHandler                         0x08000163   Thumb Code     0  startup_stm32f10x_hd.o(.text)
+    EXTI9_5_IRQHandler                       0x08000163   Thumb Code     0  startup_stm32f10x_hd.o(.text)
+    FLASH_IRQHandler                         0x08000163   Thumb Code     0  startup_stm32f10x_hd.o(.text)
+    FSMC_IRQHandler                          0x08000163   Thumb Code     0  startup_stm32f10x_hd.o(.text)
+    I2C1_ER_IRQHandler                       0x08000163   Thumb Code     0  startup_stm32f10x_hd.o(.text)
+    I2C1_EV_IRQHandler                       0x08000163   Thumb Code     0  startup_stm32f10x_hd.o(.text)
+    I2C2_ER_IRQHandler                       0x08000163   Thumb Code     0  startup_stm32f10x_hd.o(.text)
+    I2C2_EV_IRQHandler                       0x08000163   Thumb Code     0  startup_stm32f10x_hd.o(.text)
+    PVD_IRQHandler                           0x08000163   Thumb Code     0  startup_stm32f10x_hd.o(.text)
+    RCC_IRQHandler                           0x08000163   Thumb Code     0  startup_stm32f10x_hd.o(.text)
+    RTCAlarm_IRQHandler                      0x08000163   Thumb Code     0  startup_stm32f10x_hd.o(.text)
+    RTC_IRQHandler                           0x08000163   Thumb Code     0  startup_stm32f10x_hd.o(.text)
+    SDIO_IRQHandler                          0x08000163   Thumb Code     0  startup_stm32f10x_hd.o(.text)
+    SPI1_IRQHandler                          0x08000163   Thumb Code     0  startup_stm32f10x_hd.o(.text)
+    SPI2_IRQHandler                          0x08000163   Thumb Code     0  startup_stm32f10x_hd.o(.text)
+    SPI3_IRQHandler                          0x08000163   Thumb Code     0  startup_stm32f10x_hd.o(.text)
+    TAMPER_IRQHandler                        0x08000163   Thumb Code     0  startup_stm32f10x_hd.o(.text)
+    TIM1_BRK_IRQHandler                      0x08000163   Thumb Code     0  startup_stm32f10x_hd.o(.text)
+    TIM1_CC_IRQHandler                       0x08000163   Thumb Code     0  startup_stm32f10x_hd.o(.text)
+    TIM1_TRG_COM_IRQHandler                  0x08000163   Thumb Code     0  startup_stm32f10x_hd.o(.text)
+    TIM1_UP_IRQHandler                       0x08000163   Thumb Code     0  startup_stm32f10x_hd.o(.text)
+    TIM2_IRQHandler                          0x08000163   Thumb Code     0  startup_stm32f10x_hd.o(.text)
+    TIM3_IRQHandler                          0x08000163   Thumb Code     0  startup_stm32f10x_hd.o(.text)
+    TIM4_IRQHandler                          0x08000163   Thumb Code     0  startup_stm32f10x_hd.o(.text)
+    TIM5_IRQHandler                          0x08000163   Thumb Code     0  startup_stm32f10x_hd.o(.text)
+    TIM6_IRQHandler                          0x08000163   Thumb Code     0  startup_stm32f10x_hd.o(.text)
+    TIM7_IRQHandler                          0x08000163   Thumb Code     0  startup_stm32f10x_hd.o(.text)
+    TIM8_BRK_IRQHandler                      0x08000163   Thumb Code     0  startup_stm32f10x_hd.o(.text)
+    TIM8_CC_IRQHandler                       0x08000163   Thumb Code     0  startup_stm32f10x_hd.o(.text)
+    TIM8_TRG_COM_IRQHandler                  0x08000163   Thumb Code     0  startup_stm32f10x_hd.o(.text)
+    TIM8_UP_IRQHandler                       0x08000163   Thumb Code     0  startup_stm32f10x_hd.o(.text)
+    UART4_IRQHandler                         0x08000163   Thumb Code     0  startup_stm32f10x_hd.o(.text)
+    UART5_IRQHandler                         0x08000163   Thumb Code     0  startup_stm32f10x_hd.o(.text)
+    USART2_IRQHandler                        0x08000163   Thumb Code     0  startup_stm32f10x_hd.o(.text)
+    USART3_IRQHandler                        0x08000163   Thumb Code     0  startup_stm32f10x_hd.o(.text)
+    USBWakeUp_IRQHandler                     0x08000163   Thumb Code     0  startup_stm32f10x_hd.o(.text)
+    USB_HP_CAN1_TX_IRQHandler                0x08000163   Thumb Code     0  startup_stm32f10x_hd.o(.text)
+    USB_LP_CAN1_RX0_IRQHandler               0x08000163   Thumb Code     0  startup_stm32f10x_hd.o(.text)
+    WWDG_IRQHandler                          0x08000163   Thumb Code     0  startup_stm32f10x_hd.o(.text)
+    __aeabi_memcpy                           0x0800016d   Thumb Code    36  memcpya.o(.text)
+    __aeabi_memcpy4                          0x0800016d   Thumb Code     0  memcpya.o(.text)
+    __aeabi_memcpy8                          0x0800016d   Thumb Code     0  memcpya.o(.text)
+    __aeabi_memset                           0x08000191   Thumb Code    14  memseta.o(.text)
+    __aeabi_memset4                          0x08000191   Thumb Code     0  memseta.o(.text)
+    __aeabi_memset8                          0x08000191   Thumb Code     0  memseta.o(.text)
+    __aeabi_memclr                           0x0800019f   Thumb Code     4  memseta.o(.text)
+    __aeabi_memclr4                          0x0800019f   Thumb Code     0  memseta.o(.text)
+    __aeabi_memclr8                          0x0800019f   Thumb Code     0  memseta.o(.text)
+    _memset$wrapper                          0x080001a3   Thumb Code    18  memseta.o(.text)
+    strcat                                   0x080001b5   Thumb Code    24  strcat.o(.text)
+    strstr                                   0x080001cd   Thumb Code    36  strstr.o(.text)
+    strncpy                                  0x080001f1   Thumb Code    24  strncpy.o(.text)
+    strlen                                   0x08000209   Thumb Code    14  strlen.o(.text)
+    strcmp                                   0x08000217   Thumb Code    28  strcmp.o(.text)
+    strcpy                                   0x08000233   Thumb Code    18  strcpy.o(.text)
+    strtok                                   0x08000245   Thumb Code    62  strtok.o(.text)
+    __aeabi_uidiv                            0x08000289   Thumb Code     0  uidiv.o(.text)
+    __aeabi_uidivmod                         0x08000289   Thumb Code    44  uidiv.o(.text)
+    __scatterload                            0x080002b5   Thumb Code    28  init.o(.text)
+    __scatterload_rt2                        0x080002b5   Thumb Code     0  init.o(.text)
+    App_Eth_Init                             0x080002d9   Thumb Code    68  app_eth.o(i.App_Eth_Init)
+    App_HttpServer_DoAction                  0x08000391   Thumb Code    40  app_httpserver.o(i.App_HttpServer_DoAction)
+    App_HttpServer_ParseUrl                  0x080003b9   Thumb Code    28  app_httpserver.o(i.App_HttpServer_ParseUrl)
+    App_HttpServer_Start                     0x080003dd   Thumb Code    20  app_httpserver.o(i.App_HttpServer_Start)
+    App_HttpSever_Init                       0x080003f1   Thumb Code    28  app_httpserver.o(i.App_HttpSever_Init)
+    Delay_ms                                 0x08000429   Thumb Code    26  delay.o(i.Delay_ms)
+    Delay_us                                 0x08000443   Thumb Code    50  delay.o(i.Delay_us)
+    Driver_LED_Init                          0x08000475   Thumb Code    80  driver_led.o(i.Driver_LED_Init)
+    Driver_SPI_Init                          0x080004cd   Thumb Code   212  driver_spi.o(i.Driver_SPI_Init)
+    Driver_SPI_ReciveByte                    0x080005b9   Thumb Code    10  driver_spi.o(i.Driver_SPI_ReciveByte)
+    Driver_SPI_SendByte                      0x080005c3   Thumb Code    12  driver_spi.o(i.Driver_SPI_SendByte)
+    Driver_SPI_Start                         0x080005d1   Thumb Code    22  driver_spi.o(i.Driver_SPI_Start)
+    Driver_SPI_Stop                          0x080005ed   Thumb Code    22  driver_spi.o(i.Driver_SPI_Stop)
+    Driver_SPI_SwapByte                      0x08000609   Thumb Code    46  driver_spi.o(i.Driver_SPI_SwapByte)
+    Driver_USART1_Init                       0x0800063d   Thumb Code   276  driver_usart.o(i.Driver_USART1_Init)
+    Driver_USART1_SendChar                   0x08000769   Thumb Code    22  driver_usart.o(i.Driver_USART1_SendChar)
+    Drviver_LED_Off                          0x08000785   Thumb Code    12  driver_led.o(i.Drviver_LED_Off)
+    Drviver_LED_On                           0x08000795   Thumb Code    12  driver_led.o(i.Drviver_LED_On)
+    Drviver_LED_Toggle                       0x080007a5   Thumb Code    12  driver_led.o(i.Drviver_LED_Toggle)
+    SystemInit                               0x0800089d   Thumb Code    78  system_stm32f10x.o(i.SystemInit)
+    USART1_IRQHandler                        0x080008fd   Thumb Code    64  driver_usart.o(i.USART1_IRQHandler)
+    WIZCHIP_READ                             0x0800094d   Thumb Code   112  w5500.o(i.WIZCHIP_READ)
+    WIZCHIP_READ_BUF                         0x080009c1   Thumb Code   136  w5500.o(i.WIZCHIP_READ_BUF)
+    WIZCHIP_WRITE                            0x08000a4d   Thumb Code   112  w5500.o(i.WIZCHIP_WRITE)
+    WIZCHIP_WRITE_BUF                        0x08000ac1   Thumb Code   132  w5500.o(i.WIZCHIP_WRITE_BUF)
+    __0printf$6                              0x08000b49   Thumb Code    22  printf6.o(i.__0printf$6)
+    __1printf$6                              0x08000b49   Thumb Code     0  printf6.o(i.__0printf$6)
+    __2printf                                0x08000b49   Thumb Code     0  printf6.o(i.__0printf$6)
+    __0sprintf$6                             0x08000b69   Thumb Code    34  printf6.o(i.__0sprintf$6)
+    __1sprintf$6                             0x08000b69   Thumb Code     0  printf6.o(i.__0sprintf$6)
+    __2sprintf                               0x08000b69   Thumb Code     0  printf6.o(i.__0sprintf$6)
+    __scatterload_copy                       0x08000b91   Thumb Code    14  handlers.o(i.__scatterload_copy)
+    __scatterload_null                       0x08000b9f   Thumb Code     2  handlers.o(i.__scatterload_null)
+    __scatterload_zeroinit                   0x08000ba1   Thumb Code    14  handlers.o(i.__scatterload_zeroinit)
+    close                                    0x08000efd   Thumb Code   142  socket.o(i.close)
+    default_mcu_reset                        0x08000f9d   Thumb Code     2  httpserver.o(i.default_mcu_reset)
+    default_wdt_reset                        0x08000f9f   Thumb Code     2  httpserver.o(i.default_wdt_reset)
+    disconnect                               0x08000fa1   Thumb Code   180  socket.o(i.disconnect)
+    find_http_uri_type                       0x0800105d   Thumb Code   462  httpparser.o(i.find_http_uri_type)
+    find_userReg_webContent                  0x08001325   Thumb Code    78  httpserver.o(i.find_userReg_webContent)
+    fputc                                    0x0800137d   Thumb Code    16  driver_usart.o(i.fputc)
+    getSn_RX_RSR                             0x080013bd   Thumb Code   108  w5500.o(i.getSn_RX_RSR)
+    getSn_TX_FSR                             0x08001429   Thumb Code   108  w5500.o(i.getSn_TX_FSR)
+    get_httpServer_timecount                 0x08001495   Thumb Code     6  httpserver.o(i.get_httpServer_timecount)
+    get_http_uri_name                        0x080014a1   Thumb Code    54  httpparser.o(i.get_http_uri_name)
+    httpServer_Sockinit                      0x080014e1   Thumb Code    24  httpserver.o(i.httpServer_Sockinit)
+    httpServer_init                          0x080014fd   Thumb Code    28  httpserver.o(i.httpServer_init)
+    httpServer_run                           0x08001521   Thumb Code   682  httpserver.o(i.httpServer_run)
+    http_get_cgi_handler                     0x08001955   Thumb Code    50  httputil.o(i.http_get_cgi_handler)
+    http_post_cgi_handler                    0x08001995   Thumb Code    78  httputil.o(i.http_post_cgi_handler)
+    listen                                   0x08001e41   Thumb Code   158  socket.o(i.listen)
+    main                                     0x08001ee1   Thumb Code    26  main.o(i.main)
+    make_http_response_head                  0x08001f11   Thumb Code   182  httpparser.o(i.make_http_response_head)
+    malloc                                   0x080021e1   Thumb Code    92  malloc.o(i.malloc)
+    mid                                      0x0800224d   Thumb Code    68  httpparser.o(i.mid)
+    parse_http_request                       0x08002291   Thumb Code   156  httpparser.o(i.parse_http_request)
+    predefined_get_cgi_processor             0x08002359   Thumb Code     4  httputil.o(i.predefined_get_cgi_processor)
+    predefined_set_cgi_processor             0x0800235d   Thumb Code     6  httputil.o(i.predefined_set_cgi_processor)
+    read_userReg_webContent                  0x08002365   Thumb Code    76  httpserver.o(i.read_userReg_webContent)
+    recv                                     0x080023b9   Thumb Code   282  socket.o(i.recv)
+    reg_httpServer_webContent                0x080024d9   Thumb Code   124  httpserver.o(i.reg_httpServer_webContent)
+    reg_wizchip_cris_cbfunc                  0x0800255d   Thumb Code    26  wizchip_conf.o(i.reg_wizchip_cris_cbfunc)
+    reg_wizchip_cs_cbfunc                    0x08002585   Thumb Code    26  wizchip_conf.o(i.reg_wizchip_cs_cbfunc)
+    reg_wizchip_spi_cbfunc                   0x080025ad   Thumb Code    40  wizchip_conf.o(i.reg_wizchip_spi_cbfunc)
+    send                                     0x080025e1   Thumb Code   374  socket.o(i.send)
+    socket                                   0x08002d9d   Thumb Code   384  socket.o(i.socket)
+    user_register_function                   0x08002f31   Thumb Code    28  wizchip_conf.o(i.user_register_function)
+    wiz_recv_data                            0x08002f65   Thumb Code   132  w5500.o(i.wiz_recv_data)
+    wiz_send_data                            0x08002fe9   Thumb Code   132  w5500.o(i.wiz_send_data)
+    wizchip_bus_readdata                     0x0800306d   Thumb Code     6  wizchip_conf.o(i.wizchip_bus_readdata)
+    wizchip_bus_writedata                    0x08003073   Thumb Code     4  wizchip_conf.o(i.wizchip_bus_writedata)
+    wizchip_cris_enter                       0x08003077   Thumb Code     2  wizchip_conf.o(i.wizchip_cris_enter)
+    wizchip_cris_exit                        0x08003079   Thumb Code     2  wizchip_conf.o(i.wizchip_cris_exit)
+    wizchip_cs_deselect                      0x0800307b   Thumb Code     8  wizchip_conf.o(i.wizchip_cs_deselect)
+    wizchip_cs_select                        0x08003083   Thumb Code     8  wizchip_conf.o(i.wizchip_cs_select)
+    wizchip_spi_readbyte                     0x0800308b   Thumb Code     8  wizchip_conf.o(i.wizchip_spi_readbyte)
+    wizchip_spi_writebyte                    0x08003093   Thumb Code    12  wizchip_conf.o(i.wizchip_spi_writebyte)
+    content                                  0x080031ad   Data         806  app_httpserver.o(.constdata)
+    Region$$Table$$Base                      0x0800386c   Number         0  anon$$obj.o(Region$$Table)
+    Region$$Table$$Limit                     0x0800388c   Number         0  anon$$obj.o(Region$$Table)
+    len                                      0x20000000   Data           1  driver_usart.o(.data)
+    isReceivedComplete                       0x20000001   Data           1  driver_usart.o(.data)
+    pHTTP_TX                                 0x2000001c   Data           4  httpserver.o(.data)
+    pHTTP_RX                                 0x20000020   Data           4  httpserver.o(.data)
+    httpServer_tick_1s                       0x20000024   Data           4  httpserver.o(.data)
+    HTTPServer_ReStart                       0x20000028   Data           4  httpserver.o(.data)
+    HTTPServer_WDT_Reset                     0x2000002c   Data           4  httpserver.o(.data)
+    sock_pack_info                           0x20000036   Data           8  socket.o(.data)
+    WIZCHIP                                  0x20000040   Data          44  wizchip_conf.o(.data)
+    ip                                       0x20000071   Data           4  app_eth.o(.data)
+    ga                                       0x20000075   Data           4  app_eth.o(.data)
+    sub                                      0x20000079   Data           4  app_eth.o(.data)
+    mac                                      0x2000007d   Data           6  app_eth.o(.data)
+    sockeList                                0x20000083   Data           8  app_httpserver.o(.data)
+    __stdout                                 0x20000090   Data           4  stdout.o(.data)
+    __microlib_freelist                      0x20000094   Data           4  mvars.o(.data)
+    __microlib_freelist_initialised          0x20000098   Data           4  mvars.o(.data)
+    buff                                     0x2000009c   Data         100  driver_usart.o(.bss)
+    HTTPSock_Status                          0x20000100   Data        1184  httpserver.o(.bss)
+    web_content                              0x200005a0   Data         240  httpserver.o(.bss)
+    txBuff                                   0x200006a0   Data        2048  app_httpserver.o(.bss)
+    rxBuff                                   0x20000ea0   Data        2048  app_httpserver.o(.bss)
+    __heap_base                              0x200016a0   Data           0  startup_stm32f10x_hd.o(HEAP)
+    __heap_limit                             0x200018a0   Data           0  startup_stm32f10x_hd.o(HEAP)
+    __initial_sp                             0x20001ca0   Data           0  startup_stm32f10x_hd.o(STACK)
+
+
+
+==============================================================================
+
+Memory Map of the image
+
+  Image Entry point : 0x08000131
+
+  Load Region LR_IROM1 (Base: 0x08000000, Size: 0x00003928, Max: 0x00080000, ABSOLUTE)
+
+    Execution Region ER_IROM1 (Exec base: 0x08000000, Load base: 0x08000000, Size: 0x0000388c, Max: 0x00080000, ABSOLUTE)
+
+    Exec Addr    Load Addr    Size         Type   Attr      Idx    E Section Name        Object
+
+    0x08000000   0x08000000   0x00000130   Data   RO           60    RESET               startup_stm32f10x_hd.o
+    0x08000130   0x08000130   0x00000000   Code   RO         1096  * .ARM.Collect$$$$00000000  mc_w.l(entry.o)
+    0x08000130   0x08000130   0x00000004   Code   RO         1412    .ARM.Collect$$$$00000001  mc_w.l(entry2.o)
+    0x08000134   0x08000134   0x00000004   Code   RO         1415    .ARM.Collect$$$$00000004  mc_w.l(entry5.o)
+    0x08000138   0x08000138   0x00000000   Code   RO         1417    .ARM.Collect$$$$00000008  mc_w.l(entry7b.o)
+    0x08000138   0x08000138   0x00000000   Code   RO         1419    .ARM.Collect$$$$0000000A  mc_w.l(entry8b.o)
+    0x08000138   0x08000138   0x00000008   Code   RO         1420    .ARM.Collect$$$$0000000B  mc_w.l(entry9a.o)
+    0x08000140   0x08000140   0x00000004   Code   RO         1427    .ARM.Collect$$$$0000000E  mc_w.l(entry12b.o)
+    0x08000144   0x08000144   0x00000000   Code   RO         1422    .ARM.Collect$$$$0000000F  mc_w.l(entry10a.o)
+    0x08000144   0x08000144   0x00000000   Code   RO         1424    .ARM.Collect$$$$00000011  mc_w.l(entry11a.o)
+    0x08000144   0x08000144   0x00000004   Code   RO         1413    .ARM.Collect$$$$00002712  mc_w.l(entry2.o)
+    0x08000148   0x08000148   0x00000024   Code   RO           61    .text               startup_stm32f10x_hd.o
+    0x0800016c   0x0800016c   0x00000024   Code   RO         1099    .text               mc_w.l(memcpya.o)
+    0x08000190   0x08000190   0x00000024   Code   RO         1101    .text               mc_w.l(memseta.o)
+    0x080001b4   0x080001b4   0x00000018   Code   RO         1103    .text               mc_w.l(strcat.o)
+    0x080001cc   0x080001cc   0x00000024   Code   RO         1105    .text               mc_w.l(strstr.o)
+    0x080001f0   0x080001f0   0x00000018   Code   RO         1107    .text               mc_w.l(strncpy.o)
+    0x08000208   0x08000208   0x0000000e   Code   RO         1109    .text               mc_w.l(strlen.o)
+    0x08000216   0x08000216   0x0000001c   Code   RO         1111    .text               mc_w.l(strcmp.o)
+    0x08000232   0x08000232   0x00000012   Code   RO         1113    .text               mc_w.l(strcpy.o)
+    0x08000244   0x08000244   0x00000044   Code   RO         1115    .text               mc_w.l(strtok.o)
+    0x08000288   0x08000288   0x0000002c   Code   RO         1429    .text               mc_w.l(uidiv.o)
+    0x080002b4   0x080002b4   0x00000024   Code   RO         1446    .text               mc_w.l(init.o)
+    0x080002d8   0x080002d8   0x00000068   Code   RO          959    i.App_Eth_Init      app_eth.o
+    0x08000340   0x08000340   0x00000050   Code   RO          960    i.App_Eth_RST       app_eth.o
+    0x08000390   0x08000390   0x00000028   Code   RO         1051    i.App_HttpServer_DoAction  app_httpserver.o
+    0x080003b8   0x080003b8   0x00000024   Code   RO         1052    i.App_HttpServer_ParseUrl  app_httpserver.o
+    0x080003dc   0x080003dc   0x00000014   Code   RO         1053    i.App_HttpServer_Start  app_httpserver.o
+    0x080003f0   0x080003f0   0x00000038   Code   RO         1054    i.App_HttpSever_Init  app_httpserver.o
+    0x08000428   0x08000428   0x0000001a   Code   RO          127    i.Delay_ms          delay.o
+    0x08000442   0x08000442   0x00000032   Code   RO          129    i.Delay_us          delay.o
+    0x08000474   0x08000474   0x00000058   Code   RO          266    i.Driver_LED_Init   driver_led.o
+    0x080004cc   0x080004cc   0x000000ec   Code   RO          218    i.Driver_SPI_Init   driver_spi.o
+    0x080005b8   0x080005b8   0x0000000a   Code   RO          219    i.Driver_SPI_ReciveByte  driver_spi.o
+    0x080005c2   0x080005c2   0x0000000c   Code   RO          220    i.Driver_SPI_SendByte  driver_spi.o
+    0x080005ce   0x080005ce   0x00000002   PAD
+    0x080005d0   0x080005d0   0x0000001c   Code   RO          221    i.Driver_SPI_Start  driver_spi.o
+    0x080005ec   0x080005ec   0x0000001c   Code   RO          222    i.Driver_SPI_Stop   driver_spi.o
+    0x08000608   0x08000608   0x00000034   Code   RO          223    i.Driver_SPI_SwapByte  driver_spi.o
+    0x0800063c   0x0800063c   0x0000012c   Code   RO          155    i.Driver_USART1_Init  driver_usart.o
+    0x08000768   0x08000768   0x0000001c   Code   RO          158    i.Driver_USART1_SendChar  driver_usart.o
+    0x08000784   0x08000784   0x00000010   Code   RO          267    i.Drviver_LED_Off   driver_led.o
+    0x08000794   0x08000794   0x00000010   Code   RO          269    i.Drviver_LED_On    driver_led.o
+    0x080007a4   0x080007a4   0x00000010   Code   RO          271    i.Drviver_LED_Toggle  driver_led.o
+    0x080007b4   0x080007b4   0x00000008   Code   RO           17    i.SetSysClock       system_stm32f10x.o
+    0x080007bc   0x080007bc   0x000000e0   Code   RO           18    i.SetSysClockTo72   system_stm32f10x.o
+    0x0800089c   0x0800089c   0x00000060   Code   RO           20    i.SystemInit        system_stm32f10x.o
+    0x080008fc   0x080008fc   0x00000050   Code   RO          160    i.USART1_IRQHandler  driver_usart.o
+    0x0800094c   0x0800094c   0x00000074   Code   RO          659    i.WIZCHIP_READ      w5500.o
+    0x080009c0   0x080009c0   0x0000008c   Code   RO          660    i.WIZCHIP_READ_BUF  w5500.o
+    0x08000a4c   0x08000a4c   0x00000074   Code   RO          661    i.WIZCHIP_WRITE     w5500.o
+    0x08000ac0   0x08000ac0   0x00000088   Code   RO          662    i.WIZCHIP_WRITE_BUF  w5500.o
+    0x08000b48   0x08000b48   0x00000020   Code   RO         1278    i.__0printf$6       mc_w.l(printf6.o)
+    0x08000b68   0x08000b68   0x00000028   Code   RO         1280    i.__0sprintf$6      mc_w.l(printf6.o)
+    0x08000b90   0x08000b90   0x0000000e   Code   RO         1458    i.__scatterload_copy  mc_w.l(handlers.o)
+    0x08000b9e   0x08000b9e   0x00000002   Code   RO         1459    i.__scatterload_null  mc_w.l(handlers.o)
+    0x08000ba0   0x08000ba0   0x0000000e   Code   RO         1460    i.__scatterload_zeroinit  mc_w.l(handlers.o)
+    0x08000bae   0x08000bae   0x00000002   PAD
+    0x08000bb0   0x08000bb0   0x000002f0   Code   RO         1285    i._printf_core      mc_w.l(printf6.o)
+    0x08000ea0   0x08000ea0   0x00000024   Code   RO         1286    i._printf_post_padding  mc_w.l(printf6.o)
+    0x08000ec4   0x08000ec4   0x0000002e   Code   RO         1287    i._printf_pre_padding  mc_w.l(printf6.o)
+    0x08000ef2   0x08000ef2   0x0000000a   Code   RO         1289    i._sputc            mc_w.l(printf6.o)
+    0x08000efc   0x08000efc   0x000000a0   Code   RO          577    i.close             socket.o
+    0x08000f9c   0x08000f9c   0x00000002   Code   RO          403    i.default_mcu_reset  httpserver.o
+    0x08000f9e   0x08000f9e   0x00000002   Code   RO          404    i.default_wdt_reset  httpserver.o
+    0x08000fa0   0x08000fa0   0x000000bc   Code   RO          580    i.disconnect        socket.o
+    0x0800105c   0x0800105c   0x000002c8   Code   RO          313    i.find_http_uri_type  httpparser.o
+    0x08001324   0x08001324   0x00000058   Code   RO          406    i.find_userReg_webContent  httpserver.o
+    0x0800137c   0x0800137c   0x00000010   Code   RO          161    i.fputc             driver_usart.o
+    0x0800138c   0x0800138c   0x00000024   Code   RO          407    i.getHTTPSequenceNum  httpserver.o
+    0x080013b0   0x080013b0   0x0000000c   Code   RO          408    i.getHTTPSocketNum  httpserver.o
+    0x080013bc   0x080013bc   0x0000006c   Code   RO          663    i.getSn_RX_RSR      w5500.o
+    0x08001428   0x08001428   0x0000006c   Code   RO          664    i.getSn_TX_FSR      w5500.o
+    0x08001494   0x08001494   0x0000000c   Code   RO          409    i.get_httpServer_timecount  httpserver.o
+    0x080014a0   0x080014a0   0x00000040   Code   RO          315    i.get_http_uri_name  httpparser.o
+    0x080014e0   0x080014e0   0x0000001c   Code   RO          410    i.httpServer_Sockinit  httpserver.o
+    0x080014fc   0x080014fc   0x00000024   Code   RO          411    i.httpServer_init   httpserver.o
+    0x08001520   0x08001520   0x00000404   Code   RO          412    i.httpServer_run    httpserver.o
+    0x08001924   0x08001924   0x00000030   Code   RO          414    i.http_disconnect   httpserver.o
+    0x08001954   0x08001954   0x00000040   Code   RO          538    i.http_get_cgi_handler  httputil.o
+    0x08001994   0x08001994   0x00000060   Code   RO          539    i.http_post_cgi_handler  httputil.o
+    0x080019f4   0x080019f4   0x0000044c   Code   RO          415    i.http_process_handler  httpserver.o
+    0x08001e40   0x08001e40   0x0000009e   Code   RO          582    i.listen            socket.o
+    0x08001ede   0x08001ede   0x00000002   PAD
+    0x08001ee0   0x08001ee0   0x00000030   Code   RO           65    i.main              main.o
+    0x08001f10   0x08001f10   0x000002d0   Code   RO          317    i.make_http_response_head  httpparser.o
+    0x080021e0   0x080021e0   0x0000006c   Code   RO         1385    i.malloc            mc_w.l(malloc.o)
+    0x0800224c   0x0800224c   0x00000044   Code   RO          318    i.mid               httpparser.o
+    0x08002290   0x08002290   0x000000c8   Code   RO          319    i.parse_http_request  httpparser.o
+    0x08002358   0x08002358   0x00000004   Code   RO          540    i.predefined_get_cgi_processor  httputil.o
+    0x0800235c   0x0800235c   0x00000006   Code   RO          541    i.predefined_set_cgi_processor  httputil.o
+    0x08002362   0x08002362   0x00000002   PAD
+    0x08002364   0x08002364   0x00000054   Code   RO          416    i.read_userReg_webContent  httpserver.o
+    0x080023b8   0x080023b8   0x00000120   Code   RO          583    i.recv              socket.o
+    0x080024d8   0x080024d8   0x00000084   Code   RO          418    i.reg_httpServer_webContent  httpserver.o
+    0x0800255c   0x0800255c   0x00000028   Code   RO          722    i.reg_wizchip_cris_cbfunc  wizchip_conf.o
+    0x08002584   0x08002584   0x00000028   Code   RO          723    i.reg_wizchip_cs_cbfunc  wizchip_conf.o
+    0x080025ac   0x080025ac   0x00000034   Code   RO          724    i.reg_wizchip_spi_cbfunc  wizchip_conf.o
+    0x080025e0   0x080025e0   0x00000180   Code   RO          585    i.send              socket.o
+    0x08002760   0x08002760   0x0000038c   Code   RO          419    i.send_http_response_body  httpserver.o
+    0x08002aec   0x08002aec   0x000000c8   Code   RO          420    i.send_http_response_cgi  httpserver.o
+    0x08002bb4   0x08002bb4   0x000001e8   Code   RO          421    i.send_http_response_header  httpserver.o
+    0x08002d9c   0x08002d9c   0x00000194   Code   RO          588    i.socket            socket.o
+    0x08002f30   0x08002f30   0x00000034   Code   RO          726    i.user_register_function  wizchip_conf.o
+    0x08002f64   0x08002f64   0x00000084   Code   RO          665    i.wiz_recv_data     w5500.o
+    0x08002fe8   0x08002fe8   0x00000084   Code   RO          667    i.wiz_send_data     w5500.o
+    0x0800306c   0x0800306c   0x00000006   Code   RO          727    i.wizchip_bus_readdata  wizchip_conf.o
+    0x08003072   0x08003072   0x00000004   Code   RO          728    i.wizchip_bus_writedata  wizchip_conf.o
+    0x08003076   0x08003076   0x00000002   Code   RO          730    i.wizchip_cris_enter  wizchip_conf.o
+    0x08003078   0x08003078   0x00000002   Code   RO          731    i.wizchip_cris_exit  wizchip_conf.o
+    0x0800307a   0x0800307a   0x00000008   Code   RO          732    i.wizchip_cs_deselect  wizchip_conf.o
+    0x08003082   0x08003082   0x00000008   Code   RO          733    i.wizchip_cs_select  wizchip_conf.o
+    0x0800308a   0x0800308a   0x00000008   Code   RO          745    i.wizchip_spi_readbyte  wizchip_conf.o
+    0x08003092   0x08003092   0x0000000c   Code   RO          747    i.wizchip_spi_writebyte  wizchip_conf.o
+    0x0800309e   0x0800309e   0x0000010f   Data   RO          423    .constdata          httpserver.o
+    0x080031ad   0x080031ad   0x00000326   Data   RO         1056    .constdata          app_httpserver.o
+    0x080034d3   0x080034d3   0x00000001   PAD
+    0x080034d4   0x080034d4   0x000002bc   Data   RO          324    .conststring        httpparser.o
+    0x08003790   0x08003790   0x000000da   Data   RO          424    .conststring        httpserver.o
+    0x0800386a   0x0800386a   0x00000002   PAD
+    0x0800386c   0x0800386c   0x00000020   Data   RO         1456    Region$$Table       anon$$obj.o
+
+
+    Execution Region RW_IRAM1 (Exec base: 0x20000000, Load base: 0x0800388c, Size: 0x00001ca0, Max: 0x00010000, ABSOLUTE)
+
+    Exec Addr    Load Addr    Size         Type   Attr      Idx    E Section Name        Object
+
+    0x20000000   0x0800388c   0x00000002   Data   RW          163    .data               driver_usart.o
+    0x20000002   0x0800388e   0x00000002   PAD
+    0x20000004   0x08003890   0x0000002c   Data   RW          425    .data               httpserver.o
+    0x20000030   0x080038bc   0x0000000e   Data   RW          590    .data               socket.o
+    0x2000003e   0x080038ca   0x00000002   PAD
+    0x20000040   0x080038cc   0x00000031   Data   RW          756    .data               wizchip_conf.o
+    0x20000071   0x080038fd   0x00000012   Data   RW          961    .data               app_eth.o
+    0x20000083   0x0800390f   0x00000008   Data   RW         1057    .data               app_httpserver.o
+    0x2000008b   0x08003917   0x00000001   PAD
+    0x2000008c   0x08003918   0x00000004   Data   RW         1116    .data               mc_w.l(strtok.o)
+    0x20000090   0x0800391c   0x00000004   Data   RW         1428    .data               mc_w.l(stdout.o)
+    0x20000094   0x08003920   0x00000004   Data   RW         1433    .data               mc_w.l(mvars.o)
+    0x20000098   0x08003924   0x00000004   Data   RW         1434    .data               mc_w.l(mvars.o)
+    0x2000009c        -       0x00000064   Zero   RW          162    .bss                driver_usart.o
+    0x20000100        -       0x00000590   Zero   RW          422    .bss                httpserver.o
+    0x20000690        -       0x00000010   Zero   RW          589    .bss                socket.o
+    0x200006a0        -       0x00001000   Zero   RW         1055    .bss                app_httpserver.o
+    0x200016a0        -       0x00000200   Zero   RW           59    HEAP                startup_stm32f10x_hd.o
+    0x200018a0        -       0x00000400   Zero   RW           58    STACK               startup_stm32f10x_hd.o
+
+
+==============================================================================
+
+Image component sizes
+
+
+      Code (inc. data)   RO Data    RW Data    ZI Data      Debug   Object Name
+
+       184         44          0         18          0       1771   app_eth.o
+       152         36        806          8       4096       4518   app_httpserver.o
+         0          0          0          0          0       4580   core_cm3.o
+        76          0          0          0          0        990   delay.o
+       136         20          0          0          0       2018   driver_led.o
+       366         42          0          0          0       3191   driver_spi.o
+       424         46          0          2        100      19735   driver_usart.o
+      1764        842        700          0          0       7498   httpparser.o
+      4204       1736        489         44       1424      16799   httpserver.o
+       170         32          0          0          0       3373   httputil.o
+        48         22          0          0          0     205155   main.o
+      1582         62          0         14         16       5842   socket.o
+        36          8        304          0       1536        816   startup_stm32f10x_hd.o
+       328         28          0          0          0       2089   system_stm32f10x.o
+       988         16          0          0          0       6036   w5500.o
+       234         64          0         49          0      10163   wizchip_conf.o
+
+    ----------------------------------------------------------------------
+     10698       2998       2334        140       7172     294574   Object Totals
+         0          0         32          0          0          0   (incl. Generated)
+         6          0          3          5          0          0   (incl. Padding)
+
+    ----------------------------------------------------------------------
+
+      Code (inc. data)   RO Data    RW Data    ZI Data      Debug   Library Member Name
+
+         0          0          0          0          0          0   entry.o
+         0          0          0          0          0          0   entry10a.o
+         0          0          0          0          0          0   entry11a.o
+         4          0          0          0          0          0   entry12b.o
+         8          4          0          0          0          0   entry2.o
+         4          0          0          0          0          0   entry5.o
+         0          0          0          0          0          0   entry7b.o
+         0          0          0          0          0          0   entry8b.o
+         8          4          0          0          0          0   entry9a.o
+        30          0          0          0          0          0   handlers.o
+        36          8          0          0          0         68   init.o
+       108         16          0          0          0         84   malloc.o
+        36          0          0          0          0         68   memcpya.o
+        36          0          0          0          0        108   memseta.o
+         0          0          0          8          0          0   mvars.o
+       916         20          0          0          0        504   printf6.o
+         0          0          0          4          0          0   stdout.o
+        24          0          0          0          0         68   strcat.o
+        28          0          0          0          0         76   strcmp.o
+        18          0          0          0          0         68   strcpy.o
+        14          0          0          0          0         68   strlen.o
+        24          0          0          0          0         76   strncpy.o
+        36          0          0          0          0         80   strstr.o
+        68          6          0          4          0         80   strtok.o
+        44          0          0          0          0         80   uidiv.o
+
+    ----------------------------------------------------------------------
+      1444         58          0         16          0       1428   Library Totals
+         2          0          0          0          0          0   (incl. Padding)
+
+    ----------------------------------------------------------------------
+
+      Code (inc. data)   RO Data    RW Data    ZI Data      Debug   Library Name
+
+      1442         58          0         16          0       1428   mc_w.l
+
+    ----------------------------------------------------------------------
+      1444         58          0         16          0       1428   Library Totals
+
+    ----------------------------------------------------------------------
+
+==============================================================================
+
+
+      Code (inc. data)   RO Data    RW Data    ZI Data      Debug   
+
+     12142       3056       2334        156       7172     291630   Grand Totals
+     12142       3056       2334        156       7172     291630   ELF Image Totals
+     12142       3056       2334        156          0          0   ROM Totals
+
+==============================================================================
+
+    Total RO  Size (Code + RO Data)                14476 (  14.14kB)
+    Total RW  Size (RW Data + ZI Data)              7328 (   7.16kB)
+    Total ROM Size (Code + RO Data + RW Data)      14632 (  14.29kB)
+
+==============================================================================
+

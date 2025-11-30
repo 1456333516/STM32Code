@@ -1,0 +1,25 @@
+--cpu Cortex-M3
+"19_led_twinkle_tim_hal\startup_stm32f103xe.o"
+"19_led_twinkle_tim_hal\main.o"
+"19_led_twinkle_tim_hal\gpio.o"
+"19_led_twinkle_tim_hal\tim.o"
+"19_led_twinkle_tim_hal\stm32f1xx_it.o"
+"19_led_twinkle_tim_hal\stm32f1xx_hal_msp.o"
+"19_led_twinkle_tim_hal\stm32f1xx_hal_gpio_ex.o"
+"19_led_twinkle_tim_hal\stm32f1xx_hal_tim.o"
+"19_led_twinkle_tim_hal\stm32f1xx_hal_tim_ex.o"
+"19_led_twinkle_tim_hal\stm32f1xx_hal.o"
+"19_led_twinkle_tim_hal\stm32f1xx_hal_rcc.o"
+"19_led_twinkle_tim_hal\stm32f1xx_hal_rcc_ex.o"
+"19_led_twinkle_tim_hal\stm32f1xx_hal_gpio.o"
+"19_led_twinkle_tim_hal\stm32f1xx_hal_dma.o"
+"19_led_twinkle_tim_hal\stm32f1xx_hal_cortex.o"
+"19_led_twinkle_tim_hal\stm32f1xx_hal_pwr.o"
+"19_led_twinkle_tim_hal\stm32f1xx_hal_flash.o"
+"19_led_twinkle_tim_hal\stm32f1xx_hal_flash_ex.o"
+"19_led_twinkle_tim_hal\stm32f1xx_hal_exti.o"
+"19_led_twinkle_tim_hal\system_stm32f1xx.o"
+--strict --scatter "19_led_twinkle_tim_hal\19_led_twinkle_tim_hal.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "19_led_twinkle_tim_hal.map" -o 19_led_twinkle_tim_hal\19_led_twinkle_tim_hal.axf

@@ -1,0 +1,97 @@
+Dependencies for Project 'lcd_register', Target 'Target 1': (DO NOT MODIFY !)
+CompilerVersion: 5060960::V5.06 update 7 (build 960)::.\arm5_compiler
+F (.\Start\core_cm3.c)(0x615FF1D6)(--c99 --gnu -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I .\Start -I .\User -I .\Hardware\LED -I .\Hardware\KEY -I .\Hardware\USART -I .\Hardware\I2C -I .\Interface\EEPROM -I .\Hardware\SPI -I .\Interface\Flash -I .\Hardware\FSMC -I .\Interface\LCD-IF:\toosApp\Keil-MDK\Pack\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -DSTM32F10X_HD-o .\objects\core_cm3.o --omf_browse .\objects\core_cm3.crf --depend .\objects\core_cm3.d)
+I (F:\toosApp\Keil-MDK\core\ARM\arm5_compiler\include\stdint.h)(0x65B12E24)
+F (.\Start\core_cm3.h)(0x615FF1D6)()
+F (.\Start\startup_stm32f10x_hd.s)(0x615FF1D6)(--cpu Cortex-M3 -g --apcs=interwork --pd "__MICROLIB SETA 1"-IF:\toosApp\Keil-MDK\Pack\Keil\STM32F1xx_DFP\2.4.1\Device\Include--pd "__UVISION_VERSION SETA 538" --pd "STM32F10X_HD SETA 1"--list .\listings\startup_stm32f10x_hd.lst --xref -o .\objects\startup_stm32f10x_hd.o --depend .\objects\startup_stm32f10x_hd.d)
+F (.\Start\stm32f10x.h)(0x662A0512)()
+F (.\Start\system_stm32f10x.c)(0x615FF1D6)(--c99 --gnu -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I .\Start -I .\User -I .\Hardware\LED -I .\Hardware\KEY -I .\Hardware\USART -I .\Hardware\I2C -I .\Interface\EEPROM -I .\Hardware\SPI -I .\Interface\Flash -I .\Hardware\FSMC -I .\Interface\LCD-IF:\toosApp\Keil-MDK\Pack\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -DSTM32F10X_HD-o .\objects\system_stm32f10x.o --omf_browse .\objects\system_stm32f10x.crf --depend .\objects\system_stm32f10x.d)
+I (Start\stm32f10x.h)(0x662A0512)
+I (Start\core_cm3.h)(0x615FF1D6)
+I (F:\toosApp\Keil-MDK\core\ARM\arm5_compiler\include\stdint.h)(0x65B12E24)
+I (Start\system_stm32f10x.h)(0x615FF1D6)
+F (.\Start\system_stm32f10x.h)(0x615FF1D6)()
+F (.\User\main.c)(0x66471EB1)(--c99 --gnu -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I .\Start -I .\User -I .\Hardware\LED -I .\Hardware\KEY -I .\Hardware\USART -I .\Hardware\I2C -I .\Interface\EEPROM -I .\Hardware\SPI -I .\Interface\Flash -I .\Hardware\FSMC -I .\Interface\LCD-IF:\toosApp\Keil-MDK\Pack\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -DSTM32F10X_HD-o .\objects\main.o --omf_browse .\objects\main.crf --depend .\objects\main.d)
+I (.\Hardware\USART\usart.h)(0x662F017D)
+I (.\Start\stm32f10x.h)(0x662A0512)
+I (.\Start\core_cm3.h)(0x615FF1D6)
+I (F:\toosApp\Keil-MDK\core\ARM\arm5_compiler\include\stdint.h)(0x65B12E24)
+I (.\Start\system_stm32f10x.h)(0x615FF1D6)
+I (F:\toosApp\Keil-MDK\core\ARM\arm5_compiler\include\stdio.h)(0x65B12E23)
+I (.\Interface\LCD\lcd.h)(0x66471C92)
+I (.\Hardware\FSMC\fsmc.h)(0x6645A472)
+I (.\User\delay.h)(0x66286A66)
+I (F:\toosApp\Keil-MDK\core\ARM\arm5_compiler\include\math.h)(0x65B12E4A)
+F (.\User\delay.c)(0x66286A7D)(--c99 --gnu -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I .\Start -I .\User -I .\Hardware\LED -I .\Hardware\KEY -I .\Hardware\USART -I .\Hardware\I2C -I .\Interface\EEPROM -I .\Hardware\SPI -I .\Interface\Flash -I .\Hardware\FSMC -I .\Interface\LCD-IF:\toosApp\Keil-MDK\Pack\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -DSTM32F10X_HD-o .\objects\delay.o --omf_browse .\objects\delay.crf --depend .\objects\delay.d)
+I (User\delay.h)(0x66286A66)
+I (.\Start\stm32f10x.h)(0x662A0512)
+I (.\Start\core_cm3.h)(0x615FF1D6)
+I (F:\toosApp\Keil-MDK\core\ARM\arm5_compiler\include\stdint.h)(0x65B12E24)
+I (.\Start\system_stm32f10x.h)(0x615FF1D6)
+F (.\Hardware\LED\led.c)(0x66286A19)(--c99 --gnu -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I .\Start -I .\User -I .\Hardware\LED -I .\Hardware\KEY -I .\Hardware\USART -I .\Hardware\I2C -I .\Interface\EEPROM -I .\Hardware\SPI -I .\Interface\Flash -I .\Hardware\FSMC -I .\Interface\LCD-IF:\toosApp\Keil-MDK\Pack\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -DSTM32F10X_HD-o .\objects\led.o --omf_browse .\objects\led.crf --depend .\objects\led.d)
+I (Hardware\LED\led.h)(0x66286784)
+I (.\Start\stm32f10x.h)(0x662A0512)
+I (.\Start\core_cm3.h)(0x615FF1D6)
+I (F:\toosApp\Keil-MDK\core\ARM\arm5_compiler\include\stdint.h)(0x65B12E24)
+I (.\Start\system_stm32f10x.h)(0x615FF1D6)
+F (.\Hardware\KEY\key.c)(0x662AA624)(--c99 --gnu -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I .\Start -I .\User -I .\Hardware\LED -I .\Hardware\KEY -I .\Hardware\USART -I .\Hardware\I2C -I .\Interface\EEPROM -I .\Hardware\SPI -I .\Interface\Flash -I .\Hardware\FSMC -I .\Interface\LCD-IF:\toosApp\Keil-MDK\Pack\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -DSTM32F10X_HD-o .\objects\key.o --omf_browse .\objects\key.crf --depend .\objects\key.d)
+I (Hardware\KEY\key.h)(0x662A0442)
+I (.\Start\stm32f10x.h)(0x662A0512)
+I (.\Start\core_cm3.h)(0x615FF1D6)
+I (F:\toosApp\Keil-MDK\core\ARM\arm5_compiler\include\stdint.h)(0x65B12E24)
+I (.\Start\system_stm32f10x.h)(0x615FF1D6)
+I (.\Hardware\LED\led.h)(0x66286784)
+I (.\User\delay.h)(0x66286A66)
+F (.\Hardware\USART\usart.c)(0x662F02C7)(--c99 --gnu -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I .\Start -I .\User -I .\Hardware\LED -I .\Hardware\KEY -I .\Hardware\USART -I .\Hardware\I2C -I .\Interface\EEPROM -I .\Hardware\SPI -I .\Interface\Flash -I .\Hardware\FSMC -I .\Interface\LCD-IF:\toosApp\Keil-MDK\Pack\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -DSTM32F10X_HD-o .\objects\usart.o --omf_browse .\objects\usart.crf --depend .\objects\usart.d)
+I (Hardware\USART\usart.h)(0x662F017D)
+I (.\Start\stm32f10x.h)(0x662A0512)
+I (.\Start\core_cm3.h)(0x615FF1D6)
+I (F:\toosApp\Keil-MDK\core\ARM\arm5_compiler\include\stdint.h)(0x65B12E24)
+I (.\Start\system_stm32f10x.h)(0x615FF1D6)
+I (F:\toosApp\Keil-MDK\core\ARM\arm5_compiler\include\stdio.h)(0x65B12E23)
+F (.\Hardware\I2C\i2c.c)(0x66303D2A)(--c99 --gnu -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I .\Start -I .\User -I .\Hardware\LED -I .\Hardware\KEY -I .\Hardware\USART -I .\Hardware\I2C -I .\Interface\EEPROM -I .\Hardware\SPI -I .\Interface\Flash -I .\Hardware\FSMC -I .\Interface\LCD-IF:\toosApp\Keil-MDK\Pack\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -DSTM32F10X_HD-o .\objects\i2c.o --omf_browse .\objects\i2c.crf --depend .\objects\i2c.d)
+I (Hardware\I2C\i2c.h)(0x662F56E8)
+I (.\Start\stm32f10x.h)(0x662A0512)
+I (.\Start\core_cm3.h)(0x615FF1D6)
+I (F:\toosApp\Keil-MDK\core\ARM\arm5_compiler\include\stdint.h)(0x65B12E24)
+I (.\Start\system_stm32f10x.h)(0x615FF1D6)
+I (.\User\delay.h)(0x66286A66)
+F (.\Interface\EEPROM\m24c02.c)(0x662FD451)(--c99 --gnu -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I .\Start -I .\User -I .\Hardware\LED -I .\Hardware\KEY -I .\Hardware\USART -I .\Hardware\I2C -I .\Interface\EEPROM -I .\Hardware\SPI -I .\Interface\Flash -I .\Hardware\FSMC -I .\Interface\LCD-IF:\toosApp\Keil-MDK\Pack\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -DSTM32F10X_HD-o .\objects\m24c02.o --omf_browse .\objects\m24c02.crf --depend .\objects\m24c02.d)
+I (Interface\EEPROM\m24c02.h)(0x662F7207)
+I (.\Hardware\I2C\i2c.h)(0x662F56E8)
+I (.\Start\stm32f10x.h)(0x662A0512)
+I (.\Start\core_cm3.h)(0x615FF1D6)
+I (F:\toosApp\Keil-MDK\core\ARM\arm5_compiler\include\stdint.h)(0x65B12E24)
+I (.\Start\system_stm32f10x.h)(0x615FF1D6)
+I (.\User\delay.h)(0x66286A66)
+F (.\Hardware\SPI\spi.c)(0x66430BF5)(--c99 --gnu -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I .\Start -I .\User -I .\Hardware\LED -I .\Hardware\KEY -I .\Hardware\USART -I .\Hardware\I2C -I .\Interface\EEPROM -I .\Hardware\SPI -I .\Interface\Flash -I .\Hardware\FSMC -I .\Interface\LCD-IF:\toosApp\Keil-MDK\Pack\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -DSTM32F10X_HD-o .\objects\spi.o --omf_browse .\objects\spi.crf --depend .\objects\spi.d)
+I (Hardware\SPI\spi.h)(0x6642D8E4)
+I (.\Start\stm32f10x.h)(0x662A0512)
+I (.\Start\core_cm3.h)(0x615FF1D6)
+I (F:\toosApp\Keil-MDK\core\ARM\arm5_compiler\include\stdint.h)(0x65B12E24)
+I (.\Start\system_stm32f10x.h)(0x615FF1D6)
+I (.\User\delay.h)(0x66286A66)
+F (.\Interface\Flash\w25q32.c)(0x66431EE0)(--c99 --gnu -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I .\Start -I .\User -I .\Hardware\LED -I .\Hardware\KEY -I .\Hardware\USART -I .\Hardware\I2C -I .\Interface\EEPROM -I .\Hardware\SPI -I .\Interface\Flash -I .\Hardware\FSMC -I .\Interface\LCD-IF:\toosApp\Keil-MDK\Pack\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -DSTM32F10X_HD-o .\objects\w25q32.o --omf_browse .\objects\w25q32.crf --depend .\objects\w25q32.d)
+I (Interface\Flash\w25q32.h)(0x66431ED2)
+I (.\Hardware\SPI\spi.h)(0x6642D8E4)
+I (.\Start\stm32f10x.h)(0x662A0512)
+I (.\Start\core_cm3.h)(0x615FF1D6)
+I (F:\toosApp\Keil-MDK\core\ARM\arm5_compiler\include\stdint.h)(0x65B12E24)
+I (.\Start\system_stm32f10x.h)(0x615FF1D6)
+I (.\User\delay.h)(0x66286A66)
+F (.\Hardware\FSMC\fsmc.c)(0x6646CCBA)(--c99 --gnu -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I .\Start -I .\User -I .\Hardware\LED -I .\Hardware\KEY -I .\Hardware\USART -I .\Hardware\I2C -I .\Interface\EEPROM -I .\Hardware\SPI -I .\Interface\Flash -I .\Hardware\FSMC -I .\Interface\LCD-IF:\toosApp\Keil-MDK\Pack\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -DSTM32F10X_HD-o .\objects\fsmc.o --omf_browse .\objects\fsmc.crf --depend .\objects\fsmc.d)
+I (Hardware\FSMC\fsmc.h)(0x6645A472)
+I (.\Start\stm32f10x.h)(0x662A0512)
+I (.\Start\core_cm3.h)(0x615FF1D6)
+I (F:\toosApp\Keil-MDK\core\ARM\arm5_compiler\include\stdint.h)(0x65B12E24)
+I (.\Start\system_stm32f10x.h)(0x615FF1D6)
+F (.\Interface\LCD\lcd.c)(0x66471FF2)(--c99 --gnu -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I .\Start -I .\User -I .\Hardware\LED -I .\Hardware\KEY -I .\Hardware\USART -I .\Hardware\I2C -I .\Interface\EEPROM -I .\Hardware\SPI -I .\Interface\Flash -I .\Hardware\FSMC -I .\Interface\LCD-IF:\toosApp\Keil-MDK\Pack\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -DSTM32F10X_HD-o .\objects\lcd.o --omf_browse .\objects\lcd.crf --depend .\objects\lcd.d)
+I (Interface\LCD\lcd.h)(0x66471C92)
+I (.\Hardware\FSMC\fsmc.h)(0x6645A472)
+I (.\Start\stm32f10x.h)(0x662A0512)
+I (.\Start\core_cm3.h)(0x615FF1D6)
+I (F:\toosApp\Keil-MDK\core\ARM\arm5_compiler\include\stdint.h)(0x65B12E24)
+I (.\Start\system_stm32f10x.h)(0x615FF1D6)
+I (.\User\delay.h)(0x66286A66)
+I (F:\toosApp\Keil-MDK\core\ARM\arm5_compiler\include\math.h)(0x65B12E4A)
+I (Interface\LCD\lcd_font.h)(0x6647168F)

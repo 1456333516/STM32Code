@@ -1,0 +1,139 @@
+Dependencies for Project '04_ETH_Ping', Target 'Target 1': (DO NOT MODIFY !)
+CompilerVersion: 5060960::V5.06 update 7 (build 960)::.\arm5_compiler
+F (.\Start\core_cm3.c)(0x61605444)(--c99 --gnu -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I .\Start -I .\User -I .\Driver\usart -I .\Driver\spi -I .\Inf\w5500 -I .\App -I .\Driver\Led-I"D:\Program Files\32\pack\Keil\STM32F1xx_DFP\2.4.1\Device\Include"-D__UVISION_VERSION="538" -DSTM32F10X_HD-o .\objects\core_cm3.o --omf_browse .\objects\core_cm3.crf --depend .\objects\core_cm3.d)
+I (D:\Program Files\32\code\ARM\arm5_compiler\include\stdint.h)(0x65B12E24)
+F (.\Start\system_stm32f10x.c)(0x61605444)(--c99 --gnu -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I .\Start -I .\User -I .\Driver\usart -I .\Driver\spi -I .\Inf\w5500 -I .\App -I .\Driver\Led-I"D:\Program Files\32\pack\Keil\STM32F1xx_DFP\2.4.1\Device\Include"-D__UVISION_VERSION="538" -DSTM32F10X_HD-o .\objects\system_stm32f10x.o --omf_browse .\objects\system_stm32f10x.crf --depend .\objects\system_stm32f10x.d)
+I (Start\stm32f10x.h)(0x66125C5F)
+I (Start\core_cm3.h)(0x61605444)
+I (D:\Program Files\32\code\ARM\arm5_compiler\include\stdint.h)(0x65B12E24)
+I (Start\system_stm32f10x.h)(0x61605444)
+F (.\Start\startup_stm32f10x_hd.s)(0x61605445)(--cpu Cortex-M3 -g --apcs=interwork --pd "__MICROLIB SETA 1"-I"D:\Program Files\32\pack\Keil\STM32F1xx_DFP\2.4.1\Device\Include"--pd "__UVISION_VERSION SETA 538" --pd "STM32F10X_HD SETA 1"--list .\listings\startup_stm32f10x_hd.lst --xref -o .\objects\startup_stm32f10x_hd.o --depend .\objects\startup_stm32f10x_hd.d)
+F (.\User\main.c)(0x6653FD7C)(--c99 --gnu -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I .\Start -I .\User -I .\Driver\usart -I .\Driver\spi -I .\Inf\w5500 -I .\App -I .\Driver\Led-I"D:\Program Files\32\pack\Keil\STM32F1xx_DFP\2.4.1\Device\Include"-D__UVISION_VERSION="538" -DSTM32F10X_HD-o .\objects\main.o --omf_browse .\objects\main.crf --depend .\objects\main.d)
+I (User\Delay.h)(0x659CB920)
+I (.\Start\stm32f10x.h)(0x66125C5F)
+I (.\Start\core_cm3.h)(0x61605444)
+I (D:\Program Files\32\code\ARM\arm5_compiler\include\stdint.h)(0x65B12E24)
+I (.\Start\system_stm32f10x.h)(0x61605444)
+I (.\Driver\usart\Driver_USART.h)(0x660221CA)
+I (D:\Program Files\32\code\ARM\arm5_compiler\include\stdio.h)(0x65B12E23)
+I (D:\Program Files\32\code\ARM\arm5_compiler\include\string.h)(0x65B12E1B)
+I (.\App\App_ETH.h)(0x66514F3A)
+I (.\App\App_Tcp.h)(0x66519478)
+I (.\Inf\w5500\w5500.h)(0x63EF80B6)
+I (.\Inf\w5500\wizchip_conf.h)(0x665147BB)
+I (.\Inf\w5500\socket.h)(0x63EF80B6)
+I (.\App\App_UDP.h)(0x6653E2D5)
+I (.\App\App_HttpServer.h)(0x6653FD74)
+I (.\Inf\w5500\httpServer.h)(0x63EF80B6)
+F (.\User\Delay.c)(0x66027F64)(--c99 --gnu -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I .\Start -I .\User -I .\Driver\usart -I .\Driver\spi -I .\Inf\w5500 -I .\App -I .\Driver\Led-I"D:\Program Files\32\pack\Keil\STM32F1xx_DFP\2.4.1\Device\Include"-D__UVISION_VERSION="538" -DSTM32F10X_HD-o .\objects\delay.o --omf_browse .\objects\delay.crf --depend .\objects\delay.d)
+I (User\Delay.h)(0x659CB920)
+I (.\Start\stm32f10x.h)(0x66125C5F)
+I (.\Start\core_cm3.h)(0x61605444)
+I (D:\Program Files\32\code\ARM\arm5_compiler\include\stdint.h)(0x65B12E24)
+I (.\Start\system_stm32f10x.h)(0x61605444)
+I (D:\Program Files\32\code\ARM\arm5_compiler\include\stdio.h)(0x65B12E23)
+F (.\Driver\usart\Driver_USART.c)(0x660221AE)(--c99 --gnu -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I .\Start -I .\User -I .\Driver\usart -I .\Driver\spi -I .\Inf\w5500 -I .\App -I .\Driver\Led-I"D:\Program Files\32\pack\Keil\STM32F1xx_DFP\2.4.1\Device\Include"-D__UVISION_VERSION="538" -DSTM32F10X_HD-o .\objects\driver_usart.o --omf_browse .\objects\driver_usart.crf --depend .\objects\driver_usart.d)
+I (Driver\usart\Driver_USART.h)(0x660221CA)
+I (.\Start\stm32f10x.h)(0x66125C5F)
+I (.\Start\core_cm3.h)(0x61605444)
+I (D:\Program Files\32\code\ARM\arm5_compiler\include\stdint.h)(0x65B12E24)
+I (.\Start\system_stm32f10x.h)(0x61605444)
+I (D:\Program Files\32\code\ARM\arm5_compiler\include\stdio.h)(0x65B12E23)
+F (.\Driver\spi\Driver_SPI.c)(0x665145F5)(--c99 --gnu -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I .\Start -I .\User -I .\Driver\usart -I .\Driver\spi -I .\Inf\w5500 -I .\App -I .\Driver\Led-I"D:\Program Files\32\pack\Keil\STM32F1xx_DFP\2.4.1\Device\Include"-D__UVISION_VERSION="538" -DSTM32F10X_HD-o .\objects\driver_spi.o --omf_browse .\objects\driver_spi.crf --depend .\objects\driver_spi.d)
+I (Driver\spi\Driver_SPI.h)(0x660D0AFF)
+I (.\Start\stm32f10x.h)(0x66125C5F)
+I (.\Start\core_cm3.h)(0x61605444)
+I (D:\Program Files\32\code\ARM\arm5_compiler\include\stdint.h)(0x65B12E24)
+I (.\Start\system_stm32f10x.h)(0x61605444)
+I (.\User\Delay.h)(0x659CB920)
+F (.\Driver\Led\Driver_LED.c)(0x6602724D)(--c99 --gnu -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I .\Start -I .\User -I .\Driver\usart -I .\Driver\spi -I .\Inf\w5500 -I .\App -I .\Driver\Led-I"D:\Program Files\32\pack\Keil\STM32F1xx_DFP\2.4.1\Device\Include"-D__UVISION_VERSION="538" -DSTM32F10X_HD-o .\objects\driver_led.o --omf_browse .\objects\driver_led.crf --depend .\objects\driver_led.d)
+I (Driver\Led\Driver_LED.h)(0x659CC241)
+I (.\Start\stm32f10x.h)(0x66125C5F)
+I (.\Start\core_cm3.h)(0x61605444)
+I (D:\Program Files\32\code\ARM\arm5_compiler\include\stdint.h)(0x65B12E24)
+I (.\Start\system_stm32f10x.h)(0x61605444)
+F (.\Inf\w5500\httpParser.c)(0x63EF80B6)(--c99 --gnu -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I .\Start -I .\User -I .\Driver\usart -I .\Driver\spi -I .\Inf\w5500 -I .\App -I .\Driver\Led-I"D:\Program Files\32\pack\Keil\STM32F1xx_DFP\2.4.1\Device\Include"-D__UVISION_VERSION="538" -DSTM32F10X_HD-o .\objects\httpparser.o --omf_browse .\objects\httpparser.crf --depend .\objects\httpparser.d)
+I (D:\Program Files\32\code\ARM\arm5_compiler\include\stdio.h)(0x65B12E23)
+I (D:\Program Files\32\code\ARM\arm5_compiler\include\string.h)(0x65B12E1B)
+I (Inf\w5500\socket.h)(0x63EF80B6)
+I (Inf\w5500\wizchip_conf.h)(0x665147BB)
+I (D:\Program Files\32\code\ARM\arm5_compiler\include\stdint.h)(0x65B12E24)
+I (Inf\w5500\w5500.h)(0x63EF80B6)
+I (Inf\w5500\httpParser.h)(0x63EF80B6)
+F (.\Inf\w5500\httpServer.c)(0x6653FEFA)(--c99 --gnu -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I .\Start -I .\User -I .\Driver\usart -I .\Driver\spi -I .\Inf\w5500 -I .\App -I .\Driver\Led-I"D:\Program Files\32\pack\Keil\STM32F1xx_DFP\2.4.1\Device\Include"-D__UVISION_VERSION="538" -DSTM32F10X_HD-o .\objects\httpserver.o --omf_browse .\objects\httpserver.crf --depend .\objects\httpserver.d)
+I (D:\Program Files\32\code\ARM\arm5_compiler\include\stdio.h)(0x65B12E23)
+I (D:\Program Files\32\code\ARM\arm5_compiler\include\string.h)(0x65B12E1B)
+I (D:\Program Files\32\code\ARM\arm5_compiler\include\stdlib.h)(0x65B12E21)
+I (Inf\w5500\socket.h)(0x63EF80B6)
+I (Inf\w5500\wizchip_conf.h)(0x665147BB)
+I (D:\Program Files\32\code\ARM\arm5_compiler\include\stdint.h)(0x65B12E24)
+I (Inf\w5500\w5500.h)(0x63EF80B6)
+I (Inf\w5500\httpServer.h)(0x63EF80B6)
+I (Inf\w5500\httpParser.h)(0x63EF80B6)
+I (Inf\w5500\httpUtil.h)(0x63EF80B6)
+F (.\Inf\w5500\httpUtil.c)(0x63EF80B6)(--c99 --gnu -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I .\Start -I .\User -I .\Driver\usart -I .\Driver\spi -I .\Inf\w5500 -I .\App -I .\Driver\Led-I"D:\Program Files\32\pack\Keil\STM32F1xx_DFP\2.4.1\Device\Include"-D__UVISION_VERSION="538" -DSTM32F10X_HD-o .\objects\httputil.o --omf_browse .\objects\httputil.crf --depend .\objects\httputil.d)
+I (D:\Program Files\32\code\ARM\arm5_compiler\include\stdio.h)(0x65B12E23)
+I (D:\Program Files\32\code\ARM\arm5_compiler\include\string.h)(0x65B12E1B)
+I (D:\Program Files\32\code\ARM\arm5_compiler\include\stdlib.h)(0x65B12E21)
+I (Inf\w5500\httpUtil.h)(0x63EF80B6)
+I (Inf\w5500\httpServer.h)(0x63EF80B6)
+I (D:\Program Files\32\code\ARM\arm5_compiler\include\stdint.h)(0x65B12E24)
+I (Inf\w5500\httpParser.h)(0x63EF80B6)
+F (.\Inf\w5500\socket.c)(0x63EF80B6)(--c99 --gnu -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I .\Start -I .\User -I .\Driver\usart -I .\Driver\spi -I .\Inf\w5500 -I .\App -I .\Driver\Led-I"D:\Program Files\32\pack\Keil\STM32F1xx_DFP\2.4.1\Device\Include"-D__UVISION_VERSION="538" -DSTM32F10X_HD-o .\objects\socket.o --omf_browse .\objects\socket.crf --depend .\objects\socket.d)
+I (Inf\w5500\socket.h)(0x63EF80B6)
+I (Inf\w5500\wizchip_conf.h)(0x665147BB)
+I (D:\Program Files\32\code\ARM\arm5_compiler\include\stdint.h)(0x65B12E24)
+I (Inf\w5500\w5500.h)(0x63EF80B6)
+F (.\Inf\w5500\w5500.c)(0x63EF80B6)(--c99 --gnu -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I .\Start -I .\User -I .\Driver\usart -I .\Driver\spi -I .\Inf\w5500 -I .\App -I .\Driver\Led-I"D:\Program Files\32\pack\Keil\STM32F1xx_DFP\2.4.1\Device\Include"-D__UVISION_VERSION="538" -DSTM32F10X_HD-o .\objects\w5500.o --omf_browse .\objects\w5500.crf --depend .\objects\w5500.d)
+I (Inf\w5500\w5500.h)(0x63EF80B6)
+I (D:\Program Files\32\code\ARM\arm5_compiler\include\stdint.h)(0x65B12E24)
+I (Inf\w5500\wizchip_conf.h)(0x665147BB)
+F (.\Inf\w5500\wizchip_conf.c)(0x66514A65)(--c99 --gnu -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I .\Start -I .\User -I .\Driver\usart -I .\Driver\spi -I .\Inf\w5500 -I .\App -I .\Driver\Led-I"D:\Program Files\32\pack\Keil\STM32F1xx_DFP\2.4.1\Device\Include"-D__UVISION_VERSION="538" -DSTM32F10X_HD-o .\objects\wizchip_conf.o --omf_browse .\objects\wizchip_conf.crf --depend .\objects\wizchip_conf.d)
+I (D:\Program Files\32\code\ARM\arm5_compiler\include\stddef.h)(0x65B12E27)
+I (.\Driver\spi\Driver_SPI.h)(0x660D0AFF)
+I (.\Start\stm32f10x.h)(0x66125C5F)
+I (.\Start\core_cm3.h)(0x61605444)
+I (D:\Program Files\32\code\ARM\arm5_compiler\include\stdint.h)(0x65B12E24)
+I (.\Start\system_stm32f10x.h)(0x61605444)
+I (.\User\Delay.h)(0x659CB920)
+I (Inf\w5500\wizchip_conf.h)(0x665147BB)
+I (Inf\w5500\w5500.h)(0x63EF80B6)
+F (.\App\App_ETH.c)(0x6654675C)(--c99 --gnu -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I .\Start -I .\User -I .\Driver\usart -I .\Driver\spi -I .\Inf\w5500 -I .\App -I .\Driver\Led-I"D:\Program Files\32\pack\Keil\STM32F1xx_DFP\2.4.1\Device\Include"-D__UVISION_VERSION="538" -DSTM32F10X_HD-o .\objects\app_eth.o --omf_browse .\objects\app_eth.crf --depend .\objects\app_eth.d)
+I (App\App_ETH.h)(0x66514F3A)
+I (D:\Program Files\32\code\ARM\arm5_compiler\include\stdio.h)(0x65B12E23)
+I (.\Driver\spi\Driver_SPI.h)(0x660D0AFF)
+I (.\Start\stm32f10x.h)(0x66125C5F)
+I (.\Start\core_cm3.h)(0x61605444)
+I (D:\Program Files\32\code\ARM\arm5_compiler\include\stdint.h)(0x65B12E24)
+I (.\Start\system_stm32f10x.h)(0x61605444)
+I (.\User\Delay.h)(0x659CB920)
+I (.\Inf\w5500\w5500.h)(0x63EF80B6)
+I (.\Inf\w5500\wizchip_conf.h)(0x665147BB)
+F (.\App\App_Tcp.c)(0x66542839)(--c99 --gnu -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I .\Start -I .\User -I .\Driver\usart -I .\Driver\spi -I .\Inf\w5500 -I .\App -I .\Driver\Led-I"D:\Program Files\32\pack\Keil\STM32F1xx_DFP\2.4.1\Device\Include"-D__UVISION_VERSION="538" -DSTM32F10X_HD-o .\objects\app_tcp.o --omf_browse .\objects\app_tcp.crf --depend .\objects\app_tcp.d)
+I (App\App_Tcp.h)(0x66519478)
+I (.\Inf\w5500\w5500.h)(0x63EF80B6)
+I (D:\Program Files\32\code\ARM\arm5_compiler\include\stdint.h)(0x65B12E24)
+I (.\Inf\w5500\wizchip_conf.h)(0x665147BB)
+I (.\Inf\w5500\socket.h)(0x63EF80B6)
+I (D:\Program Files\32\code\ARM\arm5_compiler\include\stdio.h)(0x65B12E23)
+F (.\App\App_UDP.c)(0x6653E3D7)(--c99 --gnu -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I .\Start -I .\User -I .\Driver\usart -I .\Driver\spi -I .\Inf\w5500 -I .\App -I .\Driver\Led-I"D:\Program Files\32\pack\Keil\STM32F1xx_DFP\2.4.1\Device\Include"-D__UVISION_VERSION="538" -DSTM32F10X_HD-o .\objects\app_udp.o --omf_browse .\objects\app_udp.crf --depend .\objects\app_udp.d)
+I (App\App_UDP.h)(0x6653E2D5)
+I (.\Inf\w5500\w5500.h)(0x63EF80B6)
+I (D:\Program Files\32\code\ARM\arm5_compiler\include\stdint.h)(0x65B12E24)
+I (.\Inf\w5500\wizchip_conf.h)(0x665147BB)
+I (.\Inf\w5500\socket.h)(0x63EF80B6)
+I (D:\Program Files\32\code\ARM\arm5_compiler\include\stdio.h)(0x65B12E23)
+I (D:\Program Files\32\code\ARM\arm5_compiler\include\string.h)(0x65B12E1B)
+F (.\App\App_HttpServer.c)(0x665403A8)(--c99 --gnu -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I .\Start -I .\User -I .\Driver\usart -I .\Driver\spi -I .\Inf\w5500 -I .\App -I .\Driver\Led-I"D:\Program Files\32\pack\Keil\STM32F1xx_DFP\2.4.1\Device\Include"-D__UVISION_VERSION="538" -DSTM32F10X_HD-o .\objects\app_httpserver.o --omf_browse .\objects\app_httpserver.crf --depend .\objects\app_httpserver.d)
+I (App\App_HttpServer.h)(0x6653FD74)
+I (.\Inf\w5500\w5500.h)(0x63EF80B6)
+I (D:\Program Files\32\code\ARM\arm5_compiler\include\stdint.h)(0x65B12E24)
+I (.\Inf\w5500\wizchip_conf.h)(0x665147BB)
+I (.\Inf\w5500\socket.h)(0x63EF80B6)
+I (D:\Program Files\32\code\ARM\arm5_compiler\include\stdio.h)(0x65B12E23)
+I (.\Inf\w5500\httpServer.h)(0x63EF80B6)
+I (D:\Program Files\32\code\ARM\arm5_compiler\include\string.h)(0x65B12E1B)
+I (.\Driver\Led\Driver_LED.h)(0x659CC241)
+I (.\Start\stm32f10x.h)(0x66125C5F)
+I (.\Start\core_cm3.h)(0x61605444)
+I (.\Start\system_stm32f10x.h)(0x61605444)

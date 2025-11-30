@@ -1,0 +1,7 @@
+{
+    "files.associations": {
+        "usart.h": "c",
+        "spi.h": "c",
+        "w25q32.h": "c"
+    }
+}
